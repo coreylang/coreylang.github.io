@@ -1,0 +1,101 @@
+/* ===== Print resume =====
+   Mirrors the Word resume (sizes, colors and margins are the Word values).
+   print.html shows it on screen; the other pages only show it when printed. */
+@media screen {
+  html:not(.print-view) .print-resume { display: none; }
+}
+@media print {
+  /* Zero page margins stop the browser drawing its own date/URL header and
+     footer. The real margins are padding on .print-resume, repeated on every
+     page by box-decoration-break; the page number is pulled up into view. */
+  @page {
+    size: Letter;
+    margin: 0;
+    @bottom-right {
+      content: "Corey Lang  |  Page " counter(page) " of " counter(pages);
+      white-space: pre;
+      font: 9pt Calibri, Carlito, sans-serif;
+      color: #55606e;
+      width: 3in;
+      height: 0.2in;
+      margin: -0.5in 0.625in 0 0;
+      text-align: right;
+    }
+  }
+  /* body stays transparent so it cannot paint over the page number */
+  html { background: #fff !important; }
+  body { background: none !important; }
+  body { margin: 0; padding: 0; overflow: visible; }
+  body > *:not(.print-resume) { display: none !important; }
+  html { color-scheme: light !important; }
+}
+
+.print-resume {
+  display: block;
+  padding: 0.69in 0.625in;
+  -webkit-box-decoration-break: clone;
+          box-decoration-break: clone;
+  font: 11pt/1.28 Calibri, Carlito, "Segoe UI", sans-serif;
+  color: #222b36;
+  -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+}
+/* Undo screen styles from the page views so every view prints the same resume. */
+.print-resume section, .print-resume header { display: block; margin: 0; padding: 0; }
+.print-resume h1, .print-resume h2, .print-resume h3, .print-resume h4 { line-height: 1.28; letter-spacing: normal; font-family: inherit; }
+
+.print-resume p { margin: 0 0 3pt; orphans: 2; widows: 2; }
+.print-resume a { color: #1f5fbf; text-decoration: underline; }
+.print-resume strong { font-weight: 700; }
+.print-resume i { font-style: normal; padding: 0 3pt; }
+
+.print-resume h1 { font-size: 28pt; line-height: 1.2; font-weight: 700; color: #1f3a5f; margin: 0; }
+.print-resume .pr-title { font-size: 14pt; color: #55606e; margin-bottom: 4pt; }
+.print-resume .pr-contact { margin-bottom: 6pt; }
+.print-resume #print-qr-code { float: right; }
+.print-resume #print-qr-code img { display: block; width: 70.5pt; height: 70.5pt; }
+
+.print-resume h2 {
+  font-size: 13pt; font-weight: 700; color: #1f3a5f;
+  text-transform: uppercase; letter-spacing: 1pt;
+  margin: 13pt 0 5pt; padding-bottom: 2pt;
+  border-bottom: 1pt solid #1f3a5f;
+  break-after: avoid;
+}
+.print-resume .pr-skills { display: grid; grid-template-columns: 81pt 1fr; row-gap: 2.5pt; margin: 0; }
+.print-resume .pr-skills dt { font-weight: 700; color: #1f3a5f; }
+.print-resume .pr-skills dd { margin: 0; }
+
+.print-resume .pr-job {
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-size: 11.5pt; font-weight: 400; color: #222b36;
+  margin: 8pt 0 2.5pt; break-after: avoid;
+}
+.print-resume .pr-job b, .print-resume .pr-job i { font-weight: 400; color: #1f3a5f; }
+.print-resume .pr-job time { font-size: 10.5pt; color: #55606e; white-space: nowrap; text-align: right; }
+.print-resume .pr-job time em { font-size: 10pt; }
+.print-resume h4 { font-size: 11pt; font-weight: 700; color: #1f3a5f; margin: 7pt 0 3pt; break-after: avoid; }
+
+.print-resume ul { list-style: none; margin: 0; padding: 0; }
+.print-resume li { position: relative; padding-left: 15pt; margin-bottom: 3.5pt; break-inside: avoid; }
+.print-resume li::before { content: "•"; position: absolute; left: 4pt; color: #1f3a5f; }
+.print-resume li em { font-size: 10pt; color: #55606e; }
+.print-resume .pr-dim { color: #55606e; }
+.print-resume .pr-lams { margin: 5pt 0 4pt; break-inside: avoid; break-after: avoid; }
+.print-resume .pr-cols { columns: 2; column-gap: 18pt; }
+.print-resume .pr-cols li { margin-bottom: 0.5pt; }
+
+/* print.html on screen: the resume as a sheet of paper. */
+@media screen {
+  .print-view body { background: var(--sand); padding: 0 16px 40px; }
+  .print-view .print-resume { max-width: 8.5in; margin: 0 auto; background: #fff; }
+}
+@media screen and (max-width: 640px) {
+  .print-view .print-resume { padding: 24px 20px; }
+  .print-resume .pr-job { display: block; }
+  .print-resume .pr-job time { display: block; text-align: left; }
+  .print-resume .pr-skills { grid-template-columns: 1fr; row-gap: 0; }
+  .print-resume .pr-skills dd { margin-bottom: 5pt; }
+  .print-resume .pr-cols { columns: 1; }
+  .print-resume a { overflow-wrap: anywhere; }
+}

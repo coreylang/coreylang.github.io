@@ -1,0 +1,66 @@
+# Changelog
+
+This site uses [semantic versioning](https://semver.org). The current version lives in `assets/version.js`.
+
+- **Patch** (2.0.x): fixes and wording changes
+- **Minor** (2.x.0): new projects, content or features
+- **Major** (x.0.0): a redesign
+
+## 2.3.3 (2026-12-28)
+
+- The new PHP ElevenLabs AI screenshot and other updated files now load without a manual refresh.
+
+## 2.3.2 (2026-12-28)
+
+- Updated the email address for Bob Lansink, including in the previous versions.
+
+## 2.3.1 (2026-12-28)
+
+- Removed the Links section from the resume, the print friendly version and the PDF.
+
+## 2.3.0 (2026-12-28)
+
+- Headers on every page now use one font, Red Hat Display.
+- Links are no longer underlined until you point at them.
+- Projects page: small labels and footer links are readable in dark colors.
+
+## 2.2.0 (2026-12-28)
+
+- Icons beside the location, phone, email, LinkedIn and GitHub links in all three views and the footer.
+
+## 2.1.0 (2026-12-28)
+
+- Added `print.html`, the print friendly version, with links to it beside every resume download.
+- The PDF is built from `print.html` by `tools/build-pdf.ps1`.
+- Exact start and end dates for every job. NovaTech is now Novatech Automation.
+- Added references: Bob Lansink, Dennis Carlson and Patrick Russo.
+- LinkedIn and GitHub links next to the contact details in The Desk and Concept view.
+- The Desk illustration: blue shirt and a shorter neck.
+- Previous versions are kept in `versions/` and linked in the footer.
+- New PHP ElevenLabs AI screenshot. Removed the brown line under the projects page header.
+
+## 2.0.0 (2026-12-28)
+
+- New design in blue, green and soft sand, with three views: The Desk (default), Side panel view and Concept view.
+- Animated illustration of Corey at work replaces the lightning, rain, wind, thunder and sparkles.
+- Print and PDF resume rebuilt to match the Word resume.
+- Added Texas Lawyer Referral Service (txlrs.org). New PHP ElevenLabs AI screenshot.
+- The Status is shown as no longer online.
+- Resume content now lives in one file, `assets/content.js`.
+- Version number added to the footer.
+
+## 1.x
+
+The original design. Version numbers were assigned afterwards from the commit history, and each one is kept in `versions/`. Andrew Angell and Robert Brunkow were removed from the references, and links to thestatus.dev were turned off because the domain expired.
+
+- 1.9.5 (2026-12-04): Dispatch and DMV Waiting Line projects, new phone number
+- 1.9.0 (2026-07-02): The Trout Shack project
+- 1.8.0 (2026-06-29): Beacon, Vigil and Resume Website projects
+- 1.7.0 (2026-06-19): projects page with screenshots
+- 1.6.0 (2026-05-21): PDF made from the print view, AJ Lang Property Management
+- 1.5.0 (2026-05-20): storm effects
+- 1.4.0 (2026-05-19): Home Buyer Nation added, resume PDF updated
+- 1.3.0 (2026-03-01): The Status added, resume PDF updated
+- 1.2.0 (2025-10-10): AWS and Google Cloud details
+- 1.1.0 (2025-09-09): printer friendly resume and education
+- 1.0.0 (2025-09-01): first release

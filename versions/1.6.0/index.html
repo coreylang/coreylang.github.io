@@ -1,0 +1,2104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4GREHHVJ5K"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-4GREHHVJ5K');
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="../../favicon.png">
+    <title>Christopher 'Corey' Lang - Software Engineer</title>
+    <meta name="description" content="Christopher 'Corey' Lang — full-stack software engineer in Shawnee, KS. 16+ years building web applications, RESTful APIs, and payment integrations with PHP, Laravel, Python, Node.js, React, and Vue." />
+    <meta name="author" content="Christopher 'Corey' Lang" />
+    <meta name="keywords" content="Corey Lang, Christopher Lang, software engineer, full-stack developer, PHP, Laravel, Python, Node.js, React, Vue, Shawnee KS, resume" />
+    <link rel="canonical" href="https://coreylang.github.io/" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Christopher 'Corey' Lang — Software Engineer" />
+    <meta property="og:description" content="Full-stack software engineer with 16+ years of experience in PHP, Laravel, Python, Node.js, React, and Vue." />
+    <meta property="og:url" content="https://coreylang.github.io/" />
+    <meta property="og:image" content="https://coreylang.github.io/favicon.png" />
+    <meta property="profile:first_name" content="Christopher" />
+    <meta property="profile:last_name" content="Lang" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Christopher 'Corey' Lang — Software Engineer" />
+    <meta name="twitter:description" content="Full-stack software engineer with 16+ years of experience in PHP, Laravel, Python, Node.js, React, and Vue." />
+    <meta name="twitter:image" content="https://coreylang.github.io/favicon.png" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Christopher Corey Lang",
+      "alternateName": "Corey Lang",
+      "jobTitle": "Software Engineer",
+      "url": "https://coreylang.github.io/",
+      "image": "https://coreylang.github.io/favicon.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Shawnee",
+        "addressRegion": "KS",
+        "addressCountry": "US"
+      },
+      "email": "coreylang.dev@gmail.com",
+      "sameAs": [
+        "https://github.com/coreylang",
+        "https://www.linkedin.com/in/corey-lang-2b3b28185/"
+      ]
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+    <style>
+      @keyframes typing {
+        from { width: 0 }
+        to { width: 100% }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1 }
+        50% { opacity: 0 }
+      }
+      @keyframes gradientShift {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+      @keyframes beigeToGray {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+      @keyframes flicker {
+        0% { opacity: 0; transform: scaleY(0.2); }
+        30% { opacity: 1; transform: scaleY(1.2); }
+        60% { opacity: 0.8; transform: scaleY(0.8); }
+        100% { opacity: 0; transform: scaleY(0); }
+      }
+      @keyframes strike {
+        0% { transform: scale(0.5) rotate(10deg); opacity: 0; }
+        30% { transform: scale(1.2) rotate(-10deg); opacity: 1; }
+        60% { transform: scale(0.9) rotate(5deg); opacity: 0.8; }
+        100% { transform: scale(0.5) rotate(0deg); opacity: 0; }
+      }
+      @keyframes screenFlash {
+        0%   { opacity: 0; }
+        8%   { opacity: 0.85; }
+        16%  { opacity: 0.1; }
+        24%  { opacity: 0.7; }
+        40%  { opacity: 0.05; }
+        100% { opacity: 0; }
+      }
+      @keyframes boltStrike {
+        0%   { opacity: 0; transform: translateX(0) scaleY(0.95); filter: brightness(2) drop-shadow(0 0 18px #fff) drop-shadow(0 0 36px #facc15); }
+        6%   { opacity: 1; transform: translateX(-3px) scaleY(1); }
+        12%  { opacity: 0.2; transform: translateX(2px) scaleY(1); }
+        18%  { opacity: 1; transform: translateX(0) scaleY(1); }
+        30%  { opacity: 0.9; filter: brightness(1.4) drop-shadow(0 0 14px #fff) drop-shadow(0 0 28px #facc15); }
+        70%  { opacity: 0.6; filter: brightness(1.1) drop-shadow(0 0 10px #facc15) drop-shadow(0 0 22px #f59e0b); }
+        100% { opacity: 0; transform: translateX(0) scaleY(1); filter: brightness(1) drop-shadow(0 0 4px #facc15); }
+      }
+
+      @layer utilities {
+        .page-break { page-break-before: always; }
+      }
+      @layer base {
+        @media print {
+          body {
+            font-size: 12pt;
+            line-height: 1.4;
+          }
+          a::after {
+            font-size: 10pt;
+          }
+        }
+      }
+
+      body {
+        overflow-x: hidden;
+      }
+      a {
+        text-decoration: none;
+      }
+
+      .typewriter {
+        overflow: hidden;
+        white-space: nowrap;
+        border-right: 2px solid white;
+        animation: typing 3s steps(30, end), blink 0.7s step-end infinite;
+      }
+      .animated-gradient {
+        background: linear-gradient(270deg, var(--grad-1, #6b21a8), var(--grad-2, #3b82f6));
+        background-size: 400% 400%;
+        animation: gradientShift 10s ease infinite;
+      }
+      .animated-sidebar {
+        background: linear-gradient(270deg, #f5f5dc, #d1d5db); /* beige to gray */
+        background-size: 400% 400%;
+        animation: beigeToGray 12s ease infinite;
+      }
+      .glow-link:hover {
+        text-shadow: 0 0 6px #3b82f6, 0 0 12px #3b82f6;
+      }
+      .lightning-bolt {
+        position: absolute;
+        width: 40px;
+        height: 80px;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='18' height='18'%3E%3Cpath fill='%23FACC15' d='M12 2l1.6 6.4L20 10l-6.4 1.6L12 18l-1.6-6.4L4 10l6.4-1.6L12 2z'/%3E%3C/svg%3E");
+        background-size: contain;
+        animation: strike 0.9s ease-out;
+        opacity: 0.9;
+        filter: drop-shadow(0 0 6px #facc15) drop-shadow(0 0 12px #facc15);
+      }
+      #full-lightning-stage {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 9999;
+        overflow: hidden;
+      }
+      .full-lightning-flash {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(ellipse at center, rgba(255,255,240,0.95) 0%, rgba(255,236,160,0.6) 30%, rgba(255,255,255,0) 75%);
+        animation: screenFlash 0.9s ease-out forwards;
+        mix-blend-mode: screen;
+      }
+      .full-lightning-bolt {
+        position: absolute;
+        top: 0;
+        height: 100vh;
+        width: auto;
+        animation: boltStrike 0.9s ease-out forwards;
+        transform-origin: top center;
+      }
+      @media print {
+        #full-lightning-stage { display: none !important; }
+      }
+      h1.full-name {
+        text-shadow: 2px 2px 0 #1e3a8a, 4px 4px 0 #9333ea;
+      }
+      .tech-stack {
+        padding-left: 19px;
+      }
+      ul.list-spaced li {
+        padding-bottom: 10px;
+      }
+      ul.list-spaced li:last-child {
+        padding-bottom: 0px;
+      }
+      @media (max-width: 767px) {
+        body > div {
+          margin-top: 0px !important;
+        }
+        aside {
+          border-top-left-radius: 0px !important;
+          border-bottom-left-radius: 0px !important;
+          order: 2;
+        }
+        main > section {
+          border-top-right-radius: 0px !important;
+        }
+        footer {
+          border-top: 0px;
+          margin-top: 0px !important;
+        }
+      }
+
+      /* Rain in header */
+      #lightning-container {
+        position: relative;
+        overflow: hidden;
+      }
+      #rain-stage {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        overflow: hidden;
+        transform: skewX(-14deg);
+        z-index: 1;
+        animation: windSway 7s ease-in-out infinite;
+      }
+      @keyframes windSway {
+        0%, 100% { transform: skewX(-10deg); }
+        50%      { transform: skewX(-20deg); }
+      }
+      #rain-stage.is-gusting {
+        animation: windGustBend 1.4s cubic-bezier(.22,.61,.36,1) forwards;
+      }
+      @keyframes windGustBend {
+        0%   { transform: skewX(-14deg); }
+        30%  { transform: skewX(-34deg); }
+        70%  { transform: skewX(-26deg); }
+        100% { transform: skewX(-14deg); }
+      }
+
+      /* Wind gusts — translucent curved wisps */
+      .wind-gust {
+        position: absolute;
+        left: 0;
+        height: 16px;
+        pointer-events: none;
+        z-index: 2;
+        overflow: visible;
+        filter: blur(0.4px);
+        animation: windWisp linear forwards;
+        opacity: 0;
+      }
+      @keyframes windWisp {
+        0%   { transform: translateX(-120%); opacity: 0; }
+        15%  { opacity: 1; }
+        85%  { opacity: 1; }
+        100% { transform: translateX(2200px); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wind-gust { display: none; }
+        #rain-stage { animation: none; }
+      }
+      .rain-drop {
+        position: absolute;
+        top: 0;
+        width: 1px;
+        background: linear-gradient(
+          180deg,
+          rgba(200, 220, 255, 0)   0%,
+          rgba(200, 220, 255, 0.4) 35%,
+          rgba(220, 235, 255, 0.9) 80%,
+          rgba(220, 235, 255, 0.1) 100%
+        );
+        border-radius: 2px;
+        animation: rainDrop linear infinite;
+        will-change: transform;
+      }
+      @keyframes rainDrop {
+        0%   { transform: translate3d(0, -60px, 0); }
+        100% { transform: translate3d(0, 320px, 0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #rain-stage { display: none; }
+      }
+
+      /* Scroll-reveal */
+      .reveal {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity 0.7s cubic-bezier(.2,.7,.3,1), transform 0.7s cubic-bezier(.2,.7,.3,1);
+        will-change: opacity, transform;
+      }
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .reveal { opacity: 1; transform: none; transition: none; }
+        #lightning-container::before { animation: none; }
+      }
+
+      /* Sparkle stage — keep sparkles viewport-wide above content */
+      #sparkle-stage {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 40;
+      }
+
+      /* Smooth anchor scrolling */
+      html { scroll-behavior: smooth; }
+
+      /* Skill chips */
+      .skill-chip {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.25rem 0.625rem;
+        border-radius: 9999px;
+        background: rgba(255, 255, 255, 0.65);
+        color: #1f2937;
+        font-size: 0.7rem;
+        font-weight: 500;
+        border: 1px solid rgba(0, 0, 0, 0.06);
+        transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, color 0.18s ease;
+        cursor: default;
+        letter-spacing: 0.01em;
+      }
+      .skill-chip:hover {
+        background: #ffffff;
+        color: #1e3a8a;
+        transform: translateY(-2px);
+        box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25), 0 0 14px rgba(59, 130, 246, 0.45);
+      }
+
+      /* Stat counters */
+      .stat-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 0.5rem;
+      }
+      .stat {
+        text-align: center;
+        padding: 0.75rem 0.5rem;
+        border-radius: 0.5rem;
+        background: linear-gradient(180deg, rgba(243,244,246,0.6), rgba(243,244,246,0));
+        transition: transform 0.2s ease;
+      }
+      .stat:hover { transform: translateY(-2px); }
+      .stat-value {
+        font-size: 1.875rem;
+        font-weight: 700;
+        background: linear-gradient(135deg, #3b82f6, #6b21a8);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        line-height: 1.1;
+      }
+      .stat-label {
+        font-size: 0.65rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #6b7280;
+        margin-top: 0.25rem;
+      }
+
+      /* Featured project cards */
+      .project-card {
+        display: block;
+        padding: 0.875rem 1rem;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 0.5rem;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        text-decoration: none;
+      }
+      .project-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.09);
+        border-color: rgba(59, 130, 246, 0.45);
+      }
+      .project-icon {
+        width: 2.25rem;
+        height: 2.25rem;
+        border-radius: 0.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.05rem;
+        color: #fff;
+        flex-shrink: 0;
+      }
+
+      /* Floating section nav dots */
+      #section-nav {
+        position: fixed;
+        top: 50%;
+        right: 1.25rem;
+        transform: translateY(-50%);
+        display: none;
+        flex-direction: column;
+        gap: 0.625rem;
+        z-index: 1000;
+      }
+      @media (min-width: 1024px) {
+        #section-nav { display: flex; }
+      }
+      .section-dot {
+        position: relative;
+        width: 10px;
+        height: 10px;
+        border-radius: 9999px;
+        background: rgba(55, 65, 81, 0.28);
+        transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+      }
+      .section-dot:hover {
+        background: rgba(59, 130, 246, 0.65);
+        transform: scale(1.4);
+      }
+      .section-dot.is-active {
+        background: #3b82f6;
+        transform: scale(1.5);
+        box-shadow: 0 0 10px rgba(59, 130, 246, 0.55);
+      }
+      .section-dot::after {
+        content: attr(data-label);
+        position: absolute;
+        right: 18px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(17, 24, 39, 0.92);
+        color: #fff;
+        padding: 0.25rem 0.5rem;
+        font-size: 0.65rem;
+        border-radius: 4px;
+        white-space: nowrap;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.15s ease;
+      }
+      .section-dot:hover::after { opacity: 1; }
+      @media print { #section-nav { display: none !important; } }
+
+      /* Deep-link highlight flash */
+      .highlight-flash {
+        animation: highlightFlash 2.6s ease-out;
+        border-radius: 6px;
+      }
+      @keyframes highlightFlash {
+        0%   { box-shadow: 0 0 0 0 rgba(59,130,246,0);   background-color: rgba(59,130,246,0); }
+        12%  { box-shadow: 0 0 0 10px rgba(59,130,246,0.5); background-color: rgba(59,130,246,0.08); }
+        100% { box-shadow: 0 0 0 0 rgba(59,130,246,0);   background-color: rgba(59,130,246,0); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .highlight-flash { animation: none; }
+      }
+
+      /* Print QR code */
+      #print-qr-code svg {
+        width: 96px;
+        height: 96px;
+        display: block;
+      }
+      #print-qr {
+        position: absolute;
+        top: 0;
+        right: 0;
+        text-align: center;
+      }
+
+      /* Sidebar monogram + socials */
+      .sidebar-monogram-wrap {
+        text-align: center;
+        margin-bottom: 0.5rem;
+      }
+      .sidebar-monogram {
+        width: 84px;
+        height: 84px;
+        margin: 0 auto;
+        border-radius: 9999px;
+        background: linear-gradient(135deg, #3b82f6, #6b21a8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-weight: 700;
+        font-size: 1.85rem;
+        letter-spacing: 0.06em;
+        text-shadow: 0 1px 2px rgba(0,0,0,0.25);
+        box-shadow: 0 0 0 4px rgba(255,255,255,0.7), 0 0 18px rgba(59,130,246,0.45);
+        animation: monogramHalo 3s ease-in-out infinite;
+        cursor: pointer;
+        transition: transform 0.15s ease;
+        user-select: none;
+      }
+      .sidebar-monogram:hover { transform: scale(1.05); }
+      .sidebar-monogram:active { transform: scale(0.95); }
+      .sidebar-monogram:focus-visible {
+        outline: 2px solid #facc15;
+        outline-offset: 4px;
+      }
+      @keyframes monogramHalo {
+        0%, 100% { box-shadow: 0 0 0 4px rgba(255,255,255,0.7), 0 0 18px rgba(59,130,246,0.42); }
+        50%      { box-shadow: 0 0 0 4px rgba(255,255,255,0.85), 0 0 30px rgba(124,58,237,0.6); }
+      }
+      .sidebar-socials {
+        display: flex;
+        justify-content: center;
+        gap: 0.625rem;
+        margin-top: 0.85rem;
+      }
+      .sidebar-socials a {
+        width: 2rem;
+        height: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 9999px;
+        background: rgba(255,255,255,0.6);
+        color: #374151;
+        transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+      }
+      .sidebar-socials a:hover {
+        background: #fff;
+        color: #1e3a8a;
+        transform: translateY(-2px);
+        box-shadow: 0 0 14px rgba(59,130,246,0.5);
+      }
+      .sidebar-socials svg { width: 1.05rem; height: 1.05rem; }
+
+      /* Sidebar glassmorphism */
+      .sidebar-glass {
+        background: rgba(255,255,255,0.42);
+        backdrop-filter: blur(14px) saturate(140%);
+        -webkit-backdrop-filter: blur(14px) saturate(140%);
+        border-radius: 0.875rem;
+        border: 1px solid rgba(255,255,255,0.55);
+        padding: 1.1rem 0.9rem;
+        box-shadow:
+          0 8px 32px rgba(31,38,135,0.12),
+          inset 0 1px 0 rgba(255,255,255,0.6);
+      }
+
+      /* Storm-themed bolt accent on sidebar section headings */
+      .sidebar-glass h2.text-xl {
+        display: flex;
+        align-items: center;
+        gap: 0.35rem;
+      }
+      .sidebar-glass h2.text-xl::before {
+        content: '';
+        display: inline-block;
+        width: 0.85rem;
+        height: 0.85rem;
+        background-color: #facc15;
+        -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2L4.09 12.97L11 13L9.5 22L20 9.5L13 9L15.5 2Z'/%3E%3C/svg%3E") no-repeat center / contain;
+                mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2L4.09 12.97L11 13L9.5 22L20 9.5L13 9L15.5 2Z'/%3E%3C/svg%3E") no-repeat center / contain;
+        filter: drop-shadow(0 0 3px rgba(250,204,21,0.7));
+        animation: boltPulse 2.4s ease-in-out infinite;
+      }
+      @keyframes boltPulse {
+        0%, 100% { opacity: 0.65; filter: drop-shadow(0 0 2px rgba(250,204,21,0.45)); }
+        50%      { opacity: 1;    filter: drop-shadow(0 0 6px rgba(250,204,21,0.95)); }
+      }
+
+      /* Sidebar right-edge pulse */
+      .sidebar-pulse {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        right: -10px;
+        width: 2px;
+        border-radius: 9999px;
+        background: linear-gradient(to bottom, transparent, rgba(250,204,21,0.18) 30%, rgba(250,204,21,0.18) 70%, transparent);
+        overflow: hidden;
+        pointer-events: none;
+      }
+      .sidebar-pulse::before {
+        content: '';
+        position: absolute;
+        left: -3px;
+        width: 8px;
+        height: 28%;
+        background: linear-gradient(to bottom, transparent, #facc15, transparent);
+        filter: blur(2px);
+        animation: pulseTravel 3.6s ease-in-out infinite;
+      }
+      @keyframes pulseTravel {
+        0%   { top: -30%; opacity: 0; }
+        12%  { opacity: 1; }
+        88%  { opacity: 1; }
+        100% { top: 100%; opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sidebar-monogram { animation: none; }
+        .sidebar-glass h2.text-xl::before { animation: none; opacity: 1; }
+        .sidebar-pulse { display: none; }
+      }
+      @media (max-width: 767px) {
+        .sidebar-pulse { display: none; }
+      }
+
+      /* Copyable contact items */
+      .copyable {
+        display: block;
+        width: 100%;
+        text-align: left;
+        background: none;
+        border: none;
+        padding: 0;
+        margin: 0;
+        color: inherit;
+        font: inherit;
+        cursor: pointer;
+        transition: color 0.15s ease, transform 0.15s ease;
+      }
+      .copyable:hover {
+        color: #1e3a8a;
+        transform: translateX(2px);
+      }
+      .copyable:focus-visible {
+        outline: 2px solid #3b82f6;
+        outline-offset: 2px;
+        border-radius: 4px;
+      }
+
+      /* Toast notifications */
+      #toast {
+        position: fixed;
+        bottom: 2rem;
+        left: 50%;
+        transform: translate(-50%, 30px);
+        background: rgba(17, 24, 39, 0.94);
+        color: #fff;
+        padding: 0.625rem 1rem;
+        border-radius: 0.5rem;
+        font-size: 0.85rem;
+        font-weight: 500;
+        z-index: 10001;
+        opacity: 0;
+        transition: opacity 0.25s ease, transform 0.25s ease;
+        pointer-events: none;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+      }
+      #toast.is-visible {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+      @media print { #toast { display: none !important; } }
+
+      /* Timeline progress fill */
+      .timeline { position: relative; }
+      .timeline::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -4px;
+        width: 4px;
+        height: var(--progress, 0%);
+        background: linear-gradient(to bottom, #3b82f6, #6b21a8);
+        transition: height 0.08s linear;
+        z-index: 1;
+        pointer-events: none;
+        box-shadow: 0 0 8px rgba(59,130,246,0.4);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .timeline::before { transition: none; }
+      }
+      @media print { .timeline::before { display: none; } }
+
+      /* Thunder toggle */
+      #thunder-toggle {
+        position: fixed;
+        bottom: 1rem;
+        right: 1rem;
+        z-index: 10000;
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 9999px;
+        background: rgba(255,255,255,0.9);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      #thunder-toggle:hover { transform: scale(1.08); background: #fff; }
+      #thunder-toggle svg { width: 1.25rem; height: 1.25rem; color: #374151; }
+      #thunder-toggle.is-on svg { color: #facc15; filter: drop-shadow(0 0 4px #facc15); }
+      #thunder-toggle .sound-waves { display: none; }
+      #thunder-toggle.is-on .mute-x { display: none; }
+      #thunder-toggle.is-on .sound-waves { display: inline; }
+      @media print { #thunder-toggle { display: none !important; } }
+    </style>
+    <script>
+      function parseResumeToJSON() {
+        const jsonView = document.getElementById('json-view');
+        if (jsonView.innerHTML) {
+          jsonView.innerHTML = '';
+          jsonView.style.display = 'hidden';
+          return;
+        }
+
+        const resume = {};
+        const name = document.querySelector('h1.full-name')?.textContent.trim();
+        const title = document.querySelector('p.title')?.textContent.trim();
+        resume.name = name;
+        resume.title = title;
+
+        const jobSections = document.querySelectorAll('.job');
+        resume.jobs = [];
+
+        jobSections.forEach(section => {
+          const heading = section.querySelector('h3').textContent.trim();
+          const jobTimeline = section.querySelector('time.job-timeline').textContent.trim();
+          const jobTitle = section.querySelector('p.job-title')?.textContent.trim();
+          const bullets = Array.from(section.querySelectorAll('ul > li')).map(li => li.textContent.trim());
+
+          if (heading && bullets.length) {
+            resume.jobs.push({
+              role: heading,
+              roleTimeline: jobTimeline,
+              roleTitle: jobTitle,
+              responsibilities: bullets
+            });
+          }
+        });
+
+        const output = document.createElement('pre');
+        output.className = 'w-1/2 mx-auto bg-gray-800 text-gray-100 p-4 rounded text-xs overflow-x-auto mt-3 mb-6 text-left';
+        output.innerHTML = JSON.stringify(resume, null, 2)
+                          .replaceAll('\\n', '<br/>');
+        jsonView.appendChild(output);
+        jsonView.style.display = 'block';
+      }
+
+      function createLightningBolt() {
+        const stage = document.getElementById('sparkle-stage');
+        if (!stage) return;
+        const bolt = document.createElement('div');
+        bolt.className = 'lightning-bolt';
+
+        const x = Math.random() * window.innerWidth;
+        const y = Math.random() * window.innerHeight;
+
+        bolt.style.left = `${x}px`;
+        bolt.style.top = `${y}px`;
+
+        stage.appendChild(bolt);
+
+        setTimeout(() => bolt.remove(), 600);
+      }
+
+      function generateBoltBranches() {
+        const segments = 6 + Math.floor(Math.random() * 4);
+        const w = 220, h = 1000;
+        const main = [[w / 2, 0]];
+        const forks = [];
+        for (let i = 1; i <= segments; i++) {
+          const ny = (h / segments) * i;
+          const nx = w / 2 + (Math.random() - 0.5) * w * 0.85;
+          main.push([nx, ny]);
+          if (Math.random() < 0.45 && i < segments) {
+            const bx = nx + (Math.random() - 0.5) * w * 0.7;
+            const by = ny + (h / segments) * (0.4 + Math.random() * 0.5);
+            const fork = [[nx, ny], [bx, by]];
+            if (Math.random() < 0.55) {
+              const bx2 = bx + (Math.random() - 0.5) * w * 0.4;
+              const by2 = by + (h / segments) * (0.3 + Math.random() * 0.4);
+              fork.push([bx2, by2]);
+            }
+            forks.push(fork);
+          }
+        }
+        return [main, ...forks];
+      }
+
+      function polygonForBranch(points, startWidth) {
+        const n = points.length;
+        if (n < 2) return '';
+        const widths = points.map((_, i) => startWidth * (1 - i / (n - 1)));
+        const perps = [];
+        for (let i = 0; i < n; i++) {
+          let dx, dy;
+          if (i === 0)            { dx = points[1][0] - points[0][0];     dy = points[1][1] - points[0][1]; }
+          else if (i === n - 1)   { dx = points[i][0] - points[i-1][0];   dy = points[i][1] - points[i-1][1]; }
+          else                    { dx = points[i+1][0] - points[i-1][0]; dy = points[i+1][1] - points[i-1][1]; }
+          const len = Math.hypot(dx, dy) || 1;
+          perps.push([-dy / len, dx / len]);
+        }
+        let d = '';
+        for (let i = 0; i < n - 1; i++) {
+          const half = widths[i] / 2;
+          const px = points[i][0] + perps[i][0] * half;
+          const py = points[i][1] + perps[i][1] * half;
+          d += (i === 0 ? 'M ' : 'L ') + px.toFixed(2) + ' ' + py.toFixed(2) + ' ';
+        }
+        d += 'L ' + points[n-1][0].toFixed(2) + ' ' + points[n-1][1].toFixed(2) + ' ';
+        for (let i = n - 2; i >= 0; i--) {
+          const half = widths[i] / 2;
+          const px = points[i][0] - perps[i][0] * half;
+          const py = points[i][1] - perps[i][1] * half;
+          d += 'L ' + px.toFixed(2) + ' ' + py.toFixed(2) + ' ';
+        }
+        d += 'Z';
+        return d;
+      }
+
+      function createFullPageLightning() {
+        const stage = document.getElementById('full-lightning-stage');
+        if (!stage) return;
+
+        const flash = document.createElement('div');
+        flash.className = 'full-lightning-flash';
+        stage.appendChild(flash);
+
+        const svgNS = 'http://www.w3.org/2000/svg';
+        const svg = document.createElementNS(svgNS, 'svg');
+        svg.setAttribute('class', 'full-lightning-bolt');
+        svg.setAttribute('viewBox', '0 0 220 1000');
+        svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+        svg.style.left = `${Math.random() * (window.innerWidth - 220)}px`;
+
+        const branches = generateBoltBranches();
+        branches.forEach((branch, idx) => {
+          const isMain = idx === 0;
+          const glowWidth = isMain ? 24 : 12;
+          const coreWidth = isMain ? 7  : 3.5;
+
+          const glow = document.createElementNS(svgNS, 'path');
+          glow.setAttribute('d', polygonForBranch(branch, glowWidth));
+          glow.setAttribute('fill', '#facc15');
+          glow.setAttribute('opacity', '0.5');
+
+          const core = document.createElementNS(svgNS, 'path');
+          core.setAttribute('d', polygonForBranch(branch, coreWidth));
+          core.setAttribute('fill', '#ffffff');
+
+          svg.appendChild(glow);
+          svg.appendChild(core);
+        });
+        stage.appendChild(svg);
+
+        setTimeout(() => {
+          flash.remove();
+          svg.remove();
+        }, 950);
+
+        playThunder();
+      }
+
+      /* Thunder rumble (synthesized brown noise) */
+      let thunderEnabled = false;
+      let thunderAudioCtx = null;
+
+      function ensureAudioCtx() {
+        if (!thunderAudioCtx) {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) thunderAudioCtx = new Ctx();
+        }
+        if (thunderAudioCtx && thunderAudioCtx.state === 'suspended') {
+          thunderAudioCtx.resume();
+        }
+        return thunderAudioCtx;
+      }
+
+      function playThunder() {
+        if (!thunderEnabled) return;
+        const ctx = ensureAudioCtx();
+        if (!ctx) return;
+
+        const duration = 1.8 + Math.random() * 1.2;
+        const bufferSize = Math.floor(ctx.sampleRate * duration);
+        const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+        const data = buffer.getChannelData(0);
+        let last = 0;
+        for (let i = 0; i < bufferSize; i++) {
+          const white = Math.random() * 2 - 1;
+          last = (last + 0.02 * white) / 1.02;
+          data[i] = last * 3.5;
+        }
+
+        const source = ctx.createBufferSource();
+        source.buffer = buffer;
+
+        const lowpass = ctx.createBiquadFilter();
+        lowpass.type = 'lowpass';
+        lowpass.frequency.value = 220;
+        lowpass.Q.value = 0.7;
+
+        const gain = ctx.createGain();
+        const now = ctx.currentTime;
+        gain.gain.setValueAtTime(0, now);
+        gain.gain.linearRampToValueAtTime(0.55, now + 0.08);
+        gain.gain.linearRampToValueAtTime(0.35, now + 0.4);
+        gain.gain.linearRampToValueAtTime(0.7, now + 0.55);
+        gain.gain.exponentialRampToValueAtTime(0.0008, now + duration);
+
+        source.connect(lowpass).connect(gain).connect(ctx.destination);
+        source.start(now);
+        source.stop(now + duration + 0.1);
+      }
+
+      function setupThunderToggle() {
+        const btn = document.getElementById('thunder-toggle');
+        if (!btn) return;
+        try {
+          thunderEnabled = localStorage.getItem('thunderEnabled') === 'true';
+        } catch (_) {}
+        btn.classList.toggle('is-on', thunderEnabled);
+        btn.setAttribute('aria-pressed', String(thunderEnabled));
+        btn.addEventListener('click', () => {
+          thunderEnabled = !thunderEnabled;
+          try { localStorage.setItem('thunderEnabled', String(thunderEnabled)); } catch (_) {}
+          btn.classList.toggle('is-on', thunderEnabled);
+          btn.setAttribute('aria-pressed', String(thunderEnabled));
+          if (thunderEnabled) ensureAudioCtx();
+        });
+      }
+
+      /* Scroll-reveal */
+      function setupScrollReveal() {
+        const targets = document.querySelectorAll('.job, .education');
+        if (!('IntersectionObserver' in window)) {
+          targets.forEach(el => el.classList.add('is-visible'));
+          return;
+        }
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+        targets.forEach(el => {
+          el.classList.add('reveal');
+          observer.observe(el);
+        });
+      }
+
+      /* Stat counters — animate when scrolled into view */
+      function animateCount(el) {
+        const target = parseInt(el.dataset.count, 10) || 0;
+        const suffix = el.dataset.suffix || '';
+        const duration = 1400;
+        const start = performance.now();
+        function step(now) {
+          const t = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - t, 3);
+          el.textContent = Math.round(target * eased) + suffix;
+          if (t < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      function setupStats() {
+        const stats = document.querySelectorAll('.stat-value');
+        if (!stats.length) return;
+        if (!('IntersectionObserver' in window)) {
+          stats.forEach(animateCount);
+          return;
+        }
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach(e => {
+            if (e.isIntersecting) {
+              animateCount(e.target);
+              obs.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.4 });
+        stats.forEach(s => obs.observe(s));
+      }
+
+      /* Floating section-nav active state */
+      function setupSectionNav() {
+        const dots = document.querySelectorAll('.section-dot');
+        if (!dots.length) return;
+        const targets = Array.from(dots)
+          .map(d => ({ dot: d, el: document.getElementById(d.dataset.target) }))
+          .filter(t => t.el);
+        if (!targets.length) return;
+
+        let ticking = false;
+        function update() {
+          // Use a small, viewport-independent activation line near the top of
+          // the viewport. Must stay smaller than the first non-Top section's
+          // top edge so that scrolling fully back to the top reactivates "Top".
+          const line = Math.min(window.innerHeight * 0.2, 200);
+          let active = targets[0];
+          for (const t of targets) {
+            if (t.el.getBoundingClientRect().top <= line) active = t;
+          }
+          // When scrolled to the bottom, always activate the last section
+          if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) {
+            active = targets[targets.length - 1];
+          }
+          targets.forEach(t => t.dot.classList.toggle('is-active', t === active));
+          ticking = false;
+        }
+        function requestUpdate() {
+          if (!ticking) {
+            requestAnimationFrame(update);
+            ticking = true;
+          }
+        }
+        window.addEventListener('scroll', requestUpdate, { passive: true });
+        window.addEventListener('resize', requestUpdate, { passive: true });
+        update();
+      }
+
+      /* Toast */
+      function showToast(message) {
+        let toast = document.getElementById('toast');
+        if (!toast) {
+          toast = document.createElement('div');
+          toast.id = 'toast';
+          document.body.appendChild(toast);
+        }
+        toast.textContent = message;
+        toast.classList.add('is-visible');
+        clearTimeout(toast._timer);
+        toast._timer = setTimeout(() => {
+          toast.classList.remove('is-visible');
+        }, 1800);
+      }
+
+      /* Click-to-copy contact items */
+      function setupCopyable() {
+        document.querySelectorAll('.copyable').forEach(el => {
+          el.addEventListener('click', async () => {
+            const text = el.dataset.copy;
+            if (!text) return;
+            try {
+              await navigator.clipboard.writeText(text);
+              showToast(`Copied: ${text}`);
+            } catch (_) {
+              const ta = document.createElement('textarea');
+              ta.value = text;
+              ta.style.position = 'fixed';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.select();
+              try { document.execCommand('copy'); showToast(`Copied: ${text}`); }
+              catch (_) { showToast('Copy failed'); }
+              ta.remove();
+            }
+          });
+        });
+      }
+
+      /* Timeline progress fill */
+      function setupTimelineProgress() {
+        const timeline = document.querySelector('.timeline');
+        if (!timeline) return;
+        let ticking = false;
+        function update() {
+          const rect = timeline.getBoundingClientRect();
+          const line = window.innerHeight * 0.5;
+          const progress = Math.max(0, Math.min(1, (line - rect.top) / rect.height));
+          timeline.style.setProperty('--progress', (progress * 100) + '%');
+          ticking = false;
+        }
+        window.addEventListener('scroll', () => {
+          if (!ticking) { requestAnimationFrame(update); ticking = true; }
+        }, { passive: true });
+        window.addEventListener('resize', update);
+        update();
+      }
+
+      /* Konami code → storm mode */
+      function triggerStormMode() {
+        showToast('⚡ STORM MODE ⚡');
+        const wasEnabled = thunderEnabled;
+        thunderEnabled = true;
+        ensureAudioCtx();
+        const duration = 6000;
+        const start = Date.now();
+        (function pulse() {
+          if (Date.now() - start > duration) {
+            thunderEnabled = wasEnabled;
+            return;
+          }
+          createFullPageLightning();
+          for (let i = 0; i < 6; i++) createLightningBolt();
+          setTimeout(pulse, 320 + Math.random() * 380);
+        })();
+      }
+
+      /* Click the monogram → mini storm */
+      function setupMonogramStorm() {
+        const monogram = document.querySelector('.sidebar-monogram');
+        if (!monogram) return;
+        let firing = false;
+        function fire() {
+          if (firing) return;
+          firing = true;
+          const wasEnabled = thunderEnabled;
+          thunderEnabled = true;
+          ensureAudioCtx();
+          createFullPageLightning();
+          for (let i = 0; i < 14; i++) {
+            setTimeout(createLightningBolt, i * 70);
+          }
+          setTimeout(createFullPageLightning, 450);
+          setTimeout(() => {
+            thunderEnabled = wasEnabled;
+            firing = false;
+          }, 1500);
+        }
+        monogram.addEventListener('click', fire);
+        monogram.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            fire();
+          }
+        });
+      }
+
+      function setupKonami() {
+        const code = ['ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowLeft','ArrowRight','ArrowLeft','ArrowRight','KeyB','KeyA'];
+        let pos = 0;
+        document.addEventListener('keydown', (e) => {
+          if (e.code === code[pos]) {
+            pos++;
+            if (pos === code.length) {
+              pos = 0;
+              triggerStormMode();
+            }
+          } else {
+            pos = (e.code === code[0]) ? 1 : 0;
+          }
+        });
+      }
+
+      /* Time-of-day adaptive header gradient */
+      function setupTimeOfDay() {
+        const hour = new Date().getHours();
+        let g1, g2;
+        if (hour >= 5 && hour < 9) {        // dawn
+          g1 = '#a78bfa'; g2 = '#60a5fa';
+        } else if (hour >= 9 && hour < 17) { // day
+          g1 = '#6b21a8'; g2 = '#3b82f6';
+        } else if (hour >= 17 && hour < 20) {// dusk
+          g1 = '#be185d'; g2 = '#7c3aed';
+        } else {                             // night
+          g1 = '#1e1b4b'; g2 = '#0c1929';
+        }
+        document.documentElement.style.setProperty('--grad-1', g1);
+        document.documentElement.style.setProperty('--grad-2', g2);
+      }
+
+      /* Deep-link highlighting: ?company=hbnation */
+      function setupDeepLink() {
+        const params = new URLSearchParams(window.location.search);
+        const key = params.get('company');
+        if (!key) return;
+        const safe = (window.CSS && CSS.escape) ? CSS.escape(key) : key.replace(/[^a-zA-Z0-9_-]/g, '');
+        const target = document.querySelector(`.job[data-company="${safe}"]`);
+        if (!target) return;
+        target.classList.add('is-visible');
+        setTimeout(() => {
+          target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          setTimeout(() => {
+            target.classList.add('highlight-flash');
+            setTimeout(() => target.classList.remove('highlight-flash'), 2700);
+          }, 600);
+        }, 250);
+      }
+
+      /* Print QR code */
+      function setupPrintQR() {
+        if (typeof qrcode !== 'function') return;
+        const target = document.getElementById('print-qr-code');
+        if (!target) return;
+        try {
+          const qr = qrcode(0, 'M');
+          qr.addData('https://coreylang.github.io');
+          qr.make();
+          target.innerHTML = qr.createSvgTag(4, 0);
+        } catch (_) { /* ignore */ }
+      }
+
+      function setupCopyrightYear() {
+        const el = document.getElementById('copyright-year');
+        if (el) el.textContent = new Date().getFullYear();
+      }
+
+      /* Wind — ambient wisps + periodic gusts that bend the rain */
+      function spawnWindWisp(parent) {
+        const svgNS = 'http://www.w3.org/2000/svg';
+        const svg = document.createElementNS(svgNS, 'svg');
+        svg.setAttribute('class', 'wind-gust');
+        svg.setAttribute('viewBox', '0 0 200 20');
+        svg.setAttribute('preserveAspectRatio', 'none');
+
+        const length = 90 + Math.random() * 140;
+        const topPct = 5 + Math.random() * 85;
+        const opacity = 0.3 + Math.random() * 0.45;
+        const duration = 0.7 + Math.random() * 0.7;
+
+        svg.style.top = topPct + '%';
+        svg.style.width = length + 'px';
+        svg.style.animationDuration = duration + 's';
+
+        const path = document.createElementNS(svgNS, 'path');
+        const wave = (Math.random() - 0.5) * 10;
+        const wave2 = (Math.random() - 0.5) * 6;
+        path.setAttribute('d', `M 0 10 Q 50 ${10 + wave}, 100 10 T 200 ${10 + wave2}`);
+        path.setAttribute('stroke', `rgba(255, 255, 255, ${opacity})`);
+        path.setAttribute('stroke-width', '1.1');
+        path.setAttribute('stroke-linecap', 'round');
+        path.setAttribute('fill', 'none');
+        svg.appendChild(path);
+
+        parent.appendChild(svg);
+        setTimeout(() => svg.remove(), duration * 1000 + 250);
+      }
+
+      function setupWind() {
+        const header = document.getElementById('lightning-container');
+        if (!header) return;
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const rainStage = document.getElementById('rain-stage');
+
+        // Ambient wisps — sparse, constant
+        setInterval(() => {
+          if (Math.random() < 0.55) spawnWindWisp(header);
+        }, 1400);
+
+        // Periodic gusts — burst of wisps + rain bend
+        function scheduleGust() {
+          const delay = 3500 + Math.random() * 4500;
+          setTimeout(() => {
+            const burst = 2 + Math.floor(Math.random() * 3);
+            for (let i = 0; i < burst; i++) {
+              setTimeout(() => spawnWindWisp(header), i * 90 + Math.random() * 60);
+            }
+            if (rainStage) {
+              rainStage.classList.remove('is-gusting');
+              void rainStage.offsetWidth; // restart animation
+              rainStage.classList.add('is-gusting');
+              setTimeout(() => rainStage.classList.remove('is-gusting'), 1500);
+            }
+            scheduleGust();
+          }, delay);
+        }
+        scheduleGust();
+      }
+
+      /* Rain — individual streaks with varied speed, length, and opacity */
+      function setupRain() {
+        const container = document.getElementById('lightning-container');
+        if (!container) return;
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        const stage = document.createElement('div');
+        stage.id = 'rain-stage';
+        stage.setAttribute('aria-hidden', 'true');
+        container.appendChild(stage);
+
+        const COUNT = 90;
+        for (let i = 0; i < COUNT; i++) {
+          const drop = document.createElement('span');
+          drop.className = 'rain-drop';
+          const duration = 0.45 + Math.random() * 0.7;
+          drop.style.left = (Math.random() * 115 - 5) + '%';
+          drop.style.height = (12 + Math.random() * 28) + 'px';
+          drop.style.opacity = String(0.25 + Math.random() * 0.55);
+          drop.style.animationDuration = duration + 's';
+          drop.style.animationDelay = (-Math.random() * duration) + 's';
+          stage.appendChild(drop);
+        }
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        setupCopyrightYear();
+        setupRain();
+        setupWind();
+        setupTimeOfDay();
+        setupThunderToggle();
+        setupScrollReveal();
+        setupStats();
+        setupSectionNav();
+        setupCopyable();
+        setupTimelineProgress();
+        setupKonami();
+        setupMonogramStorm();
+        setupPrintQR();
+        setupDeepLink();
+      });
+
+      setInterval(() => {
+        if (Math.random() < 0.040) createLightningBolt();
+      }, 100);
+
+      setInterval(() => {
+        if (Math.random() < 0.06) createFullPageLightning();
+      }, 1500);
+    </script>
+  </head>
+  <body class="bg-gray-100 text-gray-800 font-sans antialiased">
+<div class="archive-bar" style="position:relative;z-index:1000;background:#1c2e44;color:#fff;padding:10px 16px;text-align:center;font:16px/1.4 Calibri,Carlito,'Segoe UI',sans-serif">Version 1.6.0 from May 21, 2026. Contact details and links may be out of date. <a href="../../index.html" style="color:#fff;font-weight:700;text-decoration:none">Go to the current resume</a></div><style>@media print { .archive-bar { display: none !important; } }</style>
+    <div id="full-lightning-stage" aria-hidden="true"></div>
+    <div id="sparkle-stage" aria-hidden="true"></div>
+    <nav id="section-nav" aria-label="Section navigation">
+      <a href="#lightning-container" data-target="lightning-container" data-label="Top" class="section-dot" aria-label="Top"></a>
+      <a href="#featured" data-target="featured" data-label="Featured Projects" class="section-dot" aria-label="Featured Projects"></a>
+      <a href="#jobs" data-target="jobs" data-label="Job History" class="section-dot" aria-label="Job History"></a>
+      <a href="#education" data-target="education" data-label="Education" class="section-dot" aria-label="Education"></a>
+    </nav>
+    <button id="thunder-toggle" type="button" aria-label="Toggle thunder sound" title="Toggle thunder sound">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+        <g class="mute-x">
+          <line x1="22" y1="9" x2="16" y2="15"></line>
+          <line x1="16" y1="9" x2="22" y2="15"></line>
+        </g>
+        <g class="sound-waves">
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </g>
+      </svg>
+    </button>
+    <div class="max-w-6xl mx-auto mt-10 bg-white shadow-md rounded-lg grid grid-cols-1 md:grid-cols-3 print:hidden">
+      <aside class="md:col-span-1 text-white px-5 pt-6 pb-6 rounded-tl-lg rounded-bl-lg animated-sidebar">
+       <div class="md:sticky md:top-4 relative">
+        <div class="sidebar-glass space-y-5">
+        <div class="sidebar-monogram-wrap">
+          <div class="sidebar-monogram" role="button" tabindex="0" aria-label="Trigger a storm" title="Click for a storm"><span>CL</span></div>
+          <div class="sidebar-socials">
+            <a href="https://github.com/coreylang" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.26.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.082-.729.082-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.996.108-.775.418-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 013.003-.404c1.02.005 2.047.138 3.003.404 2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.804 5.625-5.475 5.92.43.37.823 1.102.823 2.222v3.293c0 .32.218.694.825.576C20.565 21.796 24 17.297 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/corey-lang-2b3b28185/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.062 2.062 0 112.063 2.065zm1.778 13.019H3.555V9h3.56v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+            <a href="mailto:coreylang.dev@gmail.com" aria-label="Email" title="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="text-sm text-gray-700 space-y-1">
+          <h2 class="text-xl font-semibold text-gray-800 mb-2">Contact</h2>
+          <p>📍 Shawnee, KS</p>
+          <button type="button" class="copyable" data-copy="(816) 506-0057" title="Click to copy">📞 (816) 506-0057</button>
+          <button type="button" class="copyable" data-copy="coreylang.dev@gmail.com" title="Click to copy">📧 coreylang.dev@gmail.com</button>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold text-gray-800 mb-2">Profile</h2>
+          <ul class="list-disc list-inside text-gray-700 text-sm">
+            <li>Goes by middle name "Corey"</li>
+            <li>Born February 5th, 1985</li>
+            <li>16+ years of professional development experience</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold text-gray-800 mb-2">Skills</h2>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="skill-chip">PHP</span>
+            <span class="skill-chip">Laravel</span>
+            <span class="skill-chip">CodeIgniter</span>
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">Django</span>
+            <span class="skill-chip">Flask</span>
+            <span class="skill-chip">Node.js</span>
+            <span class="skill-chip">Express</span>
+            <span class="skill-chip">Fastify</span>
+            <span class="skill-chip">TypeScript</span>
+            <span class="skill-chip">JavaScript</span>
+            <span class="skill-chip">React</span>
+            <span class="skill-chip">VueJS</span>
+            <span class="skill-chip">Angular</span>
+            <span class="skill-chip">NextJS</span>
+            <span class="skill-chip">Astro</span>
+            <span class="skill-chip">Tailwind CSS</span>
+            <span class="skill-chip">HTML5</span>
+            <span class="skill-chip">CSS3</span>
+            <span class="skill-chip">C / C++</span>
+            <span class="skill-chip">Perl</span>
+            <span class="skill-chip">MySQL</span>
+            <span class="skill-chip">MariaDB</span>
+            <span class="skill-chip">PostgreSQL</span>
+            <span class="skill-chip">Redis</span>
+            <span class="skill-chip">Prisma</span>
+            <span class="skill-chip">Linux</span>
+            <span class="skill-chip">Apache</span>
+            <span class="skill-chip">AWS</span>
+            <span class="skill-chip">GCP</span>
+            <span class="skill-chip">Docker</span>
+            <span class="skill-chip">Git</span>
+          </div>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold text-gray-800 mb-2">Education</h2>
+          <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
+            <li>PayPal Certified Developer (2010)</li>
+            <li>JCCC – Computer Engineering (2003–2005)</li>
+            <li>SM Northwest High School (1999–2003)</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold text-gray-800 mb-2">References</h2>
+          <ul class="text-gray-700 text-sm space-y-2">
+            <li><strong>Bob Lansink</strong> – (214) 673-6702 · boblansink@gmail.com</li>
+            <li><strong>Patrick Russo</strong> – (913) 451-1880 · patrick.russo@novatechautomation.com</li>
+          </ul>
+        </div>
+        </div>
+        <div class="sidebar-pulse" aria-hidden="true"></div>
+       </div>
+      </aside>
+      <main class="md:col-span-2">
+        <section id="lightning-container" class="animated-gradient py-7 px-6 text-center text-white rounded-tr-lg">
+          <div class="absolute inset-0 opacity-10"></div>
+          <div class="relative z-10">
+            <h1 class="full-name text-5xl font-bold mb-6 tracking-tight antialiased relative z-10 text-white chrome-glimmer">
+              Christopher "Corey" Lang
+            </h1>
+            <p class="title text-xl font-medium mb-4 typewriter w-fit mx-auto">
+              Software Engineer
+            </p>
+            <p class="text-sm text-gray-200 italic">
+              <span class="text-green-400">~/projects</span> $ npm run build
+            </p>
+          </div>
+        </section>
+        <section class="px-6 pt-6 pb-2">
+          <div class="stat-grid">
+            <div class="stat">
+              <div class="stat-value" data-count="16" data-suffix="+">0</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat">
+              <div class="stat-value" data-count="8">0</div>
+              <div class="stat-label">Roles</div>
+            </div>
+            <div class="stat">
+              <div class="stat-value" data-count="30" data-suffix="+">0</div>
+              <div class="stat-label">Technologies</div>
+            </div>
+          </div>
+        </section>
+        <section id="featured" class="px-6 pt-4 pb-2">
+          <h2 class="text-2xl font-bold text-gray-900 mb-3">Featured Projects</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3">
+            <a href="https://hbnation.co" target="_blank" rel="noopener" class="project-card group">
+              <div class="flex items-start gap-3">
+                <div class="project-icon" style="background:#2B3679">🏠</div>
+                <div class="flex-1 min-w-0">
+                  <h3 class="font-semibold text-gray-900 text-sm group-hover:text-blue-700 transition-colors">Home Buyer Nation</h3>
+                  <p class="text-xs text-gray-600 mt-0.5">Real estate platform — a Zillow alternative.</p>
+                  <p class="text-[0.65rem] text-gray-400 mt-1 uppercase tracking-wider">Laravel · Vue · MySQL</p>
+                </div>
+              </div>
+            </a>
+            <a title="No longer online" class="project-card group">
+              <div class="flex items-start gap-3">
+                <div class="project-icon bg-red-600">📺</div>
+                <div class="flex-1 min-w-0">
+                  <h3 class="font-semibold text-gray-900 text-sm group-hover:text-red-600 transition-colors">The Status</h3>
+                  <p class="text-xs text-gray-600 mt-0.5">Real-time order tracking for service businesses.</p>
+                  <p class="text-[0.65rem] text-gray-400 mt-1 uppercase tracking-wider">TypeScript · React · Prisma</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://ajlang.org" target="_blank" rel="noopener" class="project-card group">
+              <div class="flex items-start gap-3">
+                <div class="project-icon bg-green-700">🏡</div>
+                <div class="flex-1 min-w-0">
+                  <h3 class="font-semibold text-gray-900 text-sm group-hover:text-green-700 transition-colors">AJ Lang Property Mgmt</h3>
+                  <p class="text-xs text-gray-600 mt-0.5">Property management company website with listings &amp; contact.</p>
+                  <p class="text-[0.65rem] text-gray-400 mt-1 uppercase tracking-wider">Laravel · React · Inertia.js</p>
+                </div>
+              </div>
+            </a>
+            <a href="https://coreylang.github.io/php-elevenlabs-ai/" target="_blank" rel="noopener" class="project-card group">
+              <div class="flex items-start gap-3">
+                <div class="project-icon bg-purple-600">🎙️</div>
+                <div class="flex-1 min-w-0">
+                  <h3 class="font-semibold text-gray-900 text-sm group-hover:text-purple-700 transition-colors">PHP ElevenLabs AI</h3>
+                  <p class="text-xs text-gray-600 mt-0.5">Open-source PHP library for the ElevenLabs API.</p>
+                  <p class="text-[0.65rem] text-gray-400 mt-1 uppercase tracking-wider">PHP · Open Source</p>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+        <section id="jobs" class="p-6">
+          <h2 class="text-2xl font-bold text-gray-900 mb-1">Job History & Projects</h2>
+        </section>
+        <section class="max-w-4xl mx-auto px-6 pt-1 pb-6">
+          <div class="timeline relative border-l-4 border-gray-300 pl-6 space-y-12">
+            <!-- Home Buyer Nation -->
+            <div class="job relative" data-company="hbnation">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-teal-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2025 – Present</time>
+              <h3 class="text-xl font-semibold text-gray-800">Home Buyer Nation</h3>
+              <p class="job-title text-sm text-gray-600">Full-Stack Developer — <a href="https://hbnation.co" target="_blank" class="text-blue-600">hbnation.co</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>Building a full-featured real estate platform as an alternative to Zillow, enabling users to search, list, and manage residential properties.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Laravel 11, VueJS, Tailwind CSS, MySQL]</span>
+                </li>
+                <li>Architecting and developing RESTful APIs powering property search, user authentication, and listing management workflows.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[PHP, Laravel 11, REST API]</span>
+                </li>
+                <li>Designing and implementing responsive, production-grade UI components and pages using VueJS and Tailwind CSS.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[VueJS, Tailwind CSS, Font Awesome]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- AJ Lang Property Management -->
+            <div class="job relative" data-company="ajlang">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-green-700 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2025 – Present</time>
+              <h3 class="text-xl font-semibold text-gray-800">AJ Lang Property Management</h3>
+              <p class="job-title text-sm text-gray-600">Full-Stack Developer — <a href="https://ajlang.org" target="_blank" class="text-blue-600">ajlang.org</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>Designed and developed a property management company website featuring rental property listings (houses, townhomes, apartments, commercial), a contact form, FAQ, and admin management section.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Laravel, React, Inertia.js, TypeScript, Tailwind CSS, MySQL]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- The Status -->
+            <div class="job relative" data-company="thestatus">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-red-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2025 – 2026</time>
+              <h3 class="text-xl font-semibold text-gray-800">The Status</h3>
+              <p class="job-title text-sm text-gray-600">Full-Stack Developer — <a title="No longer online" class="text-blue-600">thestatus.dev</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>Built a real-time order tracking system for service businesses, displaying order status progression on customer-facing TV monitors.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[TypeScript, Express.js, Prisma, MySQL]</span>
+                </li>
+                <li>Developed cross-platform mobile app (The Status Lite) with real-time polling and professional customer-facing UI.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Flutter, Dart, Android, iOS]</span>
+                </li>
+                <li>Built React web dashboard with JWT authentication for order management, custom status labels, analytics, and notifications.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[React, Vite, Tailwind CSS, JWT]</span>
+                </li>
+                <li>Designed RESTful API with dual authentication system — JWT for dashboard users and API keys for external POS integrations via webhooks.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Node.js, Express.js, TypeScript, Prisma ORM]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- AFCA -->
+            <div class="job relative" data-company="afca-2025">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-purple-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2025</time>
+              <h3 class="text-xl font-semibold text-gray-800">AFCA</h3>
+              <p class="job-title text-sm text-gray-600">Senior Software Developer — <a href="https://afca.io" target="_blank" class="text-blue-600">afca.io</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>Architected and deployed a scalable conversational AI voice call platform leveraging speech recognition APIs for seamless automation.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL PHP]</span>
+                </li>
+                <li>Architected and implemented a conversational AI API using PHP CodeIgniter to enable seamless, automated interactions.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL PHP]</span>
+                </li>
+                <li>
+                  Enhanced and maintained the Legal Aid Management System (LAMS) for a consortium of legal firms, improving functionality and operational efficiency. 
+                  The MySQL database is hosted with AWS RDS, and AWS Aurora. The front-end is React Remix hosted on Google Cloud Run.
+                  <br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery, AWS RDS, AWS Aurora, GCP Run]</span>
+                </li>
+                <li>
+                  Provisioned and configured new Compute Engine virtual machines on Google Cloud Platform (GCP) to support the Legal Aid Management System (LAMS).<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[cPanel, AlmaLinux]</span>
+                </li>
+                <li>Led a team of four developers, providing code reviews, technical guidance, and ongoing support to ensure high‑quality deliverables.</li>
+              </ul>
+            </div>
+
+            <!-- NovaTech -->
+            <div class="job relative" data-company="novatech">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-blue-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2020 - 2025</time>
+              <h3 class="text-xl font-semibold text-gray-800">NovaTech</h3>
+              <p class="job-title text-sm text-gray-600">Web Developer Engineer — <a href="https://novatechautomation.com" target="_blank" class="text-blue-600">novatechautomation.com</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>
+                  Designed, developed, and maintained the Orion web application—built with Python, CherryPy, and PostgreSQL to configure and manage Orion product hardware servers.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, PostgreSQL, Cherrypy, HTML5, CSS3, Bootstrap, jQuery]</span>
+                </li>
+                <li>
+                  Designed, developed, and maintained the Kronos Satellite Clock web application—built with Python and Flask to configure and manage Kronos satellite hardware servers.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, Flask, HTML5, CSS3, Bootstrap, jQuery]</span>
+                </li>
+                <li>
+                  Designed, developed, and maintained the NovaTech product support website, enabling customers to authenticate via email or legacy credentials and securely download firmware updates.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, MySQL, Django, HTML5, CSS3, TailwindCSS, jQuery]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- The Lead Group -->
+            <div class="job relative" data-company="leadgroup">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-green-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2020 - 2020</time>
+              <h3 class="text-xl font-semibold text-gray-800">The Lead Group</h3>
+              <p class="job-title text-sm text-gray-600">Full Stack Developer — <a href="https://theleadgroup.com" target="_blank" class="text-blue-600">theleadgroup.com</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>
+                  Developed, and maintained multiple PHP Laravel–based analytical applications to support data-driven decision-making.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, VueJS, jQuery]</span>
+                </li>
+                <li>
+                  Developed, and enhanced a lead‑generation API utilizing PHP Laravel to improve performance and scalability.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Laravel]</span>
+                </li>
+                <li>
+                  Developed, and maintained multiple front‑end lead‑generation websites to enhance user engagement and conversion rates.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[React, Javascript, Typescript, HTML5, CSS3]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- AFCA -->
+            <div class="job relative" data-company="afca">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-red-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2011 - 2020</time>
+              <h3 class="text-xl font-semibold text-gray-800">AFCA</h3>
+              <p class="job-title text-sm text-gray-600">Senior Software Developer — <a href="https://afca.io" target="_blank" class="text-blue-600">afca.io</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 mb-4 text-sm">
+                <li>Developed and maintained web applications for both for‑profit and non‑profit law firms, supporting their operational and client service needs.<br/>
+                  <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, JavaScript, HTML5, CSS3, jQuery, GPC, AWS]</span>
+                </li>
+                <li>Provided daily technical support for all applications. Monday thru Sunday.</li>
+                <li>Provided on‑site networking and IT support at AFCA’s Houston office, ensuring reliable system performance and minimal downtime.</li>
+                <li>Provided instruction and hands‑on training to paid interns at AFCA’s Iowa State University campus office in 2015.</li>
+                <li>Led and managed a team of four developers, providing code reviews, mentorship, and technical guidance to ensure high‑quality deliverables.</li>
+              </ul>
+              <h4 class="text-md font-semibold text-gray-800 mb-2">Legal Aid Management System (LAMS)</h4>
+              <p class="text-gray-700 mb-4 text-sm">
+                The Legal Aid Management System (LAMS) is a PHP application built on the CodeIgniter framework to streamline daily operations for law firms. Hosted on Google Cloud Platform, 
+                it leverages MySQL and Redis for data storage and incorporates components developed in PHP, C#, JavaScript, Python, and Google Apps Script. Some of the application features include:
+              </p>
+              <ul class="list-disc list-inside text-gray-700 text-sm mb-2">
+                <li>Contact and client data</li>
+                <li>Client case data</li>
+                <li>Manual and automatic billing</li>
+                <li>User/Employee time tracking</li>
+                <li>Document management and filing system</li>
+                <li>Legal document drafting and generation</li>
+                <li>Full VOIP call system</li>
+                <li>Dynamic client portal and data entry</li>
+                <li>Work queues and attorney consultations</li>
+                <li>Business and efficiency reports</li>
+                <li>Hosted with AWS RDS, AWS Lambda</li>
+                <li>Hosted with GPC App Engine, GPC Compute Engines, GPC SQL, GPC Run, GPC Functions</li>
+                <li>And many more...</li>
+              </ul>
+              <h3 class="text-md font-semibold text-gray-800 mb-2">Other Applications Built at AFCA</h3>
+              <ul class="list-disc list-inside list-spaced text-gray-700 text-sm">
+                <li>
+                  <strong>Filemation</strong> – Document organizer for cloud repositories like Dropbox, Box, GDrive.<br/>
+                  <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery]</span>
+                </li>
+                <li>
+                  <strong>TxLRS Lawyers</strong> – Texas Lawyer Referral Service platform.<br/>
+                  <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery]</span>
+                </li>
+                <li>
+                  <strong>Sign Pen Free</strong> – Electronic document signing app similar to DocuSign.<br/>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, React, HTML5, CSS3]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Angell EYE -->
+            <div class="job relative" data-company="angelleye">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-orange-500 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2009 - 2011</time>
+              <h3 class="text-xl font-semibold text-gray-800">Angell EYE</h3>
+              <p class="job-title text-sm text-gray-600">Senior Software Developer — <a href="https://angelleye.com" target="_blank" class="text-blue-600">angelleye.com</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>Developed and maintained a wide range of software applications, including legacy systems built with FileMaker Pro.</li>
+                <li>Specialized in payment gateway integrations, collaborating closely with PayPal to deliver secure and seamless transaction solutions.</li>
+                <li>Led and managed a team of three developers, conducting code reviews and providing technical support to ensure high‑quality deliverables.</li>
+                <li>Fulfilled multiple roles, including software developer, project manager, and business accountant, to support diverse operational and technical needs.</li>
+                <li>Earned the Certified PayPal Developer credential after successfully completing all required testing and evaluation.</li>
+              </ul>
+            </div>
+
+            <!-- Freelance/Contract Development -->
+            <div class="job relative" data-company="freelance">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-orange-500 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2000 - 2009</time>
+              <h3 class="text-xl font-semibold text-gray-800">Freelance</h3>
+              <p class="job-title text-sm text-gray-600">Contractor</p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>Designed and developed a variety of websites and web applications between 2000 and 2009, utilizing HTML, CSS, CGI‑Perl, PHP, .NET, SQL, and Java.</li>
+                <li>Served as team leader and lead developer for the inaugural Shawnee Mission Northwest High School website from 2000 to 2003.</li>
+              </ul>
+            </div>
+
+            <!-- Personal Projects -->
+            <div class="job relative" data-company="personal">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-yellow-400 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">1998 - 2025</time>
+              <h3 class="text-xl font-semibold text-gray-800">Personal Projects</h3>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li><strong>AOL</strong> – Developed Windows 95–98 applications using Microsoft Visual Basic 3 and 4, integrating with the America Online (AOL) Instant Messenger API for real‑time communication.</li>
+                <li>
+                  <strong>PHP ElevenLabs AI</strong> – PHP ElevenLabs AI library package<br/>
+                  <a href="https://coreylang.github.io/php-elevenlabs-ai/" target="_blank" class="tech-stack text-blue-600 hover:text-blue-800 text-sm">coreylang.github.io/php-elevenlabs-ai/</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section id="education" class="p-6">
+          <h2 class="text-2xl font-bold text-gray-900 mb-1">Education</h2>
+        </section>
+        <section class="max-w-4xl mx-auto px-6 pt-1 pb-6">
+          <div class="relative border-l-4 border-gray-300 pl-6 space-y-12">
+            <div class="education relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-blue-500 rounded-full border-4 border-white"></div>
+              <time class="education-timeline text-xs text-gray-500 uppercase tracking-wide">2003 - 2005</time>
+              <h3 class="text-xl font-semibold text-gray-800">Johnson County Community College</h3>
+            </div>
+            <div class="education relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-orange-500 rounded-full border-4 border-white"></div>
+              <time class="education-timeline text-xs text-gray-500 uppercase tracking-wide">1999 - 2003</time>
+              <h3 class="text-xl font-semibold text-gray-800">Shawnee Mission Northwest High School</h3>
+              <p class="job-title text-sm text-gray-600">HS Diploma</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <footer class="mt-16 border-t border-gray-300 pt-6 pb-12 text-center text-sm text-gray-500 print:hidden">
+      <p class="mb-2">
+        <a href="https://github.com/coreylang" target="_blank" class="inline-flex items-center justify-center gap-2 text-blue-600 hover:text-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-gray-600" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.26.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.082-.729.082-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.996.108-.775.418-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 013.003-.404c1.02.005 2.047.138 3.003.404 2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.804 5.625-5.475 5.92.43.37.823 1.102.823 2.222v3.293c0 .32.218.694.825.576C20.565 21.796 24 17.297 24 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          View my work on GitHub
+        </a>
+      </p>
+      <p class="mb-2">
+        <a href="#" onclick="window.print(); return false;" class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-800 font-medium glow-link">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 12v6m0 0l-3-3m3 3l3-3M12 4v8" />
+          </svg>
+          Download Resume (PDF)
+        </a>
+      </p>
+      <p class="mb-2">
+        <a href="#" 
+            onclick="window.print(); return false;" 
+            class="inline-flex items-center gap-2 text-blue-600 hover:underline">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 9V2h12v7"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+          <span>Print friendly Resume</span>
+        </a>
+      </p>
+      <p class="mb-2">
+        <a class="inline-flex items-center grap-2 text-blue-600 hover:text-blue-800 cursor-pointer"
+          onclick="parseResumeToJSON()">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-600 transition-transform duration-300 hover:scale-110 hover:text-yellow-400" viewBox="0 0 24 24" fill="currentColor">
+            <text x="4" y="16" font-size="16" font-family="monospace" fill="currentColor">{}</text>
+          </svg>&nbsp;
+          View Resume as JSON
+        </a>
+        <p id="json-view"></p>
+      </p>
+      <p>
+        © <span id="copyright-year">2025</span> Christopher "Corey" Lang. Licensed under
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" class="text-blue-600 hover:text-blue-800">
+          CC BY-SA 4.0
+        </a>.
+      </p>
+    </footer>
+    <div class="hidden print:block">
+      <header>
+        <section class="relative">
+          <div id="print-qr">
+            <div id="print-qr-code"></div>
+            <p class="text-[8pt] text-gray-600 mt-1">coreylang.github.io</p>
+          </div>
+          <h1 class="text-3xl font-bold text-center">Corey Lang</h1>
+          <p class="title text-xl font-medium mb-4 w-fit mx-auto">
+            Software Engineer
+          </p>
+          <div class="flex items-center gap-3 text-sm text-gray-800 justify-center">
+            <div class="inline-flex items-center gap-2 hover:underline">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0C5.243 0 3 2.243 3 5c0 3.5 5 9 5 9s5-5.5 5-9c0-2.757-2.243-5-5-5zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/>
+              </svg>
+              <span>Shawnee, KS</span>
+            </div>
+            <span class="opacity-40" aria-hidden="true">•</span>
+            <div class="inline-flex items-center gap-2 hover:underline">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span>coreylang.dev@gmail.com</span>
+            </div>
+            <span class="opacity-40" aria-hidden="true">•</span>
+            <div class="inline-flex items-center gap-2 hover:underline">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+                <rect x="7" y="2" width="10" height="20" rx="2" ry="2"/>
+                <line x1="12" y1="18" x2="12" y2="18"/>
+              </svg>
+              <span>(816) 506-0057</span>
+            </div>
+          </div>
+        </section>
+      </header>
+      <main>
+        <section class="max-w-3xl mx-auto p-6">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Professional Summary</h2>
+          <p class="mt-2">
+            Full-stack developer with expertise in PHP, Python, React, JavaScript, TypeScript, C#, and Node.js. Skilled in creating web applications, RESTful APIs, web services, integrating secure payment systems, and crafting polished, animated UI/UX experiences.
+          </p>
+        </section>
+        <section class="max-w-3xl mx-auto p-6">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Skills</h2>
+          <div class="grid grid-cols-2 gap-4 mt-2">
+            <div>
+              <h3 class="font-medium">Frontend</h3>
+              <ul class="list-disc list-inside">
+                <li>HTML5, CSS3, jQuery</li>
+                <li>React, JavaScript, TypeScript</li>
+                <li>TailwindCSS, Vite, VueJS</li>
+                <li>Angular, Astro, NextJS</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-medium">Backend</h3>
+              <ul class="list-disc list-inside">
+                <li>PHP, CodeIgniter, Laravel</li>
+                <li>Python, Django, Flask</li>
+                <li>Remix, Node.js, Express, Fastify</li>
+                <li>.NET C#</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-medium">DevOps / Tools</h3>
+              <ul class="list-disc list-inside">
+                <li>Linux, Windows</li>
+                <li>Git, Docker, CI/CD</li>
+                <li>GitHub Actions</li>
+                <li>AWS, AWS RDS, AWS Aurora</li>
+                <li>GCP, GPC Compute Engines, GPC SQL</li>
+                <li>GCP Run, GCP Functions, GCP App Engine</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-medium">Design</h3>
+              <ul class="list-disc list-inside">
+                <li>Figma, SVG, Branding</li>
+                <li>Animated UI/UX</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="max-w-3xl mx-auto p-6">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Professional Experience</h2>
+          <div class="mt-4">
+            <h3 class="font-medium">Full-Stack Developer · Home Buyer Nation <span class="text-sm text-gray-600">(2025–Present)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>Building a full-featured real estate platform as an alternative to Zillow, enabling users to search, list, and manage residential properties.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Laravel 11, VueJS, Tailwind CSS, MySQL]</span>
+              </li>
+              <li>Architecting and developing RESTful APIs powering property search, user authentication, and listing management workflows.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[PHP, Laravel 11, REST API]</span>
+              </li>
+              <li>Designing and implementing responsive, production-grade UI components and pages using VueJS and Tailwind CSS.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[VueJS, Tailwind CSS, Font Awesome]</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Full-Stack Developer · AJ Lang Property Management <span class="text-sm text-gray-600">(2025–Present)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>Designed and developed a property management company website featuring rental property listings (houses, townhomes, apartments, commercial), a contact form, FAQ, and admin management section.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Laravel, React, Inertia.js, TypeScript, Tailwind CSS, MySQL]</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Full-Stack Developer · The Status <span class="text-sm text-gray-600">(2025–2026)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>Built a real-time order tracking system for service businesses, displaying order status progression on customer-facing TV monitors.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[TypeScript, Express.js, Prisma, MySQL]</span>
+              </li>
+              <li>Developed cross-platform mobile app (The Status Lite) with real-time polling and professional customer-facing UI.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Flutter, Dart, Android, iOS]</span>
+              </li>
+              <li>Built React web dashboard with JWT authentication for order management, custom status labels, analytics, and notifications.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[React, Vite, Tailwind CSS, JWT]</span>
+              </li>
+              <li>Designed RESTful API with dual authentication system — JWT for dashboard users and API keys for external POS integrations via webhooks.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Node.js, Express.js, TypeScript, Prisma ORM]</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Senior Software Developer · AFCA <span class="text-sm text-gray-600">(2025–2025)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+                <li>Architected and deployed a scalable conversational AI voice call platform leveraging speech recognition APIs for seamless automation.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL PHP, JavaScript, NodeJS, Fastify]</span>
+                </li>
+                <li>Architected and implemented a conversational AI API using PHP CodeIgniter to enable seamless, automated interactions.
+                  <br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL PHP]</span>
+                </li>
+                <li>
+                  Enhanced and maintained the Legal Aid Management System (LAMS) for a consortium of legal firms, improving functionality and operational efficiency. 
+                  The MySQL database is hosted with AWS RDS, and AWS Aurora. The front-end is React Remix hosted on Google Cloud Run.
+                  <br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery, React Remix, AWS RDS, AWS Aurora, GCP Run]</span>
+                </li>
+                <li>
+                  Provisioned and configured new Compute Engine virtual machines on Google Cloud Platform (GCP) to support the Legal Aid Management System (LAMS).<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[cPanel, AlmaLinux]</span>
+                </li>
+                <li>Led a team of four developers, providing code reviews, technical guidance, and ongoing support to ensure high‑quality deliverables.</li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Web Developer Engineer · NovaTech <span class="text-sm text-gray-600">(2020–2025)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>
+                Designed, developed, and maintained the Orion web application—built with Python, CherryPy, and PostgreSQL to configure and manage Orion product hardware servers.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, PostgreSQL, Cherrypy, HTML5, CSS3, Bootstrap, jQuery]</span>
+              </li>
+              <li>
+                Designed, developed, and maintained the Kronos Satellite Clock web application—built with Python and Flask to configure and manage Kronos satellite hardware servers.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, Flask, HTML5, CSS3, Bootstrap, jQuery]</span>
+              </li>
+              <li>
+                Designed, developed, and maintained the NovaTech product support website, enabling customers to authenticate via email or legacy credentials and securely download firmware updates.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, MySQL, Django, HTML5, CSS3, TailwindCSS, jQuery]</span>
+              </li>
+              <li>
+                5 years of Python experience.
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Full Stack Developer · The Lead Group <span class="text-sm text-gray-600">(2020–2020)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>
+                Developed, and maintained multiple PHP Laravel–based analytical applications to support data-driven decision-making.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, VueJS, jQuery]</span>
+              </li>
+              <li>
+                Developed, and enhanced a lead‑generation API utilizing PHP Laravel to improve performance and scalability.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Laravel]</span>
+              </li>
+              <li>
+                Developed, and maintained multiple front‑end lead‑generation websites to enhance user engagement and conversion rates.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[React, Javascript, Typescript, HTML5, CSS3]</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Senior Software Developer · AFCA <span class="text-sm text-gray-600">(2011–2020)</span></h3>
+            <ul class="list-disc list-inside list-spaced text-sm mt-1">
+              <li>Developed and maintained web applications for both for‑profit and non‑profit law firms, supporting their operational and client service needs.<br/>
+                <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, JavaScript, HTML5, CSS3, jQuery]</span>
+              </li>
+              <li>Provided daily technical support for all applications. Monday thru Sunday.</li>
+              <li>Provided on‑site networking and IT support at AFCA’s Houston office, ensuring reliable system performance and minimal downtime.</li>
+              <li>Provided instruction and hands‑on training to paid interns at AFCA’s Iowa State University campus office in 2015.</li>
+              <li>Led and managed a team of four developers, providing code reviews, mentorship, and technical guidance to ensure high‑quality deliverables.</li>
+            </ul>
+            <p class="mt-4 mb-4 text-sm">
+                The Legal Aid Management System (LAMS) is a PHP application built on the CodeIgniter framework to streamline daily operations for law firms. Hosted on Google Cloud Platform, 
+                it leverages MySQL and Redis for data storage and incorporates components developed in PHP, C#, JavaScript, Python, and Google Apps Script. Some of the application features include:
+            </p>
+            <ul class="list-disc list-inside text-sm mb-2">
+              <li>Contact and client data</li>
+              <li>Client case data</li>
+              <li>Manual and automatic billing</li>
+              <li>User/Employee time tracking</li>
+              <li>Document management and filing system</li>
+              <li>Legal document drafting and generation</li>
+              <li>Full VOIP call system</li>
+              <li>Dynamic client portal and data entry</li>
+              <li>Work queues and attorney consultations</li>
+              <li>Business and efficiency reports</li>
+              <li>Hosted with AWS RDS, AWS Lambda</li>
+              <li>Hosted with GPC App Engine, GPC Compute Engines, GPC SQL, GPC Run, GPC Functions</li>
+              <li>And many more...</li>
+            </ul>
+            <p class="text-sm font-semibold text-gray-800 mb-2">Other Applications Built at AFCA</p>
+            <ul class="list-disc list-inside list-spaced text-sm">
+              <li>
+                <strong>Filemation</strong> – Document organizer for cloud repositories like Dropbox, Box, Google Drive.<br/>
+                <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery]</span>
+              </li>
+              <li>
+                <strong>TxLRS Lawyers</strong> – Texas Lawyer Referral Service platform.<br/>
+                <a href="https://txlrs.org" class="tech-stack text-blue-600 hover:text-blue-800 text-sm">txlrs.org</a><br/>
+                <a href="https://txlrs-lawyers.org" class="tech-stack text-blue-600 hover:text-blue-800 text-sm">txlrs-lawyers.org</a><br/>
+                <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery]</span>
+              </li>
+              <li>
+                <strong>Sign Pen Free</strong> – Electronic document signing app similar to DocuSign.<br/>
+                <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, React, Laravel, HTML5, CSS3]</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Senior Software Developer · AngellEye <span class="text-sm text-gray-600">(2009–2011)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>
+                Developed and maintained a wide range of software applications, including legacy systems built with FileMaker Pro.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Windows, IIS, MySQL, PHP, Javascript, Visual Basic 6, FileMaker Pro, HTML5, CSS3, jQuery]</span>
+              </li>
+              <li>
+                Specialized in payment gateway integrations, collaborating closely with PayPal to deliver secure and seamless transaction solutions.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[PayPal Payment Processor APIs]</span>
+              </li>
+              <li>
+                Led and managed a team of three developers, conducting code reviews and providing technical support to ensure high‑quality deliverables.
+              </li>
+              <li>
+                Fulfilled multiple roles, including software developer, project manager, and business accountant, to support diverse operational and technical needs.
+              </li>
+              <li>
+                Earned the Certified PayPal Developer credential after successfully completing all required testing and evaluation.
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Freelance <span class="text-sm text-gray-600">(2000–2009)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>Designed and developed a variety of websites and web applications between 2000 and 2009, utilizing HTML, CSS, CGI‑Perl, PHP, .NET, SQL, and Java.</li>
+              <li>Served as team leader and lead developer for the inaugural Shawnee Mission Northwest High School website from 2000 to 2003.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="max-w-3xl mx-auto p-6 page-break">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Personal Projects</h2>
+          <div class="mt-4">
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li><strong>AOL</strong> – Developed Windows 95–98 applications using Microsoft Visual Basic 3 and 4, integrating with the America Online (AOL) Instant Messenger API for real‑time communication.</li>
+              <li>
+                <strong>PHP ElevenLabs AI</strong> – PHP ElevenLabs AI library package<br/>
+                <a href="https://coreylang.github.io/php-elevenlabs-ai/" target="_blank" class="tech-stack text-blue-600 hover:text-blue-800 text-sm">coreylang.github.io/php-elevenlabs-ai/</a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="max-w-3xl mx-auto p-6">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Education</h2>
+          <div class="mt-4">
+            <h3 class="font-medium">Johnson County Community College <span class="text-sm text-gray-600">(2003–2005)</span></h3>
+            <h3 class="font-medium">Shawnee Mission Northwest High School · HS Diploma <span class="text-sm text-gray-600">(1999–2003)</span></h3>
+          </div>
+        </section>
+        <section class="max-w-3xl mx-auto p-6">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Links</h2>
+          <div class="mt-4">
+            <ul class="list-disc list-inside mt-1 text-sm">
+              <li><a href="https://coreylang.github.io" target="_blank" class="text-blue-600 hover:text-blue-800">https://coreylang.github.io</a></li>
+              <li><a href="https://github.com/coreylang" target="_blank" class="text-blue-600 hover:text-blue-800">https://github.com/coreylang</a></li>
+              <li><a href="https://coreylang.github.io/php-elevenlabs-ai/" target="_blank" class="text-blue-600 hover:text-blue-800">https://coreylang.github.io/php-elevenlabs-ai/</a></li>
+              <li><a href="https://www.linkedin.com/in/corey-lang-2b3b28185/" target="_blank" class="text-blue-600 hover:text-blue-800">https://www.linkedin.com/in/corey-lang-2b3b28185/</a></li>
+              <li><a href="https://hbnation.co" target="_blank" class="text-blue-600 hover:text-blue-800">https://hbnation.co</a></li>
+              <li><a href="https://afca.io" target="_blank" class="text-blue-600 hover:text-blue-800">https://afca.io</a></li>
+              <li><a href="https://novatechautomation.com" target="_blank" class="text-blue-600 hover:text-blue-800">https://novatechautomation.com</a></li>
+              <li><a href="https://theleadgroup.com" target="_blank" class="text-blue-600 hover:text-blue-800">https://theleadgroup.com</a></li>
+              <li><a href="https://angelleye.com" target="_blank" class="text-blue-600 hover:text-blue-800">https://angelleye.com</a></li>
+              <li><a href="https://ajlang.org" target="_blank" class="text-blue-600 hover:text-blue-800">https://ajlang.org</a></li>
+              <li><a title="No longer online" class="text-blue-600 hover:text-blue-800">https://thestatus.dev</a></li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

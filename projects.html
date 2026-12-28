@@ -13,7 +13,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="favicon.png">
     <title>Projects — Christopher 'Corey' Lang</title>
-    <meta name="description" content="A showcase of projects built by Christopher 'Corey' Lang — The Status, Home Buyer Nation, AJ Lang Property Management, Beacon, Vigil, this resume website, and the open-source PHP ElevenLabs AI library." />
+    <meta name="description" content="A showcase of projects built by Christopher 'Corey' Lang — Home Buyer Nation, Texas Lawyer Referral Service, AJ Lang Property Management, Beacon, Vigil, this resume website, and the open-source PHP ElevenLabs AI library." />
     <meta name="author" content="Christopher 'Corey' Lang" />
     <link rel="canonical" href="https://coreylang.github.io/projects.html" />
 
@@ -25,31 +25,29 @@
 
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
-      // Apply dark mode before render to avoid flash of light theme.
-      (function() {
-        try {
-          var stored = localStorage.getItem('darkMode');
-          var dark = stored === 'true' || (stored === null && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-          if (dark) document.documentElement.classList.add('dark');
-        } catch (_) {}
-      })();
+      // Apply the saved dark theme before render to avoid a flash of light.
+      try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) {}
     </script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&display=swap" />
     <style>
       html { scroll-behavior: smooth; }
       body { overflow-x: hidden; }
       a { text-decoration: none; }
 
-      /* Animated gradient (shared with resume) */
-      @keyframes gradientShift {
-        0%   { background-position: 0% 50%; }
-        50%  { background-position: 100% 50%; }
-        100% { background-position: 0% 50%; }
-      }
-      .animated-gradient {
-        background: linear-gradient(270deg, #6b21a8, #3b82f6);
-        background-size: 400% 400%;
-        animation: gradientShift 10s ease infinite;
-      }
+      /* Site colors: blue, green and soft sand (see assets/site.css) */
+      body.bg-gray-100 { background-color: #f5eee2; color: #1c2e44; }
+      .hero-band { background: #244a7c; }
+      h1, h2, h3 { font-family: "Red Hat Display", "Segoe UI", sans-serif; }
+      h1.font-bold, h2.font-bold { font-weight: 800; }
+      footer a:hover { text-decoration: underline; }
+      html.dark footer a, html.dark section p.uppercase { color: #93bcf0 !important; }
+      .old-versions { padding: 0 4rem; }
+      .old-versions a { color: #1f4f8f; margin-left: 4px; display: inline-block; }
+      html:not(.dark) .text-gray-900, html:not(.dark) .text-gray-800 { color: #1c2e44; }
+      html:not(.dark) .text-gray-700 { color: #35455a; }
+      html:not(.dark) .text-gray-600, html:not(.dark) .text-gray-500 { color: #585f69; }
+      html:not(.dark) .text-blue-600 { color: #1f4f8f; }
+      html:not(.dark) .border-gray-300 { border-color: #d8c9b0; }
 
       /* Top nav */
       .top-nav {
@@ -58,8 +56,8 @@
         z-index: 50;
         backdrop-filter: blur(12px) saturate(140%);
         -webkit-backdrop-filter: blur(12px) saturate(140%);
-        background: rgba(255,255,255,0.72);
-        border-bottom: 1px solid rgba(0,0,0,0.06);
+        background: rgba(245,238,226,0.9);
+        border-bottom: 1px solid #d8c9b0;
       }
       html.dark .top-nav {
         background: rgba(15,23,42,0.72);
@@ -72,15 +70,15 @@
         color: #475569;
         transition: color 0.18s ease;
       }
-      .nav-link:hover { color: #1e3a8a; }
+      .nav-link:hover { color: #1f4f8f; }
       html.dark .nav-link { color: #cbd5e1; }
-      html.dark .nav-link:hover { color: #facc15; }
-      .nav-link.is-active { color: #1e3a8a; }
-      html.dark .nav-link.is-active { color: #facc15; }
+      html.dark .nav-link:hover { color: #a3cf96; }
+      .nav-link.is-active { color: #1f4f8f; }
+      html.dark .nav-link.is-active { color: #a3cf96; }
 
       /* Hero subtitle typewriter caret */
       @keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: 0 } }
-      .caret { border-right: 2px solid #facc15; animation: blink 0.9s step-end infinite; padding-right: 2px; }
+      .caret { border-right: 2px solid #b9dcab; animation: blink 0.9s step-end infinite; padding-right: 2px; }
 
       /* ===== Interactive project showcase ===== */
       .tilt-scene { perspective: 1400px; }
@@ -110,8 +108,8 @@
       }
       .tilt:hover .browser {
         box-shadow: 0 30px 70px rgba(15,23,42,0.28),
-                    0 0 0 1px var(--accent, #3b82f6),
-                    0 0 36px -6px var(--accent, #3b82f6);
+                    0 0 0 1px var(--accent, #1f4f8f),
+                    0 0 36px -6px var(--accent, #1f4f8f);
       }
       .browser-bar {
         display: flex;
@@ -229,7 +227,7 @@
         transition: transform 0.15s ease;
       }
       .lightbox-close:hover { transform: scale(1.1); }
-      .lightbox-close:focus-visible { outline: 2px solid #facc15; outline-offset: 3px; }
+      .lightbox-close:focus-visible { outline: 2px solid #b9dcab; outline-offset: 3px; }
       @media (prefers-reduced-motion: reduce) {
         .lightbox, .lightbox-inner { transition: none; }
       }
@@ -283,9 +281,9 @@
         border-radius: 9999px;
         font-size: 0.7rem;
         font-weight: 500;
-        background: rgba(148,163,184,0.16);
-        color: #475569;
-        border: 1px solid rgba(148,163,184,0.25);
+        background: #e9dcc6;
+        color: #35455a;
+        border: 1px solid #d8c9b0;
       }
       html.dark .tech-tag { background: rgba(148,163,184,0.12); color: #cbd5e1; border-color: rgba(148,163,184,0.2); }
 
@@ -300,9 +298,15 @@
         border-radius: 0.6rem;
         transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
       }
-      .visit-btn:hover { transform: translateY(-2px); filter: brightness(1.08); box-shadow: 0 10px 24px -6px var(--accent, #3b82f6); }
+      .visit-btn:hover { transform: translateY(-2px); filter: brightness(1.08); box-shadow: 0 10px 24px -6px var(--accent, #1f4f8f); }
       .visit-btn svg { transition: transform 0.2s ease; }
       .visit-btn:hover svg { transform: translateX(3px); }
+
+      /* Projects that are no longer online */
+      .is-offline .browser, .is-offline .float-badge { filter: grayscale(1); opacity: 0.55; }
+      .is-offline .tilt { pointer-events: none; }
+      .is-offline .visit-btn { background: #e5e7eb; color: #4b5563; cursor: default; pointer-events: none; }
+      html.dark .is-offline .visit-btn { background: #1e293b; color: #94a3b8; }
 
       .feat-list li { position: relative; padding-left: 1.2rem; }
       .feat-list li::before {
@@ -310,9 +314,9 @@
         position: absolute;
         left: 0; top: 0.45rem;
         width: 0.7rem; height: 0.7rem;
-        background-color: var(--accent, #3b82f6);
-        -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2L4.09 12.97L11 13L9.5 22L20 9.5L13 9L15.5 2Z'/%3E%3C/svg%3E") no-repeat center / contain;
-                mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M13 2L4.09 12.97L11 13L9.5 22L20 9.5L13 9L15.5 2Z'/%3E%3C/svg%3E") no-repeat center / contain;
+        background-color: var(--accent, #1f4f8f);
+        -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round' d='M4 13l5 5L20 6'/%3E%3C/svg%3E") no-repeat center / contain;
+                mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23000' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round' d='M4 13l5 5L20 6'/%3E%3C/svg%3E") no-repeat center / contain;
       }
 
       /* Dark mode toggle (shared pattern with resume) */
@@ -329,14 +333,14 @@
       #dark-mode-toggle .icon-moon { display: none; }
       html.dark #dark-mode-toggle { background: rgba(30,41,59,0.92); }
       html.dark #dark-mode-toggle:hover { background: #1e293b; }
-      html.dark #dark-mode-toggle svg { color: #facc15; }
+      html.dark #dark-mode-toggle svg { color: #a3cf96; }
       html.dark #dark-mode-toggle .icon-sun { display: none; }
       html.dark #dark-mode-toggle .icon-moon { display: inline; }
 
       /* Dark-mode surface overrides */
       html.dark { color-scheme: dark; }
-      html.dark body { background: #0b1220; color: #e2e8f0; }
-      html.dark .bg-gray-100 { background-color: #0b1220; }
+      html.dark body { background: #17202d; color: #e2e8f0; }
+      html.dark .bg-gray-100 { background-color: #17202d; }
       html.dark .bg-white { background-color: #1e293b; }
       html.dark .text-gray-900 { color: #f1f5f9; }
       html.dark .text-gray-800 { color: #e2e8f0; }
@@ -345,7 +349,6 @@
       html.dark .text-gray-500 { color: #94a3b8; }
 
       @media (prefers-reduced-motion: reduce) {
-        .animated-gradient { animation: none; }
         .reveal { opacity: 1; transform: none; transition: none; }
         .tilt { transition: none; }
         .browser-screen img { transition: none; }
@@ -371,7 +374,7 @@
     <nav class="top-nav">
       <div class="max-w-5xl mx-auto px-5 h-14 flex items-center justify-between">
         <a href="index.html" class="flex items-center gap-2 font-semibold text-gray-800">
-          <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-white text-sm font-bold" style="background:linear-gradient(135deg,#3b82f6,#6b21a8)">CL</span>
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg text-white text-sm font-bold" style="background:#1f4f8f">CL</span>
           <span class="hidden sm:inline">Corey Lang</span>
         </a>
         <div class="flex items-center gap-5">
@@ -383,55 +386,19 @@
     </nav>
 
     <!-- Hero -->
-    <header class="animated-gradient text-white">
+    <header class="hero-band text-white">
       <div class="max-w-5xl mx-auto px-5 py-16 text-center">
         <h1 class="text-4xl sm:text-5xl font-bold tracking-tight">Things I've Built</h1>
         <p class="mt-4 text-lg text-blue-50/90 max-w-2xl mx-auto">
           A closer look at the apps, platforms, and open-source work behind the resume bullets.
         </p>
         <p class="mt-5 text-sm text-blue-100/80 font-mono">
-          <span class="text-green-300">~/projects</span> $ ls -la<span class="caret"></span>
+          <span class="text-green-200">~/projects</span> $ ls -la<span class="caret"></span>
         </p>
       </div>
     </header>
 
     <main class="max-w-5xl mx-auto px-5 py-16 space-y-24">
-
-      <!-- ===== The Status ===== -->
-      <section class="reveal grid md:grid-cols-2 gap-10 items-center" style="--accent:#dc2626">
-        <div class="tilt-scene order-1">
-          <div class="tilt">
-            <div class="float-badge" style="background:#dc2626">📺</div>
-            <div class="browser">
-              <div class="browser-bar">
-                <div class="browser-dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
-                <div class="browser-url">thestatus.dev</div>
-              </div>
-              <div class="browser-screen"><img src="screenshots/thestatus.png" alt="The Status landing page" loading="lazy" /></div>
-            </div>
-          </div>
-        </div>
-        <div class="order-2">
-          <p class="text-xs uppercase tracking-widest text-red-600 font-semibold mb-2">Full-Stack · 2025–2026</p>
-          <h2 class="text-3xl font-bold text-gray-900">The Status</h2>
-          <p class="mt-3 text-gray-700 leading-relaxed">
-            A real-time order-status display for service businesses — restaurants, food trucks, coffee shops, and auto shops. Orders progress live on customer-facing TV monitors, cutting down "is it ready yet?" anxiety.
-          </p>
-          <ul class="feat-list mt-4 space-y-2 text-sm text-gray-700">
-            <li>Real-time order tracking over WebSockets with polling fallback.</li>
-            <li>Three customizable stages: Initial → In Progress → Complete.</li>
-            <li>React dashboard (JWT auth) plus a Flutter mobile app, <em>The Status Lite</em>.</li>
-            <li>REST API with dual auth — JWT for users, API keys for POS webhooks.</li>
-          </ul>
-          <div class="mt-5 flex flex-wrap gap-2">
-            <span class="tech-tag">TypeScript</span><span class="tech-tag">Express.js</span><span class="tech-tag">Prisma</span><span class="tech-tag">MySQL</span><span class="tech-tag">React</span><span class="tech-tag">Flutter</span>
-          </div>
-          <a href="https://thestatus.dev" target="_blank" rel="noopener" class="visit-btn mt-6" style="background:#dc2626">
-            Visit thestatus.dev
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </a>
-        </div>
-      </section>
 
       <!-- ===== Home Buyer Nation ===== -->
       <section class="reveal grid md:grid-cols-2 gap-10 items-center" style="--accent:#2B3679">
@@ -448,7 +415,7 @@
           </div>
         </div>
         <div class="md:order-1">
-          <p class="text-xs uppercase tracking-widest font-semibold mb-2" style="color:#2B3679">Full-Stack · 2025–Present</p>
+          <p class="text-xs uppercase tracking-widest font-semibold mb-2" style="color:#2B3679">Full-Stack · 2026–Present</p>
           <h2 class="text-3xl font-bold text-gray-900">Home Buyer Nation</h2>
           <p class="mt-3 text-gray-700 leading-relaxed">
             A real estate web application built as an alternative to Zillow — connecting buyers, sellers, agents, and service providers in one platform. My current role.
@@ -463,6 +430,42 @@
           </div>
           <a href="https://hbnation.co" target="_blank" rel="noopener" class="visit-btn mt-6" style="background:#2B3679">
             Visit hbnation.co
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- ===== Texas Lawyer Referral Service ===== -->
+      <section class="reveal grid md:grid-cols-2 gap-10 items-center" style="--accent:#234b82">
+        <div class="tilt-scene order-1">
+          <div class="tilt">
+            <div class="float-badge" style="background:#234b82">⚖️</div>
+            <div class="browser">
+              <div class="browser-bar">
+                <div class="browser-dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
+                <div class="browser-url">txlrs.org</div>
+              </div>
+              <div class="browser-screen"><img src="screenshots/txlrs.png" alt="Texas Lawyer Referral Service home page" loading="lazy" /></div>
+            </div>
+          </div>
+        </div>
+        <div class="order-2">
+          <p class="text-xs uppercase tracking-widest font-semibold mb-2" style="color:#234b82">Full-Stack · AFCA</p>
+          <h2 class="text-3xl font-bold text-gray-900">Texas Lawyer Referral Service</h2>
+          <p class="mt-3 text-gray-700 leading-relaxed">
+            A statewide nonprofit service, certified by the State Bar of Texas, that connects people who need a lawyer with one who handles their kind of case. Built during my time at AFCA.
+          </p>
+          <ul class="feat-list mt-4 space-y-2 text-sm text-gray-700">
+            <li>Call or text to reach the referral line at any hour.</li>
+            <li>More than 50 legal topics, from family law to immigration.</li>
+            <li>Local phone numbers for cities across Texas.</li>
+            <li>Available in five languages.</li>
+          </ul>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">JavaScript</span><span class="tech-tag">jQuery</span>
+          </div>
+          <a href="https://txlrs.org" target="_blank" rel="noopener" class="visit-btn mt-6" style="background:#234b82">
+            Visit txlrs.org
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
         </div>
@@ -555,7 +558,7 @@
                 <div class="browser-dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
                 <div class="browser-url">coreylang.github.io/php-elevenlabs-ai</div>
               </div>
-              <div class="browser-screen"><img src="screenshots/php-elevenlabs.png" alt="PHP ElevenLabs AI library documentation" loading="lazy" /></div>
+              <div class="browser-screen"><img src="screenshots/php-elevenlabs-ai.png" alt="PHP ElevenLabs AI library documentation" loading="lazy" /></div>
             </div>
           </div>
         </div>
@@ -743,13 +746,13 @@
           <p class="text-xs uppercase tracking-widest font-semibold mb-2" style="color:#2563eb">Personal · Open Source</p>
           <h2 class="text-3xl font-bold text-gray-900">Resume Website</h2>
           <p class="mt-3 text-gray-700 leading-relaxed">
-            This very site — a single-file resume that doubles as a playground. One <code>index.html</code> renders an interactive timeline, a clean print layout, and a live JSON export scraped straight from the DOM, all with no build step.
+            This very site. One content file drives three page views, a print layout that matches my Word resume, and a JSON export, all with no build step.
           </p>
           <ul class="feat-list mt-4 space-y-2 text-sm text-gray-700">
-            <li>Plain HTML/CSS/JS with Tailwind via CDN — zero tooling, zero dependencies.</li>
-            <li>Interactive timeline, click-to-filter by tech, and dark mode.</li>
-            <li>Print-friendly resume and a machine-readable JSON view from one source.</li>
-            <li>Deployed continuously on GitHub Pages.</li>
+            <li>Plain HTML, CSS and JavaScript with no build tools.</li>
+            <li>Three views: The Desk, Side panel view and Concept view.</li>
+            <li>SVG animation that respects reduced-motion settings.</li>
+            <li>Semantic versioning, deployed on GitHub Pages.</li>
           </ul>
           <div class="mt-5 flex flex-wrap gap-2">
             <span class="tech-tag">HTML</span><span class="tech-tag">Tailwind CSS</span><span class="tech-tag">JavaScript</span><span class="tech-tag">GitHub Pages</span>
@@ -758,6 +761,39 @@
             View on GitHub
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
+        </div>
+      </section>
+
+      <!-- ===== The Status (domain expired, shown as offline) ===== -->
+      <section class="reveal grid md:grid-cols-2 gap-10 items-center is-offline" style="--accent:#6b7280">
+        <div class="tilt-scene order-1">
+          <div class="tilt">
+            <div class="float-badge" style="background:#6b7280">📺</div>
+            <div class="browser">
+              <div class="browser-bar">
+                <div class="browser-dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div>
+                <div class="browser-url">thestatus.dev</div>
+              </div>
+              <div class="browser-screen"><img src="screenshots/thestatus.png" alt="The Status landing page" loading="lazy" /></div>
+            </div>
+          </div>
+        </div>
+        <div class="order-2">
+          <p class="text-xs uppercase tracking-widest text-gray-500 font-semibold mb-2">Full-Stack · 2026</p>
+          <h2 class="text-3xl font-bold text-gray-900">The Status</h2>
+          <p class="mt-3 text-gray-700 leading-relaxed">
+            A real-time order-status display for service businesses — restaurants, food trucks, coffee shops, and auto shops. Orders progress live on customer-facing TV monitors, cutting down "is it ready yet?" anxiety.
+          </p>
+          <ul class="feat-list mt-4 space-y-2 text-sm text-gray-700">
+            <li>Real-time order tracking over WebSockets with polling fallback.</li>
+            <li>Three customizable stages: Initial → In Progress → Complete.</li>
+            <li>React dashboard (JWT auth) plus a Flutter mobile app, <em>The Status Lite</em>.</li>
+            <li>REST API with dual auth — JWT for users, API keys for POS webhooks.</li>
+          </ul>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <span class="tech-tag">TypeScript</span><span class="tech-tag">Express.js</span><span class="tech-tag">Prisma</span><span class="tech-tag">MySQL</span><span class="tech-tag">React</span><span class="tech-tag">Flutter</span>
+          </div>
+          <span class="visit-btn mt-6" aria-disabled="true">Site no longer online</span>
         </div>
       </section>
 
@@ -771,8 +807,13 @@
         </a>
       </p>
       <p>© <span id="copyright-year">2025</span> Christopher "Corey" Lang. Licensed under
-        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" class="text-blue-600 hover:text-blue-800">CC BY-SA 4.0</a>.
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" class="text-blue-600 hover:text-blue-800">CC BY-SA 4.0</a>. <span data-version></span>
       </p>
+      <p class="mt-3">
+        <a href="print.html" class="text-blue-600 hover:text-blue-800">Print friendly version</a> &nbsp;
+        <a href="Christopher_Corey_Lang_Resume.pdf" class="text-blue-600 hover:text-blue-800">Download resume (PDF)</a>
+      </p>
+      <p class="mt-3 old-versions">Previous versions: <span data-old-versions></span></p>
     </footer>
 
     <!-- Lightbox -->
@@ -797,7 +838,7 @@
         btn.addEventListener('click', () => {
           isDark = !document.documentElement.classList.contains('dark');
           document.documentElement.classList.toggle('dark', isDark);
-          try { localStorage.setItem('darkMode', String(isDark)); } catch (_) {}
+          try { localStorage.setItem('theme', isDark ? 'dark' : 'light'); } catch (_) {}
           btn.setAttribute('aria-pressed', String(isDark));
         });
       })();
@@ -885,5 +926,6 @@
         });
       }
     </script>
+    <script src="assets/version.js?v=2.3.3"></script>
   </body>
 </html>

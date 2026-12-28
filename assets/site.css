@@ -1,0 +1,74 @@
+/* Shared by all three page views: colors, view switcher, footer. */
+:root {
+  --head: "Red Hat Display", "Segoe UI", sans-serif;  /* headers on every page */
+  --page: #f5eee2;      /* quicksand, softened */
+  --sand: #e9dcc6;      /* quicksand, deeper: hero areas */
+  --line: #d8c9b0;
+  --ink: #1c2e44;
+  --soft: #585f69;
+  --blue: #1f4f8f;
+  --blue-dark: #173c6d;
+  --green: #346a2f;
+  --on-blue: #fff;
+  --walnut: #8b5e3c;
+  --walnut-dark: #6b4529;
+}
+html.dark {
+  color-scheme: dark;
+  --page: #17202d; --sand: #223149; --line: #3a4a61; --ink: #ede5d8; --soft: #b0b7c1;
+  --blue: #93bcf0; --blue-dark: #b5d1f6; --green: #a3cf96; --on-blue: #14202f;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: var(--page); }
+h1, h2, h3, h4, .proj strong, summary strong { font-family: var(--head); }
+a { color: var(--blue); text-decoration: none; text-underline-offset: 3px; }
+a:hover, .pause:hover, .site-footer button:hover { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+[hidden] { display: none !important; }
+
+.views { display: flex; flex-wrap: wrap; gap: 4px; font-size: .95rem; }
+.views a { padding: 6px 12px; border: 1px solid currentColor; border-radius: 5px; color: inherit; text-decoration: none; line-height: 1.3; }
+.views a:hover { text-decoration: underline; }
+.views a[aria-current] { background: var(--ink); border-color: var(--ink); color: var(--page); }
+
+.pause { background: none; border: 0; padding: 4px 0; font: inherit; font-size: .95rem; color: inherit; cursor: pointer; }
+.pause::before { content: ""; display: inline-block; width: .6em; height: .75em; margin-right: .45em; border: solid currentColor; border-width: 0 .2em; box-sizing: border-box; }
+.pause.paused::before { border-color: transparent transparent transparent currentColor; border-width: .375em 0 .375em .6em; }
+
+time { font-variant-numeric: lining-nums tabular-nums; }
+time em { display: block; font-style: italic; font-weight: 400; }
+
+.refs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 295px), 1fr)); gap: 18px 28px; }
+.refs li > * { display: block; width: fit-content; overflow-wrap: anywhere; }
+
+/* Icons beside the contact, LinkedIn and GitHub links. They take the text color. */
+.contact .place::before, .contact a::before,
+.site-footer a[href*="linkedin.com"]::before, .site-footer a[href="https://github.com/coreylang"]::before {
+  content: ""; display: inline-block; width: 1em; height: 1em; margin-right: .4em; vertical-align: -.13em;
+  background: currentColor; -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat;
+}
+.contact li { white-space: nowrap; }
+.contact .place { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z'/%3E%3C/svg%3E"); }
+.contact a[href^="tel:"] { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z'/%3E%3C/svg%3E"); }
+.contact a[href^="mailto:"] { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z'/%3E%3C/svg%3E"); }
+a[href*="linkedin.com"] { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.062 2.062 0 112.063 2.065zm1.778 13.019H3.555V9h3.56v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z'/%3E%3C/svg%3E"); }
+a[href="https://github.com/coreylang"] { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.26.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.082-.729.082-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.996.108-.775.418-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 013.003-.404c1.02.005 2.047.138 3.003.404 2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.804 5.625-5.475 5.92.43.37.823 1.102.823 2.222v3.293c0 .32.218.694.825.576C20.565 21.796 24 17.297 24 12c0-6.63-5.37-12-12-12z'/%3E%3C/svg%3E"); }
+
+.lams p { margin: 14px 0 8px; }
+.lams h4 { margin: 18px 0 8px; font-size: 1.05em; }
+.lams .features { columns: 2; column-gap: 32px; }
+.lams .features li { margin-bottom: 3px; }
+
+.site-footer { border-top: 1px solid var(--line); margin-top: 64px; padding: 26px 0 40px; color: var(--soft); }
+.site-footer ul { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 0 0 14px; padding: 0; list-style: none; }
+.site-footer button { background: none; border: 0; padding: 0; font: inherit; color: var(--blue); cursor: pointer; }
+.site-footer p { margin: 0; }
+.site-footer .old { margin-top: 8px; }
+.site-footer .old a { display: inline-block; margin-left: 8px; }
+.site-footer pre { max-height: 420px; overflow: auto; padding: 16px; background: var(--sand); color: var(--ink); font-size: .8rem; line-height: 1.5; border-radius: 5px; }
+
+.flash { animation: flash 2.4s ease-out; }
+@keyframes flash { 0%, 40% { background: var(--sand); } 100% { background: transparent; } }
+@media (max-width: 600px) { .lams .features { columns: 1; } .refs a { font-size: .92em; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flash { animation: none; } }

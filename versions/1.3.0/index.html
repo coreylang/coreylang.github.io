@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4GREHHVJ5K"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-4GREHHVJ5K');
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="../../favicon.png">
+    <title>Christopher 'Corey' Lang - Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @keyframes typing {
+        from { width: 0 }
+        to { width: 100% }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1 }
+        50% { opacity: 0 }
+      }
+      @keyframes gradientShift {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+      @keyframes beigeToGray {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+      @keyframes flicker {
+        0% { opacity: 0; transform: scaleY(0.2); }
+        30% { opacity: 1; transform: scaleY(1.2); }
+        60% { opacity: 0.8; transform: scaleY(0.8); }
+        100% { opacity: 0; transform: scaleY(0); }
+      }
+      @keyframes strike {
+        0% { transform: scale(0.5) rotate(10deg); opacity: 0; }
+        30% { transform: scale(1.2) rotate(-10deg); opacity: 1; }
+        60% { transform: scale(0.9) rotate(5deg); opacity: 0.8; }
+        100% { transform: scale(0.5) rotate(0deg); opacity: 0; }
+      }
+
+      @layer utilities {
+        .page-break { page-break-before: always; }
+      }
+      @layer base {
+        @media print {
+          body {
+            font-size: 12pt;
+            line-height: 1.4;
+          }
+          a::after {
+            font-size: 10pt;
+          }
+        }
+      }
+
+      body {
+        overflow-x: hidden;
+      }
+      a {
+        text-decoration: none;
+      }
+
+      .typewriter {
+        overflow: hidden;
+        white-space: nowrap;
+        border-right: 2px solid white;
+        animation: typing 3s steps(30, end), blink 0.7s step-end infinite;
+      }
+      .animated-gradient {
+        background: linear-gradient(270deg, #6b21a8, #3b82f6);
+        background-size: 400% 400%;
+        animation: gradientShift 10s ease infinite;
+      }
+      .animated-sidebar {
+        background: linear-gradient(270deg, #f5f5dc, #d1d5db); /* beige to gray */
+        background-size: 400% 400%;
+        animation: beigeToGray 12s ease infinite;
+      }
+      .glow-link:hover {
+        text-shadow: 0 0 6px #3b82f6, 0 0 12px #3b82f6;
+      }
+      .lightning-bolt {
+        position: absolute;
+        width: 40px;
+        height: 80px;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='18' height='18'%3E%3Cpath fill='%23FACC15' d='M12 2l1.6 6.4L20 10l-6.4 1.6L12 18l-1.6-6.4L4 10l6.4-1.6L12 2z'/%3E%3C/svg%3E");
+        background-size: contain;
+        animation: strike 0.9s ease-out;
+        opacity: 0.9;
+        filter: drop-shadow(0 0 6px #facc15) drop-shadow(0 0 12px #facc15);
+      }
+      h1.full-name {
+        text-shadow: 2px 2px 0 #1e3a8a, 4px 4px 0 #9333ea;
+      }
+      .tech-stack {
+        padding-left: 19px;
+      }
+      ul.list-spaced li {
+        padding-bottom: 10px;
+      }
+      ul.list-spaced li:last-child {
+        padding-bottom: 0px;
+      }
+      @media (max-width: 767px) {
+        body > div {
+          margin-top: 0px !important;
+        }
+        aside {
+          border-top-left-radius: 0px !important;
+          border-bottom-left-radius: 0px !important;
+          order: 2;
+        }
+        main > section {
+          border-top-right-radius: 0px !important;
+        }
+        footer {
+          border-top: 0px;
+          margin-top: 0px !important;
+        }
+      }
+    </style>
+    <script>
+      function parseResumeToJSON() {
+        const jsonView = document.getElementById('json-view');
+        if (jsonView.innerHTML) {
+          jsonView.innerHTML = '';
+          jsonView.style.display = 'hidden';
+          return;
+        }
+
+        const resume = {};
+        const name = document.querySelector('h1.full-name')?.textContent.trim();
+        const title = document.querySelector('p.title')?.textContent.trim();
+        resume.name = name;
+        resume.title = title;
+
+        const jobSections = document.querySelectorAll('.job');
+        resume.jobs = [];
+
+        jobSections.forEach(section => {
+          const heading = section.querySelector('h3').textContent.trim();
+          const jobTimeline = section.querySelector('time.job-timeline').textContent.trim();
+          const jobTitle = section.querySelector('p.job-title')?.textContent.trim();
+          const bullets = Array.from(section.querySelectorAll('ul > li')).map(li => li.textContent.trim());
+
+          if (heading && bullets.length) {
+            resume.jobs.push({
+              role: heading,
+              roleTimeline: jobTimeline,
+              roleTitle: jobTitle,
+              responsibilities: bullets
+            });
+          }
+        });
+
+        const output = document.createElement('pre');
+        output.className = 'w-1/2 mx-auto bg-gray-800 text-gray-100 p-4 rounded text-xs overflow-x-auto mt-3 mb-6 text-left';
+        output.innerHTML = JSON.stringify(resume, null, 2)
+                          .replaceAll('\\n', '<br/>');
+        jsonView.appendChild(output);
+        jsonView.style.display = 'block';
+      }
+
+      function createLightningBolt() {
+        const bolt = document.createElement('div');
+        bolt.className = 'lightning-bolt';
+
+        const x = Math.random() * window.innerWidth;
+        const y = Math.random() * window.innerHeight;
+
+        bolt.style.left = `${x}px`;
+        bolt.style.top = `${y}px`;
+
+        document.getElementById('lightning-container').appendChild(bolt);
+
+        setTimeout(() => bolt.remove(), 600);
+      }
+
+      setInterval(() => {
+        if (Math.random() < 0.040) createLightningBolt();
+      }, 100);
+    </script>
+  </head>
+  <body class="bg-gray-100 text-gray-800 font-sans antialiased">
+<div class="archive-bar" style="position:relative;z-index:1000;background:#1c2e44;color:#fff;padding:10px 16px;text-align:center;font:16px/1.4 Calibri,Carlito,'Segoe UI',sans-serif">Version 1.3.0 from March 1, 2026. Contact details and links may be out of date. <a href="../../index.html" style="color:#fff;font-weight:700;text-decoration:none">Go to the current resume</a></div><style>@media print { .archive-bar { display: none !important; } }</style>
+    <div class="max-w-6xl mx-auto mt-10 bg-white shadow-md rounded-lg grid grid-cols-1 md:grid-cols-3 print:hidden">
+      <aside class="md:col-span-1 text-white px-6 pt-8 pb-6 rounded-tl-lg rounded-bl-lg space-y-6 animated-sidebar">
+        <div class="text-sm text-gray-700 space-y-1">
+          <h2 class="text-xl font-semibold text-gray-800 mb-2">Contact</h2>
+          <p>📍 Shawnee, KS</p>
+          <p>📞 (913) 952-7686</p>
+          <p>📧 coreylang.dev@gmail.com</p>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold text-gray-800 mb-2">Profile</h2>
+          <ul class="list-disc list-inside text-gray-700 text-sm">
+            <li>Goes by middle name "Corey"</li>
+            <li>Born February 5th, 1985</li>
+            <li>16+ years of professional development experience</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold text-gray-800 mb-2">Skills</h2>
+          <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
+            <li>LAMP, HTML, CSS, JS, PHP, Python</li>
+            <li>C, C++, Perl, CodeIgniter, Laravel</li>
+            <li>Node.js, React, Angular, TypeScript</li>
+            <li>VueJS, Astro, NextJS, Fastify, Express</li>
+            <li>MySQL, MariaDB, Linux, Windows</li>
+            <li>Google Cloud Platform, AWS, Apache</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold text-gray-800 mb-2">Education</h2>
+          <ul class="list-disc list-inside text-gray-700 text-sm space-y-1">
+            <li>PayPal Certified Developer (2010)</li>
+            <li>JCCC – Computer Engineering (2003–2005)</li>
+            <li>SM Northwest High School (1999–2003)</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-xl font-semibold text-gray-800 mb-2">References</h2>
+          <ul class="text-gray-700 text-sm space-y-2">
+            <li><strong>Bob Lansink</strong> – (214) 673-6702 · boblansink@gmail.com</li>
+            <li><strong>Patrick Russo</strong> – (913) 451-1880 · patrick.russo@novatechautomation.com</li>
+          </ul>
+        </div>
+      </aside>
+      <main class="md:col-span-2">
+        <section id="lightning-container" class="animated-gradient py-7 px-6 text-center text-white rounded-tr-lg">
+          <div class="absolute inset-0 opacity-10"></div>
+          <div class="relative z-10">
+            <h1 class="full-name text-5xl font-bold mb-6 tracking-tight antialiased relative z-10 text-white chrome-glimmer">
+              Christopher "Corey" Lang
+            </h1>
+            <p class="title text-xl font-medium mb-4 typewriter w-fit mx-auto">
+              Software Engineer
+            </p>
+            <p class="text-sm text-gray-200 italic">
+              <span class="text-green-400">~/projects</span> $ npm run build
+            </p>
+          </div>
+        </section>
+        <section class="p-6">
+          <h2 class="text-2xl font-bold text-gray-900 mb-1">Job History & Projects</h2>
+        </section>
+        <section class="max-w-4xl mx-auto px-6 pt-1 pb-6">
+          <div class="relative border-l-4 border-gray-300 pl-6 space-y-12">
+            <!-- The Status -->
+            <div class="job relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-red-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2025 – 2026</time>
+              <h3 class="text-xl font-semibold text-gray-800">The Status</h3>
+              <p class="job-title text-sm text-gray-600">Full-Stack Developer — <a title="No longer online" class="text-blue-600">thestatus.dev</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>Built a real-time order tracking system for service businesses, displaying order status progression on customer-facing TV monitors.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[TypeScript, Express.js, Prisma, MySQL]</span>
+                </li>
+                <li>Developed cross-platform mobile app (The Status Lite) with real-time polling and professional customer-facing UI.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Flutter, Dart, Android, iOS]</span>
+                </li>
+                <li>Built React web dashboard with JWT authentication for order management, custom status labels, analytics, and notifications.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[React, Vite, Tailwind CSS, JWT]</span>
+                </li>
+                <li>Designed RESTful API with dual authentication system — JWT for dashboard users and API keys for external POS integrations via webhooks.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Node.js, Express.js, TypeScript, Prisma ORM]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- AFCA -->
+            <div class="job relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-purple-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2025</time>
+              <h3 class="text-xl font-semibold text-gray-800">AFCA</h3>
+              <p class="job-title text-sm text-gray-600">Senior Software Developer — <a href="https://afca.io" target="_blank" class="text-blue-600">afca.io</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>Architected and deployed a scalable conversational AI voice call platform leveraging speech recognition APIs for seamless automation.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL PHP]</span>
+                </li>
+                <li>Architected and implemented a conversational AI API using PHP CodeIgniter to enable seamless, automated interactions.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL PHP]</span>
+                </li>
+                <li>
+                  Enhanced and maintained the Legal Aid Management System (LAMS) for a consortium of legal firms, improving functionality and operational efficiency. 
+                  The MySQL database is hosted with AWS RDS, and AWS Aurora. The front-end is React Remix hosted on Google Cloud Run.
+                  <br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery, AWS RDS, AWS Aurora, GCP Run]</span>
+                </li>
+                <li>
+                  Provisioned and configured new Compute Engine virtual machines on Google Cloud Platform (GCP) to support the Legal Aid Management System (LAMS).<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[cPanel, AlmaLinux]</span>
+                </li>
+                <li>Led a team of four developers, providing code reviews, technical guidance, and ongoing support to ensure high‑quality deliverables.</li>
+              </ul>
+            </div>
+
+            <!-- NovaTech -->
+            <div class="job relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-blue-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2020 - 2025</time>
+              <h3 class="text-xl font-semibold text-gray-800">NovaTech</h3>
+              <p class="job-title text-sm text-gray-600">Web Developer Engineer — <a href="https://novatechautomation.com" target="_blank" class="text-blue-600">novatechautomation.com</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>
+                  Designed, developed, and maintained the Orion web application—built with Python, CherryPy, and PostgreSQL to configure and manage Orion product hardware servers.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, PostgreSQL, Cherrypy, HTML5, CSS3, Bootstrap, jQuery]</span>
+                </li>
+                <li>
+                  Designed, developed, and maintained the Kronos Satellite Clock web application—built with Python and Flask to configure and manage Kronos satellite hardware servers.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, Flask, HTML5, CSS3, Bootstrap, jQuery]</span>
+                </li>
+                <li>
+                  Designed, developed, and maintained the NovaTech product support website, enabling customers to authenticate via email or legacy credentials and securely download firmware updates.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, MySQL, Django, HTML5, CSS3, TailwindCSS, jQuery]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- The Lead Group -->
+            <div class="job relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-green-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2020 - 2020</time>
+              <h3 class="text-xl font-semibold text-gray-800">The Lead Group</h3>
+              <p class="job-title text-sm text-gray-600">Full Stack Developer — <a href="https://theleadgroup.com" target="_blank" class="text-blue-600">theleadgroup.com</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>
+                  Developed, and maintained multiple PHP Laravel–based analytical applications to support data-driven decision-making.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, VueJS, jQuery]</span>
+                </li>
+                <li>
+                  Developed, and enhanced a lead‑generation API utilizing PHP Laravel to improve performance and scalability.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Laravel]</span>
+                </li>
+                <li>
+                  Developed, and maintained multiple front‑end lead‑generation websites to enhance user engagement and conversion rates.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[React, Javascript, Typescript, HTML5, CSS3]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- AFCA -->
+            <div class="job relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-red-600 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2011 - 2020</time>
+              <h3 class="text-xl font-semibold text-gray-800">AFCA</h3>
+              <p class="job-title text-sm text-gray-600">Senior Software Developer — <a href="https://afca.io" target="_blank" class="text-blue-600">afca.io</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 mb-4 text-sm">
+                <li>Developed and maintained web applications for both for‑profit and non‑profit law firms, supporting their operational and client service needs.<br/>
+                  <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, JavaScript, HTML5, CSS3, jQuery, GPC, AWS]</span>
+                </li>
+                <li>Provided daily technical support for all applications. Monday thru Sunday.</li>
+                <li>Provided on‑site networking and IT support at AFCA’s Houston office, ensuring reliable system performance and minimal downtime.</li>
+                <li>Provided instruction and hands‑on training to paid interns at AFCA’s Iowa State University campus office in 2015.</li>
+                <li>Led and managed a team of four developers, providing code reviews, mentorship, and technical guidance to ensure high‑quality deliverables.</li>
+              </ul>
+              <h4 class="text-md font-semibold text-gray-800 mb-2">Legal Aid Management System (LAMS)</h4>
+              <p class="text-gray-700 mb-4 text-sm">
+                The Legal Aid Management System (LAMS) is a PHP application built on the CodeIgniter framework to streamline daily operations for law firms. Hosted on Google Cloud Platform, 
+                it leverages MySQL and Redis for data storage and incorporates components developed in PHP, C#, JavaScript, Python, and Google Apps Script. Some of the application features include:
+              </p>
+              <ul class="list-disc list-inside text-gray-700 text-sm mb-2">
+                <li>Contact and client data</li>
+                <li>Client case data</li>
+                <li>Manual and automatic billing</li>
+                <li>User/Employee time tracking</li>
+                <li>Document management and filing system</li>
+                <li>Legal document drafting and generation</li>
+                <li>Full VOIP call system</li>
+                <li>Dynamic client portal and data entry</li>
+                <li>Work queues and attorney consultations</li>
+                <li>Business and efficiency reports</li>
+                <li>Hosted with AWS RDS, AWS Lambda</li>
+                <li>Hosted with GPC App Engine, GPC Compute Engines, GPC SQL, GPC Run, GPC Functions</li>
+                <li>And many more...</li>
+              </ul>
+              <h3 class="text-md font-semibold text-gray-800 mb-2">Other Applications Built at AFCA</h3>
+              <ul class="list-disc list-inside list-spaced text-gray-700 text-sm">
+                <li>
+                  <strong>Filemation</strong> – Document organizer for cloud repositories like Dropbox, Box, GDrive.<br/>
+                  <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery]</span>
+                </li>
+                <li>
+                  <strong>TxLRS Lawyers</strong> – Texas Lawyer Referral Service platform.<br/>
+                  <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery]</span>
+                </li>
+                <li>
+                  <strong>Sign Pen Free</strong> – Electronic document signing app similar to DocuSign.<br/>
+                  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, React, HTML5, CSS3]</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Angell EYE -->
+            <div class="job relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-orange-500 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2009 - 2011</time>
+              <h3 class="text-xl font-semibold text-gray-800">Angell EYE</h3>
+              <p class="job-title text-sm text-gray-600">Senior Software Developer — <a href="https://angelleye.com" target="_blank" class="text-blue-600">angelleye.com</a></p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>Developed and maintained a wide range of software applications, including legacy systems built with FileMaker Pro.</li>
+                <li>Specialized in payment gateway integrations, collaborating closely with PayPal to deliver secure and seamless transaction solutions.</li>
+                <li>Led and managed a team of three developers, conducting code reviews and providing technical support to ensure high‑quality deliverables.</li>
+                <li>Fulfilled multiple roles, including software developer, project manager, and business accountant, to support diverse operational and technical needs.</li>
+                <li>Earned the Certified PayPal Developer credential after successfully completing all required testing and evaluation.</li>
+              </ul>
+            </div>
+
+            <!-- Freelance/Contract Development -->
+            <div class="job relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-orange-500 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">2000 - 2009</time>
+              <h3 class="text-xl font-semibold text-gray-800">Freelance</h3>
+              <p class="job-title text-sm text-gray-600">Contractor</p>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li>Designed and developed a variety of websites and web applications between 2000 and 2009, utilizing HTML, CSS, CGI‑Perl, PHP, .NET, SQL, and Java.</li>
+                <li>Served as team leader and lead developer for the inaugural Shawnee Mission Northwest High School website from 2000 to 2003.</li>
+              </ul>
+            </div>
+
+            <!-- Personal Projects -->
+            <div class="job relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-yellow-400 rounded-full border-4 border-white"></div>
+              <time class="job-timeline text-xs text-gray-500 uppercase tracking-wide">1998 - 2025</time>
+              <h3 class="text-xl font-semibold text-gray-800">Personal Projects</h3>
+              <ul class="list-disc list-inside list-spaced text-gray-700 mt-2 text-sm">
+                <li><strong>AOL</strong> – Developed Windows 95–98 applications using Microsoft Visual Basic 3 and 4, integrating with the America Online (AOL) Instant Messenger API for real‑time communication.</li>
+                <li>
+                  <strong>PHP ElevenLabs AI</strong> – PHP ElevenLabs AI library package<br/>
+                  <a href="https://coreylang.github.io/php-elevenlabs-ai/" target="_blank" class="tech-stack text-blue-600 hover:text-blue-800 text-sm">coreylang.github.io/php-elevenlabs-ai/</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="p-6">
+          <h2 class="text-2xl font-bold text-gray-900 mb-1">Education</h2>
+        </section>
+        <section class="max-w-4xl mx-auto px-6 pt-1 pb-6">
+          <div class="relative border-l-4 border-gray-300 pl-6 space-y-12">
+            <div class="education relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-blue-500 rounded-full border-4 border-white"></div>
+              <time class="education-timeline text-xs text-gray-500 uppercase tracking-wide">2003 - 2005</time>
+              <h3 class="text-xl font-semibold text-gray-800">Johnson County Community College</h3>
+            </div>
+            <div class="education relative">
+              <div class="absolute -left-9 top-1 w-5 h-5 bg-orange-500 rounded-full border-4 border-white"></div>
+              <time class="education-timeline text-xs text-gray-500 uppercase tracking-wide">1999 - 2003</time>
+              <h3 class="text-xl font-semibold text-gray-800">Shawnee Mission Northwest Highschool</h3>
+              <p class="job-title text-sm text-gray-600">HS Deploma</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <footer class="mt-16 border-t border-gray-300 pt-6 pb-12 text-center text-sm text-gray-500 print:hidden">
+      <p class="mb-2">
+        <a href="https://github.com/coreylang" target="_blank" class="inline-flex items-center justify-center gap-2 text-blue-600 hover:text-blue-800">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-gray-600" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.26.82-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.082-.729.082-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.996.108-.775.418-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.468-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 013.003-.404c1.02.005 2.047.138 3.003.404 2.29-1.552 3.296-1.23 3.296-1.23.655 1.653.243 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.804 5.625-5.475 5.92.43.37.823 1.102.823 2.222v3.293c0 .32.218.694.825.576C20.565 21.796 24 17.297 24 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          View my work on GitHub
+        </a>
+      </p>
+      <p class="mb-2">
+        <a href="./Christopher_Corey_Lang_Resume.pdf" download class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-800 font-medium glow-link">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 12v6m0 0l-3-3m3 3l3-3M12 4v8" />
+          </svg>
+          Download Resume (PDF)
+        </a>
+      </p>
+      <p class="mb-2">
+        <a href="#" 
+            onclick="window.print(); return false;" 
+            class="inline-flex items-center gap-2 text-blue-600 hover:underline">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 9V2h12v7"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+          <span>Print friendly Resume</span>
+        </a>
+      </p>
+      <p class="mb-2">
+        <a class="inline-flex items-center grap-2 text-blue-600 hover:text-blue-800 cursor-pointer"
+          onclick="parseResumeToJSON()">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-600 transition-transform duration-300 hover:scale-110 hover:text-yellow-400" viewBox="0 0 24 24" fill="currentColor">
+            <text x="4" y="16" font-size="16" font-family="monospace" fill="currentColor">{}</text>
+          </svg>&nbsp;
+          View Resume as JSON
+        </a>
+        <p id="json-view"></p>
+      </p>
+      <p>
+        © 2025 Christopher "Corey" Lang. Licensed under 
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" class="text-blue-600 hover:text-blue-800">
+          CC BY-SA 4.0
+        </a>.
+      </p>
+    </footer>
+    <div class="hidden print:block">
+      <header>
+        <section>
+          <h1 class="text-3xl font-bold text-center">Corey Lang</h1>
+          <p class="title text-xl font-medium mb-4 w-fit mx-auto">
+            Software Engineer
+          </p>
+          <div class="flex items-center gap-3 text-sm text-gray-800 justify-center">
+            <div class="inline-flex items-center gap-2 hover:underline">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0C5.243 0 3 2.243 3 5c0 3.5 5 9 5 9s5-5.5 5-9c0-2.757-2.243-5-5-5zm0 7a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/>
+              </svg>
+              <span>Shawnee, KS</span>
+            </div>
+            <span class="opacity-40" aria-hidden="true">•</span>
+            <div class="inline-flex items-center gap-2 hover:underline">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+              <span>coreylang.dev@gmail.com</span>
+            </div>
+            <span class="opacity-40" aria-hidden="true">•</span>
+            <div class="inline-flex items-center gap-2 hover:underline">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+                <rect x="7" y="2" width="10" height="20" rx="2" ry="2"/>
+                <line x1="12" y1="18" x2="12" y2="18"/>
+              </svg>
+              <span>(913) 952-7686</span>
+            </div>
+          </div>
+        </section>
+      </header>
+      <main>
+        <section class="max-w-3xl mx-auto p-6">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Professional Summary</h2>
+          <p class="mt-2">
+            Full-stack developer with expertise in PHP, Python, React, JavaScript, TypeScript, C#, and Node.js. Skilled in creating web applications, RESTful APIs, web services, integrating secure payment systems, and crafting polished, animated UI/UX experiences.
+          </p>
+        </section>
+        <section class="max-w-3xl mx-auto p-6">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Skills</h2>
+          <div class="grid grid-cols-2 gap-4 mt-2">
+            <div>
+              <h3 class="font-medium">Frontend</h3>
+              <ul class="list-disc list-inside">
+                <li>HTML5, CSS3, jQuery</li>
+                <li>React, JavaScript, TypeScript</li>
+                <li>TailwindCSS, Vite, VueJS</li>
+                <li>Angular, Astro, NextJS</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-medium">Backend</h3>
+              <ul class="list-disc list-inside">
+                <li>PHP, CodeIgniter, Laravel</li>
+                <li>Python, Django, Flask</li>
+                <li>Remix, Node.js, Express, Fastify</li>
+                <li>.NET C#</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-medium">DevOps / Tools</h3>
+              <ul class="list-disc list-inside">
+                <li>Linux, Windows</li>
+                <li>Git, Docker, CI/CD</li>
+                <li>GitHub Actions</li>
+                <li>AWS, AWS RDS, AWS Aurora</li>
+                <li>GCP, GPC Compute Engines, GPC SQL</li>
+                <li>GCP Run, GCP Functions, GCP App Engine</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-medium">Design</h3>
+              <ul class="list-disc list-inside">
+                <li>Figma, SVG, Branding</li>
+                <li>Animated UI/UX</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+        <section class="max-w-3xl mx-auto p-6">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Professional Experience</h2>
+          <div class="mt-4">
+            <h3 class="font-medium">Full-Stack Developer · The Status <span class="text-sm text-gray-600">(2025–2026)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>Built a real-time order tracking system for service businesses, displaying order status progression on customer-facing TV monitors.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[TypeScript, Express.js, Prisma, MySQL]</span>
+              </li>
+              <li>Developed cross-platform mobile app (The Status Lite) with real-time polling and professional customer-facing UI.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Flutter, Dart, Android, iOS]</span>
+              </li>
+              <li>Built React web dashboard with JWT authentication for order management, custom status labels, analytics, and notifications.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[React, Vite, Tailwind CSS, JWT]</span>
+              </li>
+              <li>Designed RESTful API with dual authentication system — JWT for dashboard users and API keys for external POS integrations via webhooks.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Node.js, Express.js, TypeScript, Prisma ORM]</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Senior Software Developer · AFCA <span class="text-sm text-gray-600">(2025–2025)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+                <li>Architected and deployed a scalable conversational AI voice call platform leveraging speech recognition APIs for seamless automation.<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL PHP, JavaScript, NodeJS, Fastify]</span>
+                </li>
+                <li>Architected and implemented a conversational AI API using PHP CodeIgniter to enable seamless, automated interactions.
+                  <br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL PHP]</span>
+                </li>
+                <li>
+                  Enhanced and maintained the Legal Aid Management System (LAMS) for a consortium of legal firms, improving functionality and operational efficiency. 
+                  The MySQL database is hosted with AWS RDS, and AWS Aurora. The front-end is React Remix hosted on Google Cloud Run.
+                  <br/>
+                  <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery, React Remix, AWS RDS, AWS Aurora, GCP Run]</span>
+                </li>
+                <li>
+                  Provisioned and configured new Compute Engine virtual machines on Google Cloud Platform (GCP) to support the Legal Aid Management System (LAMS).<br/>
+                  <span class="tech-stack text-gray-400 text-xs">[cPanel, AlmaLinux]</span>
+                </li>
+                <li>Led a team of four developers, providing code reviews, technical guidance, and ongoing support to ensure high‑quality deliverables.</li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Web Developer Engineer · NovaTech <span class="text-sm text-gray-600">(2020–2025)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>
+                Designed, developed, and maintained the Orion web application—built with Python, CherryPy, and PostgreSQL to configure and manage Orion product hardware servers.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, PostgreSQL, Cherrypy, HTML5, CSS3, Bootstrap, jQuery]</span>
+              </li>
+              <li>
+                Designed, developed, and maintained the Kronos Satellite Clock web application—built with Python and Flask to configure and manage Kronos satellite hardware servers.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, Flask, HTML5, CSS3, Bootstrap, jQuery]</span>
+              </li>
+              <li>
+                Designed, developed, and maintained the NovaTech product support website, enabling customers to authenticate via email or legacy credentials and securely download firmware updates.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Python, MySQL, Django, HTML5, CSS3, TailwindCSS, jQuery]</span>
+              </li>
+              <li>
+                5 years of Python experience.
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Full Stack Developer · The Lead Group <span class="text-sm text-gray-600">(2020–2020)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>
+                Developed, and maintained multiple PHP Laravel–based analytical applications to support data-driven decision-making.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, VueJS, jQuery]</span>
+              </li>
+              <li>
+                Developed, and enhanced a lead‑generation API utilizing PHP Laravel to improve performance and scalability.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, MySQL, PHP, Laravel]</span>
+              </li>
+              <li>
+                Developed, and maintained multiple front‑end lead‑generation websites to enhance user engagement and conversion rates.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[React, Javascript, Typescript, HTML5, CSS3]</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Senior Software Developer · AFCA <span class="text-sm text-gray-600">(2011–2020)</span></h3>
+            <ul class="list-disc list-inside list-spaced text-sm mt-1">
+              <li>Developed and maintained web applications for both for‑profit and non‑profit law firms, supporting their operational and client service needs.<br/>
+                <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, JavaScript, HTML5, CSS3, jQuery]</span>
+              </li>
+              <li>Provided daily technical support for all applications. Monday thru Sunday.</li>
+              <li>Provided on‑site networking and IT support at AFCA’s Houston office, ensuring reliable system performance and minimal downtime.</li>
+              <li>Provided instruction and hands‑on training to paid interns at AFCA’s Iowa State University campus office in 2015.</li>
+              <li>Led and managed a team of four developers, providing code reviews, mentorship, and technical guidance to ensure high‑quality deliverables.</li>
+            </ul>
+            <p class="mt-4 mb-4 text-sm">
+                The Legal Aid Management System (LAMS) is a PHP application built on the CodeIgniter framework to streamline daily operations for law firms. Hosted on Google Cloud Platform, 
+                it leverages MySQL and Redis for data storage and incorporates components developed in PHP, C#, JavaScript, Python, and Google Apps Script. Some of the application features include:
+            </p>
+            <ul class="list-disc list-inside text-sm mb-2">
+              <li>Contact and client data</li>
+              <li>Client case data</li>
+              <li>Manual and automatic billing</li>
+              <li>User/Employee time tracking</li>
+              <li>Document management and filing system</li>
+              <li>Legal document drafting and generation</li>
+              <li>Full VOIP call system</li>
+              <li>Dynamic client portal and data entry</li>
+              <li>Work queues and attorney consultations</li>
+              <li>Business and efficiency reports</li>
+              <li>Hosted with AWS RDS, AWS Lambda</li>
+              <li>Hosted with GPC App Engine, GPC Compute Engines, GPC SQL, GPC Run, GPC Functions</li>
+              <li>And many more...</li>
+            </ul>
+            <p class="text-sm font-semibold text-gray-800 mb-2">Other Applications Built at AFCA</p>
+            <ul class="list-disc list-inside list-spaced text-sm">
+              <li>
+                <strong>Filemation</strong> – Document organizer for cloud repositories like Dropbox, Box, Google Drive.<br/>
+                <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery]</span>
+              </li>
+              <li>
+                <strong>TxLRS Lawyers</strong> – Texas Lawyer Referral Service platform.<br/>
+                <a href="https://txlrs.org" class="tech-stack text-blue-600 hover:text-blue-800 text-sm">txlrs.org</a><br/>
+                <a href="https://txlrs-lawyers.org" class="tech-stack text-blue-600 hover:text-blue-800 text-sm">txlrs-lawyers.org</a><br/>
+                <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, HTML5, CSS3, jQuery]</span>
+              </li>
+              <li>
+                <strong>Sign Pen Free</strong> – Electronic document signing app similar to DocuSign.<br/>
+                <span class="tech-stack text-xs text-gray-400">[Linux, Apache, MySQL, PHP, Javascript, React, Laravel, HTML5, CSS3]</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Senior Software Developer · AngellEye <span class="text-sm text-gray-600">(2009–2011)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>
+                Developed and maintained a wide range of software applications, including legacy systems built with FileMaker Pro.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[Linux, Apache, Windows, IIS, MySQL, PHP, Javascript, Visual Basic 6, FileMaker Pro, HTML5, CSS3, jQuery]</span>
+              </li>
+              <li>
+                Specialized in payment gateway integrations, collaborating closely with PayPal to deliver secure and seamless transaction solutions.<br/>
+                <span class="tech-stack text-gray-400 text-xs">[PayPal Payment Processor APIs]</span>
+              </li>
+              <li>
+                Led and managed a team of three developers, conducting code reviews and providing technical support to ensure high‑quality deliverables.
+              </li>
+              <li>
+                Fulfilled multiple roles, including software developer, project manager, and business accountant, to support diverse operational and technical needs.
+              </li>
+              <li>
+                Earned the Certified PayPal Developer credential after successfully completing all required testing and evaluation.
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4">
+            <h3 class="font-medium">Freelance <span class="text-sm text-gray-600">(2000–2009)</span></h3>
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li>Designed and developed a variety of websites and web applications between 2000 and 2009, utilizing HTML, CSS, CGI‑Perl, PHP, .NET, SQL, and Java.</li>
+              <li>Served as team leader and lead developer for the inaugural Shawnee Mission Northwest High School website from 2000 to 2003.</li>
+            </ul>
+          </div>
+        </section>
+        <section class="max-w-3xl mx-auto p-6 page-break">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Personal Projects</h2>
+          <div class="mt-4">
+            <ul class="list-disc list-inside list-spaced mt-1 text-sm">
+              <li><strong>AOL</strong> – Developed Windows 95–98 applications using Microsoft Visual Basic 3 and 4, integrating with the America Online (AOL) Instant Messenger API for real‑time communication.</li>
+              <li>
+                <strong>PHP ElevenLabs AI</strong> – PHP ElevenLabs AI library package<br/>
+                <a href="https://coreylang.github.io/php-elevenlabs-ai/" target="_blank" class="tech-stack text-blue-600 hover:text-blue-800 text-sm">coreylang.github.io/php-elevenlabs-ai/</a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section class="max-w-3xl mx-auto p-6">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Education</h2>
+          <div class="mt-4">
+            <h3 class="font-medium">Johnson County Community College <span class="text-sm text-gray-600">(2003–2005)</span></h3>
+            <h3 class="font-medium">Shawnee Mission Northwest Highschool · HS Diploma <span class="text-sm text-gray-600">(1999–2003)</span></h3>
+          </div>
+        </section>
+        <section class="max-w-3xl mx-auto p-6">
+          <h2 class="text-xl font-semibold border-b border-gray-300 pb-1">Links</h2>
+          <div class="mt-4">
+            <ul class="list-disc list-inside mt-1 text-sm">
+              <li><a href="https://coreylang.github.io" target="_blank" class="text-blue-600 hover:text-blue-800">https://coreylang.github.io</a></li>
+              <li><a href="https://github.com/coreylang" target="_blank" class="text-blue-600 hover:text-blue-800">https://github.com/coreylang</a></li>
+              <li><a href="https://coreylang.github.io/php-elevenlabs-ai/" target="_blank" class="text-blue-600 hover:text-blue-800">https://coreylang.github.io/php-elevenlabs-ai/</a></li>
+              <li><a href="https://www.linkedin.com/in/corey-lang-2b3b28185/" target="_blank" class="text-blue-600 hover:text-blue-800">https://www.linkedin.com/in/corey-lang-2b3b28185/</a></li>
+              <li><a href="https://afca.io" target="_blank" class="text-blue-600 hover:text-blue-800">https://afca.io</a></li>
+              <li><a href="https://novatechautomation.com" target="_blank" class="text-blue-600 hover:text-blue-800">https://novatechautomation.com</a></li>
+              <li><a href="https://theleadgroup.com" target="_blank" class="text-blue-600 hover:text-blue-800">https://theleadgroup.com</a></li>
+              <li><a href="https://angelleye.com" target="_blank" class="text-blue-600 hover:text-blue-800">https://angelleye.com</a></li>
+              <li><a href="https://ajlang.org" target="_blank" class="text-blue-600 hover:text-blue-800">https://ajlang.org</a></li>
+              <li><a title="No longer online" class="text-blue-600 hover:text-blue-800">https://thestatus.dev</a></li>
+            </ul>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

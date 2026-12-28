@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-4GREHHVJ5K"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-4GREHHVJ5K');
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="favicon.png">
+    <title>Side panel view - Corey Lang, Software Engineer</title>
+    <meta name="description" content="Christopher 'Corey' Lang — full-stack software engineer in Shawnee, KS. 16+ years building web applications, RESTful APIs, and payment integrations with PHP, Laravel, Python, Node.js, React, and Vue." />
+    <meta name="author" content="Christopher 'Corey' Lang" />
+    <meta name="keywords" content="Corey Lang, Christopher Lang, software engineer, full-stack developer, PHP, Laravel, Python, Node.js, React, Vue, Shawnee KS, resume" />
+    <!-- Same content as the home page, so search engines are pointed there -->
+    <link rel="canonical" href="https://coreylang.github.io/" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Christopher 'Corey' Lang — Software Engineer" />
+    <meta property="og:description" content="Full-stack software engineer with 16+ years of experience in PHP, Laravel, Python, Node.js, React, and Vue." />
+    <meta property="og:url" content="https://coreylang.github.io/" />
+    <meta property="og:image" content="https://coreylang.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Corey Lang, full-stack software engineer, illustrated working at a desk" />
+    <meta property="profile:first_name" content="Christopher" />
+    <meta property="profile:last_name" content="Lang" />
+
+    <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) {}</script>
+    <!-- Carlito stands in for Calibri in the print resume on machines without Office fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Libre+Franklin:wght@400;500;600;700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" />
+    <link rel="stylesheet" href="assets/site.css?v=2.3.3" />
+    <link rel="stylesheet" href="assets/print.css?v=2.3.3" />
+    <style>
+      :root { --panel: #1f3f6b; --panel-2: #18345a; --pale: #dbe6f4; --leaf: #b9dcab; }
+      body { margin: 0; font: 1rem/1.6 "Libre Franklin", "Segoe UI", sans-serif; }
+      .layout { display: grid; grid-template: auto 1fr / 384px 1fr; min-height: 100vh; }
+      aside { background: var(--panel); color: #f2f6fb; }
+      .stick { position: sticky; top: 0; max-height: 100vh; overflow: auto; scrollbar-width: thin; scrollbar-color: #5b7ba6 transparent; padding-bottom: 32px; }
+      aside { grid-area: 1 / 1 / 3 / 2; } .layout > .views { grid-area: 1 / 2; padding: 26px 56px 0; } main { grid-area: 2 / 2; min-width: 0; }
+      .edu { list-style: none; margin: 0; padding: 0; } .edu li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-top: 1px solid var(--line); } .edu time { color: var(--soft); white-space: nowrap; }
+      .scene { background: var(--panel-2); position: relative; }
+      .scene svg { display: block; width: 100%; height: auto; }
+      .scene .pause { position: absolute; right: 14px; top: 8px; font-size: .8rem; color: var(--pale); }
+      .pad { padding: 24px 32px 0; }
+      h1 { font-size: 2.2rem; line-height: 1.1; letter-spacing: -.02em; margin: 0; }
+      .role { margin: 6px 0 18px; font-size: 1.05rem; color: var(--pale); }
+      aside a { color: #fff; }
+      .contact { list-style: none; margin: 18px 0 0; padding: 0; line-height: 1.85; }
+      .btn { display: block; text-align: center; background: var(--leaf); color: #17321a; font-weight: 700; padding: 11px; border-radius: 6px; text-decoration: none; }
+      .btn:hover { background: #d0eac5; text-decoration: none; }
+      aside .btn { color: #17321a; } aside .btn.alt { margin-top: 8px; background: none; color: #fff; box-shadow: inset 0 0 0 2px var(--leaf); } .btn.alt:hover { text-decoration: underline; }
+      aside h2 { font-size: 1.05rem; margin: 26px 0 4px; }
+      aside h3 { font-size: .9rem; font-weight: 500; color: var(--leaf); margin: 12px 0 5px; }
+      .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+      .chips button { font: inherit; font-size: .84rem; color: #f2f6fb; background: transparent; border: 1px solid #6482ad; border-radius: 4px; padding: 2px 8px; cursor: pointer; }
+      .chips button:hover { border-color: #fff; }
+      .chips button[aria-pressed=true] { background: #fff; color: var(--panel); border-color: #fff; }
+
+      .rest { margin: 6px 0 0; font-size: .88rem; line-height: 1.5; color: var(--pale); }
+
+      main { padding: 40px 56px 20px; max-width: 900px; }
+      main h2 { font-size: 1.65rem; letter-spacing: -.015em; margin: 0 0 18px; }
+      .sum { font-size: 1.2rem; line-height: 1.55; margin: 0 0 44px; max-width: 38em; }
+      .filter { background: var(--sand); padding: 10px 14px; border-radius: 6px; margin-bottom: 18px; }
+      .filter button { font: inherit; background: none; border: 0; color: var(--blue); cursor: pointer; } .filter button:hover, .more:hover { text-decoration: underline; text-underline-offset: 3px; }
+      .job { padding: 0 0 26px 26px; border-left: 3px solid var(--line); position: relative; }
+      .job::before { content: ""; position: absolute; left: -9px; top: 7px; width: 15px; height: 15px; border-radius: 50%; background: var(--page); border: 4px solid var(--green); box-sizing: border-box; }
+      .job header { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+      .job h3 { margin: 0; font-size: 1.15rem; } .job h3 span { font-weight: 500; color: var(--green); }
+      .job time em { text-align: right; } .job time { color: var(--soft); white-space: nowrap; font-size: .93rem; }
+      .job ul { margin: 8px 0 0; padding-left: 1.1em; } .job li { margin-bottom: 7px; }
+      .job small { display: block; color: var(--soft); font-size: .87rem; }
+      .more { font: inherit; font-weight: 600; font-size: .93rem; color: var(--blue); background: none; border: 0; padding: 2px 0; cursor: pointer; }
+      .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; margin-top: 8px; }
+      .proj { display: grid; grid-template-columns: 112px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--line); text-decoration: none; color: inherit; line-height: 1.4; font-size: .93rem; }
+      .proj img { width: 112px; height: 74px; object-fit: cover; object-position: top; border: 1px solid var(--line); }
+      .proj strong { display: block; font-size: 1.02rem; } a.proj:hover { text-decoration: none; } a.proj:hover strong { text-decoration: underline; color: var(--blue); }
+      .proj.off { color: var(--soft); } .proj.off img { filter: grayscale(1); opacity: .4; }
+      @media (max-width: 940px) { .layout { display: block; } .layout > .views { padding: 14px 24px; } .stick { position: static; max-height: none; padding-bottom: 28px; } main { padding: 26px 24px 20px; } .scene svg { max-height: 280px; } }
+      @media (max-width: 640px) { .projects { grid-template-columns: 1fr; } .job header { flex-direction: column; gap: 0; } .job time em { text-align: left; } }
+    </style>
+  </head>
+<body>
+<div class="layout">
+<nav class="views" aria-label="Page view"><a href="index.html">The Desk</a><a href="side-panel.html" aria-current="page">Side panel view</a><a href="concept.html">Concept view</a></nav>
+<aside><div class="stick">
+  <div class="scene" id="scene">
+    <button class="pause" type="button">Pause animation</button>
+    <svg viewBox="0 0 384 262" role="img" aria-label="Illustration of Corey working on a laptop with a cup of coffee.">
+      <!-- window -->
+      <g><rect x="28" y="40" width="92" height="104" rx="3" fill="#2c5287"/><path d="M74 40v104M28 92h92" stroke="#18345a" stroke-width="5"/></g>
+      <!-- lamp -->
+      <path d="M330 238l-8-88-34-30" fill="none" stroke="#a9b6c7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M270 128l28-24 14 20z" fill="#7fb56f"/><rect x="306" y="232" width="48" height="8" rx="3" fill="#a9b6c7"/>
+      <g id="body">
+        <!-- shoulders and arms -->
+        <path d="M104 240c-6-54 8-82 50-92h72c42 10 56 38 50 92z" fill="#fff"/>
+        <path id="armL" d="M126 176c-12 20-14 42-8 64" fill="none" stroke="#c3d0df" stroke-width="3" stroke-linecap="round"/><path id="armR" d="M254 176c12 20 14 42 8 64" fill="none" stroke="#c3d0df" stroke-width="3" stroke-linecap="round"/>
+        <path d="M172 126h36v26c-8 14-28 14-36 0z" fill="#d99e76"/>
+        <path d="M168 146l22 22 22-22 10 8-22 28-10-10-10 10-22-28z" fill="#fff" stroke="#c3d0df" stroke-width="2" stroke-linejoin="round"/>
+        <g id="head">
+          <ellipse cx="150" cy="96" rx="7" ry="11" fill="#e3a981"/><ellipse cx="230" cy="96" rx="7" ry="11" fill="#e3a981"/>
+          <path d="M152 78c0-32 76-32 76 0v24c0 26-18 42-38 42s-38-16-38-42z" fill="#efbd97"/>
+          <path d="M148 92c-8-40 14-58 44-58 34 0 48 24 40 58l-5-2c0-12-3-20-9-26-20 6-44 4-56-4-6 8-9 18-9 30z" fill="#5b3a29"/>
+          <g fill="none" stroke="#5b3a29" stroke-width="3.5" stroke-linecap="round"><path d="M165 85c5-3 10-3 14-1"/><path d="M201 84c4-2 9-2 14 1"/></g>
+          <g id="eyes" fill="#2a1b14"><ellipse cx="173" cy="97" rx="3.4" ry="4.4"/><ellipse cx="207" cy="97" rx="3.4" ry="4.4"/></g>
+          <path d="M190 98c-2 7-4 10-3 13 2 2 5 2 7 1" fill="none" stroke="#d09570" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M176 122c8 8 20 8 28 0" fill="none" stroke="#a8603f" stroke-width="3" stroke-linecap="round"/>
+        </g>
+      </g>
+      <!-- laptop -->
+      <rect x="112" y="156" width="156" height="84" rx="8" fill="#c9d3df"/><rect x="112" y="156" width="156" height="84" rx="8" fill="none" stroke="#a3b0c0" stroke-width="3"/>
+      <text x="190" y="207" text-anchor="middle" font-family="Libre Franklin" font-weight="700" font-size="24" fill="#1f3f6b">CL</text>
+      <!-- mug -->
+      <path d="M42 210h28v30H42z" fill="#fff"/><path d="M42 216c-14 0-14 17 0 17" fill="none" stroke="#fff" stroke-width="4"/>
+      <g fill="none" stroke="#c9d3df" stroke-width="3" stroke-linecap="round"><path class="steam" d="M50 202c-5-6 5-10 0-17"/><path class="steam" d="M61 202c-5-6 5-10 0-17"/></g>
+      <rect y="240" width="384" height="22" fill="#8b5e3c"/><rect y="240" width="384" height="4" fill="#a8764f"/>
+    </svg>
+  </div>
+  <div class="pad">
+    <h1>Corey Lang</h1><p class="role">Full-stack software engineer</p>
+    <a class="btn" href="Christopher_Corey_Lang_Resume.pdf">Download resume (PDF)</a>
+    <a class="btn alt" href="print.html">Print friendly version</a>
+    <ul class="contact"><li class="place">Shawnee, KS</li><li><a href="tel:+19132265292">(913) 226-5292</a></li><li><a href="mailto:coreylang.dev@gmail.com">coreylang.dev@gmail.com</a></li><li><a href="https://www.linkedin.com/in/corey-lang-2b3b28185/">LinkedIn</a></li><li><a href="https://github.com/coreylang">GitHub</a></li></ul>
+    <h2>Skills</h2><p style="margin:0;font-size:.9rem;color:var(--pale)">Pick one to see where I used it.</p><div id="skills"></div>
+  </div>
+</div></aside>
+<main>
+  <noscript><p>This page needs JavaScript. You can still <a href="Christopher_Corey_Lang_Resume.pdf">read my resume as a PDF</a>.</p></noscript>
+  <p class="sum">I have spent 16+ years building web applications, REST APIs and payment integrations with PHP, Python, React, TypeScript and Node.js.</p>
+  <h2>Experience</h2>
+  <div class="filter" role="status" hidden>Showing work that used <strong></strong>. <button type="button">Show everything</button></div>
+  <div id="jobs"></div>
+  <h2 style="margin-top:28px">Projects</h2><p style="margin:0 0 6px"><a href="projects.html">See project details</a></p><div class="projects"></div><p class="earlier"></p>
+  <h2 style="margin-top:36px">Education</h2><ul class="edu"></ul>
+  <h2 style="margin-top:36px">References</h2><ul class="refs"></ul>
+  <footer class="site-footer"></footer>
+</main>
+</div>
+<script src="assets/version.js?v=2.3.3"></script>
+<script src="assets/content.js?v=2.3.3"></script>
+<script src="assets/site.js?v=2.3.3"></script>
+<script>
+  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], R = RESUME, KEEP = 2;
+  const norm = t => t.toLowerCase().replace(/[^a-z0-9#+]/g, '').replace(/js$/, '');
+  const uses = (tech, skill) => tech.split(', ').some(t => norm(t) === norm(skill) || norm(t).replace(/\d+$/, '') === norm(skill));
+  const used = R.jobs.flatMap(j => j.items.map(i => i.tech)).join(', ');
+  $('#skills').innerHTML = R.skills.map(g => { const l = g.list.filter(s => uses(used, s)), rest = g.list.filter(s => !uses(used, s)); return `<h3>${g.group}</h3>${l.length ? `<div class="chips">${l.map(s => `<button type="button" aria-pressed="false">${s}</button>`).join('')}</div>` : ''}${rest.length ? `<p class="rest">${l.length ? 'Also ' : ''}${rest.join(', ')}</p>` : ''}`; }).join('');
+  $('#jobs').innerHTML = R.jobs.map(j => `<article class="job" id="${j.id}"><header><h3>${j.title}, <span>${j.company}</span></h3>${Site.dates(j)}</header><ul>${j.items.map(i => `<li data-tech="${i.tech}">${i.text}${i.tech ? `<small>${i.tech}</small>` : ''}</li>`).join('')}</ul>${Site.extra(j)}<button class="more" type="button" aria-expanded="false"></button></article>`).join('');
+  $('.projects').innerHTML = R.projects.map(p => { const b = `<img src="screenshots/${p.img}.png" alt="" loading="lazy"><span><strong>${p.name}</strong>${p.url ? p.desc : 'No longer online'}</span>`; return p.url ? `<a class="proj" href="${p.url}">${b}</a>` : `<div class="proj off">${b}</div>`; }).join('');
+  $('.earlier').innerHTML = Site.earlier();
+  $('.edu').innerHTML = Site.education().map(e => `<li><span><strong>${e.school}</strong>${e.detail ? `, ${e.detail}` : ''}</span><time>${e.dates}</time></li>`).join('');
+  $('.refs').innerHTML = Site.references();
+  let skill = null;
+  function draw() {
+    $$('.job').forEach(job => {
+      const li = [...job.querySelectorAll('li[data-tech]')], extra = job.querySelector('.lams'), btn = job.querySelector('.more'), open = btn.getAttribute('aria-expanded') === 'true';
+      li.forEach((l, i) => l.hidden = skill ? !uses(l.dataset.tech, skill) : (!open && i >= KEEP));
+      if (extra) extra.hidden = !!skill || !open;
+      job.hidden = li.every(l => l.hidden);
+      btn.hidden = !!skill || li.length <= KEEP; btn.textContent = open ? 'Show less' : `Show ${li.length - KEEP} more`;
+    });
+    $('.filter').hidden = !skill; $('.filter strong').textContent = skill || '';
+    $$('.chips button').forEach(b => b.setAttribute('aria-pressed', b.textContent === skill));
+  }
+  $$('.more').forEach(b => b.onclick = () => { b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') !== 'true'); draw(); });
+  $$('.chips button').forEach(b => b.onclick = () => { skill = skill === b.textContent ? null : b.textContent; draw(); });
+  $('.filter button').onclick = () => { skill = null; draw(); };
+  draw();
+  Site.deepLink();
+
+  $('#head').style.transformOrigin = '190px 146px'; $('#eyes').style.transformOrigin = '190px 97px';
+  Scene.loop($('#head'), [{ transform: 'rotate(0)' }, { transform: 'rotate(2.5deg) translateY(2px)', offset: .3 }, { transform: 'rotate(-2deg) translateY(1px)', offset: .7 }, { transform: 'rotate(0)' }], 9000);
+  Scene.blink($('#eyes'));
+  Scene.loop($('#body'), [{ transform: 'translateY(0)' }, { transform: 'translateY(1.5px)' }, { transform: 'translateY(0)' }], 3600);
+  Scene.loop($('#armL'), [{ transform: 'translateY(0)' }, { transform: 'translateY(-3px)' }, { transform: 'translateY(0)' }], 440);
+  Scene.loop($('#armR'), [{ transform: 'translateY(-3px)' }, { transform: 'translateY(0)' }, { transform: 'translateY(-3px)' }], 520);
+  Scene.steam($$('.steam'));
+  Scene.control($('.pause'), $('#scene'));
+</script>
+</body>
+</html>
