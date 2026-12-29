@@ -13,7 +13,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="favicon.png">
-    <title>Concept view - Corey Lang, Software Engineer</title>
+    <title>Concept - Corey Lang, Software Engineer</title>
     <meta name="description" content="Christopher 'Corey' Lang — full-stack software engineer in Shawnee, KS. 16+ years building web applications, RESTful APIs, and payment integrations with PHP, Laravel, Python, Node.js, React, and Vue." />
     <meta name="author" content="Christopher 'Corey' Lang" />
     <meta name="keywords" content="Corey Lang, Christopher Lang, software engineer, full-stack developer, PHP, Laravel, Python, Node.js, React, Vue, Shawnee KS, resume" />
@@ -34,8 +34,8 @@
     <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) {}</script>
     <!-- Carlito stands in for Calibri in the print resume on machines without Office fonts -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Archivo:wght@400..700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" />
-    <link rel="stylesheet" href="assets/site.css?v=2.3.3" />
-    <link rel="stylesheet" href="assets/print.css?v=2.3.3" />
+    <link rel="stylesheet" href="assets/site.css?v=2.3.4" />
+    <link rel="stylesheet" href="assets/print.css?v=2.3.4" />
     <style>
       :root { --deep: #162c4b; --wall: #244a7c; --leaf: #b9dcab; --pale: #dbe6f4; }
       body { margin: 0; font: 1.0625rem/1.6 Archivo, "Segoe UI", sans-serif;  }
@@ -90,13 +90,14 @@
         .top { flex-direction: column; align-items: start; } .m1, .m3 { display: none; } .skills { grid-template-columns: 1fr 1fr; }
         summary { grid-template-columns: 1fr 24px; gap: 0 16px; } summary > * { grid-column: 1; } summary::after { grid-column: 2; grid-row: 1; } details ul, details .lams { margin-left: 8px; }
       }
+      @media (max-width: 640px) { .actions { width: 100%; flex-direction: column; } .btn { text-align: center; } }
       @media (max-width: 520px) { .m2 { width: 100%; left: 0; height: 236px; } .rig { height: 370px; } .me { width: 330px; } .skills, .now .wrap { grid-template-columns: 1fr; } }
     </style>
   </head>
 <body>
 <header class="hero">
   <div class="wrap">
-    <nav class="views" aria-label="Page view"><a href="index.html">The Desk</a><a href="side-panel.html">Side panel view</a><a href="concept.html" aria-current="page">Concept view</a></nav>
+    <nav class="views" aria-label="Page view"><a href="index.html">The Desk</a><a href="side-panel.html">Side Panel</a><a href="concept.html" aria-current="page">Concept</a></nav>
     <div class="top"><div><h1>Corey Lang</h1><p>Full-stack software engineer with 16+ years in PHP, Python, React, TypeScript and Node.js.</p>
       <ul class="contact"><li class="place">Shawnee, KS</li><li><a href="tel:+19132265292">(913) 226-5292</a></li><li><a href="mailto:coreylang.dev@gmail.com">coreylang.dev@gmail.com</a></li><li><a href="https://www.linkedin.com/in/corey-lang-2b3b28185/">LinkedIn</a></li><li><a href="https://github.com/coreylang">GitHub</a></li></ul></div>
       <div class="actions"><a class="btn" href="Christopher_Corey_Lang_Resume.pdf">Download resume (PDF)</a><a class="btn alt" href="print.html">Print friendly version</a></div></div>
@@ -125,9 +126,9 @@
   <h2>References</h2><ul class="refs"></ul>
   <footer class="site-footer"></footer>
 </main>
-<script src="assets/version.js?v=2.3.3"></script>
-<script src="assets/content.js?v=2.3.3"></script>
-<script src="assets/site.js?v=2.3.3"></script>
+<script src="assets/version.js?v=2.3.4"></script>
+<script src="assets/content.js?v=2.3.4"></script>
+<script src="assets/site.js?v=2.3.4"></script>
 <script>
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], R = RESUME;
   const live = R.projects.filter(p => p.url), off = R.projects.filter(p => !p.url), n = live.length;

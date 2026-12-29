@@ -13,7 +13,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/png" href="favicon.png">
-    <title>Side panel view - Corey Lang, Software Engineer</title>
+    <title>Side Panel - Corey Lang, Software Engineer</title>
     <meta name="description" content="Christopher 'Corey' Lang — full-stack software engineer in Shawnee, KS. 16+ years building web applications, RESTful APIs, and payment integrations with PHP, Laravel, Python, Node.js, React, and Vue." />
     <meta name="author" content="Christopher 'Corey' Lang" />
     <meta name="keywords" content="Corey Lang, Christopher Lang, software engineer, full-stack developer, PHP, Laravel, Python, Node.js, React, Vue, Shawnee KS, resume" />
@@ -34,8 +34,8 @@
     <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) {}</script>
     <!-- Carlito stands in for Calibri in the print resume on machines without Office fonts -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Libre+Franklin:wght@400;500;600;700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" />
-    <link rel="stylesheet" href="assets/site.css?v=2.3.3" />
-    <link rel="stylesheet" href="assets/print.css?v=2.3.3" />
+    <link rel="stylesheet" href="assets/site.css?v=2.3.4" />
+    <link rel="stylesheet" href="assets/print.css?v=2.3.4" />
     <style>
       :root { --panel: #1f3f6b; --panel-2: #18345a; --pale: #dbe6f4; --leaf: #b9dcab; }
       body { margin: 0; font: 1rem/1.6 "Libre Franklin", "Segoe UI", sans-serif; }
@@ -72,7 +72,7 @@
       .job { padding: 0 0 26px 26px; border-left: 3px solid var(--line); position: relative; }
       .job::before { content: ""; position: absolute; left: -9px; top: 7px; width: 15px; height: 15px; border-radius: 50%; background: var(--page); border: 4px solid var(--green); box-sizing: border-box; }
       .job header { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
-      .job h3 { margin: 0; font-size: 1.15rem; } .job h3 span { font-weight: 500; color: var(--green); }
+      .job h3 { margin: 0; font-size: 1.15rem; } .job .co { margin: 1px 0 0; font-weight: 500; color: var(--green); }
       .job time em { text-align: right; } .job time { color: var(--soft); white-space: nowrap; font-size: .93rem; }
       .job ul { margin: 8px 0 0; padding-left: 1.1em; } .job li { margin-bottom: 7px; }
       .job small { display: block; color: var(--soft); font-size: .87rem; }
@@ -88,7 +88,7 @@
   </head>
 <body>
 <div class="layout">
-<nav class="views" aria-label="Page view"><a href="index.html">The Desk</a><a href="side-panel.html" aria-current="page">Side panel view</a><a href="concept.html">Concept view</a></nav>
+<nav class="views" aria-label="Page view"><a href="index.html">The Desk</a><a href="side-panel.html" aria-current="page">Side Panel</a><a href="concept.html">Concept</a></nav>
 <aside><div class="stick">
   <div class="scene" id="scene">
     <button class="pause" type="button">Pause animation</button>
@@ -142,16 +142,16 @@
   <footer class="site-footer"></footer>
 </main>
 </div>
-<script src="assets/version.js?v=2.3.3"></script>
-<script src="assets/content.js?v=2.3.3"></script>
-<script src="assets/site.js?v=2.3.3"></script>
+<script src="assets/version.js?v=2.3.4"></script>
+<script src="assets/content.js?v=2.3.4"></script>
+<script src="assets/site.js?v=2.3.4"></script>
 <script>
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], R = RESUME, KEEP = 2;
   const norm = t => t.toLowerCase().replace(/[^a-z0-9#+]/g, '').replace(/js$/, '');
   const uses = (tech, skill) => tech.split(', ').some(t => norm(t) === norm(skill) || norm(t).replace(/\d+$/, '') === norm(skill));
   const used = R.jobs.flatMap(j => j.items.map(i => i.tech)).join(', ');
   $('#skills').innerHTML = R.skills.map(g => { const l = g.list.filter(s => uses(used, s)), rest = g.list.filter(s => !uses(used, s)); return `<h3>${g.group}</h3>${l.length ? `<div class="chips">${l.map(s => `<button type="button" aria-pressed="false">${s}</button>`).join('')}</div>` : ''}${rest.length ? `<p class="rest">${l.length ? 'Also ' : ''}${rest.join(', ')}</p>` : ''}`; }).join('');
-  $('#jobs').innerHTML = R.jobs.map(j => `<article class="job" id="${j.id}"><header><h3>${j.title}, <span>${j.company}</span></h3>${Site.dates(j)}</header><ul>${j.items.map(i => `<li data-tech="${i.tech}">${i.text}${i.tech ? `<small>${i.tech}</small>` : ''}</li>`).join('')}</ul>${Site.extra(j)}<button class="more" type="button" aria-expanded="false"></button></article>`).join('');
+  $('#jobs').innerHTML = R.jobs.map(j => `<article class="job" id="${j.id}"><header><div><h3>${j.title}</h3><p class="co">${j.company}</p></div>${Site.dates(j)}</header><ul>${j.items.map(i => `<li data-tech="${i.tech}">${i.text}${i.tech ? `<small>${i.tech}</small>` : ''}</li>`).join('')}</ul>${Site.extra(j)}<button class="more" type="button" aria-expanded="false"></button></article>`).join('');
   $('.projects').innerHTML = R.projects.map(p => { const b = `<img src="screenshots/${p.img}.png" alt="" loading="lazy"><span><strong>${p.name}</strong>${p.url ? p.desc : 'No longer online'}</span>`; return p.url ? `<a class="proj" href="${p.url}">${b}</a>` : `<div class="proj off">${b}</div>`; }).join('');
   $('.earlier').innerHTML = Site.earlier();
   $('.edu').innerHTML = Site.education().map(e => `<li><span><strong>${e.school}</strong>${e.detail ? `, ${e.detail}` : ''}</span><time>${e.dates}</time></li>`).join('');

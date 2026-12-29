@@ -6,6 +6,12 @@ This site uses [semantic versioning](https://semver.org). The current version li
 - **Minor** (2.x.0): new projects, content or features
 - **Major** (x.0.0): a redesign
 
+## 2.3.4 (2026-12-28)
+
+- The Desk and Concept: the resume buttons are full width on phones.
+- Shorter view names: Side Panel and Concept.
+- Side Panel: company names are on their own line under the job titles.
+
 ## 2.3.3 (2026-12-28)
 
 - The new PHP ElevenLabs AI screenshot and other updated files now load without a manual refresh.
