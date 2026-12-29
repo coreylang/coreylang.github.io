@@ -34,8 +34,8 @@
     <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) {}</script>
     <!-- Carlito stands in for Calibri in the print resume on machines without Office fonts -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Libre+Franklin:wght@400;500;600;700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" />
-    <link rel="stylesheet" href="assets/site.css?v=2.3.5" />
-    <link rel="stylesheet" href="assets/print.css?v=2.3.5" />
+    <link rel="stylesheet" href="assets/site.css?v=2.4.0" />
+    <link rel="stylesheet" href="assets/print.css?v=2.4.0" />
     <style>
       :root { --panel: #1f3f6b; --panel-2: #18345a; --pale: #dbe6f4; --leaf: #b9dcab; }
       body { margin: 0; font: 1rem/1.6 "Libre Franklin", "Segoe UI", sans-serif; }
@@ -49,6 +49,7 @@
       .scene .pause { position: absolute; right: 14px; top: 8px; font-size: .8rem; color: var(--pale); }
       .pad { padding: 24px 32px 0; }
       h1 { font-size: 2.2rem; line-height: 1.1; letter-spacing: -.02em; margin: 0; }
+      .role + .seeking { --notice: rgb(255 255 255 / .14); }
       .role { margin: 6px 0 18px; font-size: 1.05rem; color: var(--pale); }
       aside a { color: #fff; }
       .contact { list-style: none; margin: 18px 0 0; padding: 0; line-height: 1.85; }
@@ -123,7 +124,7 @@
     </svg>
   </div>
   <div class="pad">
-    <h1>Corey Lang</h1><p class="role">Full-stack software engineer</p>
+    <h1>Corey Lang</h1><p class="role">Full-stack software engineer</p><p class="seeking">Looking for <span>full-time,</span> <span>part-time,</span> or contract work</p>
     <a class="btn" href="Christopher_Corey_Lang_Resume.pdf">Download resume (PDF)</a>
     <a class="btn alt" href="print.html">Print friendly version</a>
     <ul class="contact"><li class="place">Shawnee, KS</li><li><a href="tel:+19132265292">(913) 226-5292</a></li><li><a href="mailto:coreylang.dev@gmail.com">coreylang.dev@gmail.com</a></li><li><a href="https://www.linkedin.com/in/corey-lang-2b3b28185/">LinkedIn</a></li><li><a href="https://github.com/coreylang">GitHub</a></li></ul>
@@ -142,9 +143,9 @@
   <footer class="site-footer"></footer>
 </main>
 </div>
-<script src="assets/version.js?v=2.3.5"></script>
-<script src="assets/content.js?v=2.3.5"></script>
-<script src="assets/site.js?v=2.3.5"></script>
+<script src="assets/version.js?v=2.4.0"></script>
+<script src="assets/content.js?v=2.4.0"></script>
+<script src="assets/site.js?v=2.4.0"></script>
 <script>
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], R = RESUME, KEEP = 2;
   const norm = t => t.toLowerCase().replace(/[^a-z0-9#+]/g, '').replace(/js$/, '');

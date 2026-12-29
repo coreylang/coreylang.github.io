@@ -34,8 +34,8 @@
     <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) {}</script>
     <!-- Carlito stands in for Calibri in the print resume on machines without Office fonts -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Archivo:wght@400..700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" />
-    <link rel="stylesheet" href="assets/site.css?v=2.3.5" />
-    <link rel="stylesheet" href="assets/print.css?v=2.3.5" />
+    <link rel="stylesheet" href="assets/site.css?v=2.4.0" />
+    <link rel="stylesheet" href="assets/print.css?v=2.4.0" />
     <style>
       :root { --deep: #162c4b; --wall: #244a7c; --leaf: #b9dcab; --pale: #dbe6f4; }
       body { margin: 0; font: 1.0625rem/1.6 Archivo, "Segoe UI", sans-serif;  }
@@ -48,7 +48,7 @@
       details .lams { margin: 0 0 22px 229px; max-width: 46em; } details .lams ul { margin-left: 0; }
       .top { display: flex; justify-content: space-between; align-items: end; gap: 32px; padding-top: 36px; }
       h1 { font-weight: 800; font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: 1; letter-spacing: -.02em; margin: 0; }
-      .top p { margin: 12px 0 0; color: var(--pale); } .top .role { margin-top: 8px; font-size: 1.35rem; line-height: 1.3; color: var(--leaf); } .top .sum { max-width: 40em; }
+      .top p { margin: 12px 0 0; color: var(--pale); } .top .role { margin-top: 8px; font-size: 1.35rem; line-height: 1.3; color: var(--leaf); } .top .sum { max-width: 40em; } .top .role + .seeking { --notice: rgb(255 255 255 / .14); margin: 16px 0; color: inherit; }
       .btn { flex: none; background: var(--leaf); color: #17321a; font-weight: 700; padding: 12px 20px; border-radius: 5px; text-decoration: none; }
       .btn:hover { background: #d0eac5; text-decoration: none; }
       .actions { flex: none; display: flex; flex-wrap: wrap; gap: 10px; } .btn.alt { background: none; color: #fff; box-shadow: inset 0 0 0 2px var(--leaf); } .btn.alt:hover { text-decoration: underline; }
@@ -98,7 +98,7 @@
 <header class="hero">
   <div class="wrap">
     <nav class="views" aria-label="Page view"><a href="index.html">The Desk</a><a href="side-panel.html">Side Panel</a><a href="concept.html" aria-current="page">Concept</a></nav>
-    <div class="top"><div><h1>Corey Lang</h1><p class="role">Full-stack software engineer</p><p class="sum">I am a full-stack software engineer with 16+ years of professional experience building software that businesses run on, from real estate platforms and law firm case management to AI voice calls. I work with PHP, Python and Node.js on the back end and React, Vue, JavaScript and TypeScript on the front end.</p>
+    <div class="top"><div><h1>Corey Lang</h1><p class="role">Full-stack software engineer</p><p class="seeking">Looking for <span>full-time,</span> <span>part-time,</span> or contract work</p><p class="sum">I am a full-stack software engineer with 16+ years of professional experience building software that businesses run on, from real estate platforms and law firm case management to AI voice calls. I work with PHP, Python and Node.js on the back end and React, Vue, JavaScript and TypeScript on the front end.</p>
       <ul class="contact"><li class="place">Shawnee, KS</li><li><a href="tel:+19132265292">(913) 226-5292</a></li><li><a href="mailto:coreylang.dev@gmail.com">coreylang.dev@gmail.com</a></li><li><a href="https://www.linkedin.com/in/corey-lang-2b3b28185/">LinkedIn</a></li><li><a href="https://github.com/coreylang">GitHub</a></li></ul></div>
       <div class="actions"><a class="btn" href="Christopher_Corey_Lang_Resume.pdf">Download resume (PDF)</a><a class="btn alt" href="print.html">Print friendly version</a></div></div>
     <div class="rig" id="scene">
@@ -126,9 +126,9 @@
   <h2>References</h2><ul class="refs"></ul>
   <footer class="site-footer"></footer>
 </main>
-<script src="assets/version.js?v=2.3.5"></script>
-<script src="assets/content.js?v=2.3.5"></script>
-<script src="assets/site.js?v=2.3.5"></script>
+<script src="assets/version.js?v=2.4.0"></script>
+<script src="assets/content.js?v=2.4.0"></script>
+<script src="assets/site.js?v=2.4.0"></script>
 <script>
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], R = RESUME;
   const live = R.projects.filter(p => p.url), off = R.projects.filter(p => !p.url), n = live.length;

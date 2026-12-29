@@ -32,6 +32,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .views a:hover { text-decoration: underline; }
 .views a[aria-current] { background: var(--ink); border-color: var(--ink); color: var(--page); }
 
+/* Job search notice under the title. The two views with a dark blue top set --notice. */
+.role + .seeking { width: fit-content; margin: 0 0 18px; padding: 8px 14px; border-radius: 5px; background: var(--notice, var(--page)); color: inherit; font-weight: 600; line-height: 1.35; text-wrap: balance; }
+.seeking span { white-space: nowrap; }
+
 .pause { background: none; border: 0; padding: 4px 0; font: inherit; font-size: .95rem; color: inherit; cursor: pointer; }
 .pause::before { content: ""; display: inline-block; width: .6em; height: .75em; margin-right: .45em; border: solid currentColor; border-width: 0 .2em; box-sizing: border-box; }
 .pause.paused::before { border-color: transparent transparent transparent currentColor; border-width: .375em 0 .375em .6em; }
@@ -70,7 +74,7 @@ a[href="https://github.com/coreylang"] { --icon: url("data:image/svg+xml,%3Csvg 
 
 .flash { animation: flash 2.4s ease-out; }
 @keyframes flash { 0%, 40% { background: var(--sand); } 100% { background: transparent; } }
-@media (max-width: 640px) { .views { flex-wrap: nowrap; justify-content: center; } .views a { white-space: nowrap; }
+@media (max-width: 640px) { .role + .seeking { width: auto; text-align: center; } .views { flex-wrap: nowrap; justify-content: center; } .views a { white-space: nowrap; }
   .site-footer { text-align: center; } .site-footer ul { justify-content: center; } .site-footer .old a { margin: 0 4px; } .site-footer pre { text-align: left; } }
 @media (max-width: 600px) { .lams .features { columns: 1; } .refs a { font-size: .92em; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flash { animation: none; } }

@@ -6,6 +6,10 @@ This site uses [semantic versioning](https://semver.org). The current version li
 - **Minor** (2.x.0): new projects, content or features
 - **Major** (x.0.0): a redesign
 
+## 2.4.0 (2026-12-29)
+
+- All three views now say, under my title, that I am looking for full-time, part-time, or contract work.
+
 ## 2.3.5 (2026-12-28)
 
 - New summary, the same on all three views, that leads with the kinds of software I build.
