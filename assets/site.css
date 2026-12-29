@@ -70,5 +70,7 @@ a[href="https://github.com/coreylang"] { --icon: url("data:image/svg+xml,%3Csvg 
 
 .flash { animation: flash 2.4s ease-out; }
 @keyframes flash { 0%, 40% { background: var(--sand); } 100% { background: transparent; } }
+@media (max-width: 640px) { .views { flex-wrap: nowrap; justify-content: center; } .views a { white-space: nowrap; }
+  .site-footer { text-align: center; } .site-footer ul { justify-content: center; } .site-footer .old a { margin: 0 4px; } .site-footer pre { text-align: left; } }
 @media (max-width: 600px) { .lams .features { columns: 1; } .refs a { font-size: .92em; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flash { animation: none; } }

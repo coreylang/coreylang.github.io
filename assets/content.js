@@ -13,8 +13,8 @@ window.RESUME = {
     {
       "group": "Frontend",
       "list": [
-        "HTML5",
-        "CSS3",
+        "HTML",
+        "CSS",
         "jQuery",
         "React",
         "JavaScript",
@@ -134,7 +134,7 @@ window.RESUME = {
         },
         {
           "text": "Enhanced and maintained the Legal Aid Management System (LAMS) for a consortium of legal firms, improving functionality and operational efficiency. The MySQL database is hosted with AWS RDS, and AWS Aurora. The front-end is React Remix hosted on Google Cloud Run.",
-          "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML5, CSS3, jQuery, React Remix, AWS RDS, AWS Aurora, GCP Run"
+          "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML, CSS, jQuery, React Remix, AWS RDS, AWS Aurora, GCP Run"
         },
         {
           "text": "Provisioned and configured new Compute Engine virtual machines on Google Cloud Platform (GCP) to support the Legal Aid Management System (LAMS).",
@@ -154,15 +154,15 @@ window.RESUME = {
       "items": [
         {
           "text": "Designed, developed, and maintained the Orion web application—built with Python, CherryPy, and PostgreSQL to configure and manage Orion product hardware servers.",
-          "tech": "Linux, Apache, Python, PostgreSQL, CherryPy, HTML5, CSS3, Bootstrap, jQuery"
+          "tech": "Linux, Apache, Python, PostgreSQL, CherryPy, HTML, CSS, Bootstrap, jQuery"
         },
         {
           "text": "Designed, developed, and maintained the Kronos Satellite Clock web application—built with Python and Flask to configure and manage Kronos satellite hardware servers.",
-          "tech": "Linux, Apache, Python, Flask, HTML5, CSS3, Bootstrap, jQuery"
+          "tech": "Linux, Apache, Python, Flask, HTML, CSS, Bootstrap, jQuery"
         },
         {
           "text": "Designed, developed, and maintained the Novatech Automation product support website, enabling customers to authenticate via email or legacy credentials and securely download firmware updates.",
-          "tech": "Linux, Apache, Python, MySQL, Django, HTML5, CSS3, Tailwind CSS, jQuery"
+          "tech": "Linux, Apache, Python, MySQL, Django, HTML, CSS, Tailwind CSS, jQuery"
         },
         {
           "text": "5 years of Python experience.",
@@ -179,7 +179,7 @@ window.RESUME = {
       "items": [
         {
           "text": "Developed and maintained multiple PHP Laravel–based analytical applications to support data-driven decision-making.",
-          "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML5, CSS3, VueJS, jQuery"
+          "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML, CSS, VueJS, jQuery"
         },
         {
           "text": "Developed and enhanced a lead-generation API utilizing PHP Laravel to improve performance and scalability.",
@@ -187,7 +187,7 @@ window.RESUME = {
         },
         {
           "text": "Developed and maintained multiple front-end lead-generation websites to enhance user engagement and conversion rates.",
-          "tech": "React, JavaScript, TypeScript, HTML5, CSS3"
+          "tech": "React, JavaScript, TypeScript, HTML, CSS"
         }
       ]
     },
@@ -199,7 +199,7 @@ window.RESUME = {
       "items": [
         {
           "text": "Developed and maintained web applications for both for-profit and non-profit law firms, supporting their operational and client service needs.",
-          "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML5, CSS3, jQuery"
+          "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML, CSS, jQuery"
         },
         {
           "text": "Provided daily technical support for all applications. Monday thru Sunday.",
@@ -240,18 +240,18 @@ window.RESUME = {
           {
             "name": "Filemation",
             "desc": "Document organizer for cloud repositories like Dropbox, Box, Google Drive.",
-            "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML5, CSS3, jQuery"
+            "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML, CSS, jQuery"
           },
           {
             "name": "TxLRS Lawyers",
             "desc": "Texas Lawyer Referral Service platform.",
-            "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML5, CSS3, jQuery",
+            "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML, CSS, jQuery",
             "url": "https://txlrs.org"
           },
           {
             "name": "Sign Pen Free",
             "desc": "Electronic document signing app similar to DocuSign.",
-            "tech": "Linux, Apache, MySQL, PHP, JavaScript, React, Laravel, HTML5, CSS3"
+            "tech": "Linux, Apache, MySQL, PHP, JavaScript, React, Laravel, HTML, CSS"
           }
         ]
       }
@@ -264,7 +264,7 @@ window.RESUME = {
       "items": [
         {
           "text": "Developed and maintained a wide range of software applications, including legacy systems built with FileMaker Pro.",
-          "tech": "Linux, Apache, Windows, IIS, MySQL, PHP, JavaScript, Visual Basic 6, FileMaker Pro, HTML5, CSS3, jQuery"
+          "tech": "Linux, Apache, Windows, IIS, MySQL, PHP, JavaScript, Visual Basic 6, FileMaker Pro, HTML, CSS, jQuery"
         },
         {
           "text": "Specialized in payment gateway integrations, collaborating closely with PayPal to deliver secure and seamless transaction solutions.",
@@ -295,7 +295,7 @@ window.RESUME = {
     },
     {
       "name": "Texas Lawyer Referral Service",
-      "desc": "Statewide nonprofit service that connects Texans with a lawyer.",
+      "desc": "Statewide nonprofit service that connects Texans with a lawyer. A conversational AI voice call system answers when you call.",
       "tech": "PHP, MySQL, JavaScript",
       "img": "txlrs",
       "url": "https://txlrs.org"
@@ -358,10 +358,6 @@ window.RESUME = {
     }
   ],
   "personal": [
-    {
-      "name": "AOL",
-      "desc": "Developed Windows 95–98 applications using Microsoft Visual Basic 3 and 4, integrating with the America Online (AOL) Instant Messenger API for real-time communication."
-    },
     {
       "name": "PHP ElevenLabs AI",
       "desc": "PHP ElevenLabs AI library package",

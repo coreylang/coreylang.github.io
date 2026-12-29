@@ -6,6 +6,18 @@ This site uses [semantic versioning](https://semver.org). The current version li
 - **Minor** (2.x.0): new projects, content or features
 - **Major** (x.0.0): a redesign
 
+## 2.3.5 (2026-12-28)
+
+- New summary, the same on all three views, that leads with the kinds of software I build.
+- Texas Lawyer Referral Service: added the conversational AI voice call system that answers calls.
+- Skills now say HTML and CSS instead of HTML5 and CSS3.
+- Removed the 1998 AOL project from every view, the print friendly version and the PDF.
+- Concept: the page no longer shifts as the monitors change projects.
+- Concept: the education list no longer runs off the side of small phones.
+- Projects page: no more sideways scrolling on phones, and a smaller Composer command.
+- On phones, my name and title are centered, and so are the footer and the project area in Concept.
+- On phones, the view buttons stay on one line and are centered, and so are the links at the top of The Desk.
+
 ## 2.3.4 (2026-12-28)
 
 - The Desk and Concept: the resume buttons are full width on phones.

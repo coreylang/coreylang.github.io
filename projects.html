@@ -32,6 +32,9 @@
     <style>
       html { scroll-behavior: smooth; }
       body { overflow-x: hidden; }
+      /* Let project columns shrink below long addresses and commands, so phones never scroll sideways. */
+      section.grid > * { min-width: 0; }
+      @media (max-width: 640px) { pre.install { font-size: min(.7rem, 2.8vw); } }
       a { text-decoration: none; }
 
       /* Site colors: blue, green and soft sand (see assets/site.css) */
@@ -456,6 +459,7 @@
             A statewide nonprofit service, certified by the State Bar of Texas, that connects people who need a lawyer with one who handles their kind of case. Built during my time at AFCA.
           </p>
           <ul class="feat-list mt-4 space-y-2 text-sm text-gray-700">
+            <li>A conversational AI voice call system answers when you call TxLRS.</li>
             <li>Call or text to reach the referral line at any hour.</li>
             <li>More than 50 legal topics, from family law to immigration.</li>
             <li>Local phone numbers for cities across Texas.</li>
@@ -573,7 +577,7 @@
             <li>Drops into any PHP app or framework.</li>
             <li>Installable in one line via Composer.</li>
           </ul>
-          <pre class="mt-4 text-xs rounded-lg px-3 py-2 overflow-x-auto" style="background:#0f172a;color:#e2e8f0"><code>composer require coreylang/php-elevenlabs-ai</code></pre>
+          <pre class="install mt-4 text-xs rounded-lg px-3 py-2 overflow-x-auto" style="background:#0f172a;color:#e2e8f0"><code>composer require coreylang/php-elevenlabs-ai</code></pre>
           <div class="mt-4 flex flex-wrap gap-2">
             <span class="tech-tag">PHP</span><span class="tech-tag">Composer</span><span class="tech-tag">REST API</span><span class="tech-tag">MIT License</span>
           </div>
@@ -926,6 +930,6 @@
         });
       }
     </script>
-    <script src="assets/version.js?v=2.3.4"></script>
+    <script src="assets/version.js?v=2.3.5"></script>
   </body>
 </html>

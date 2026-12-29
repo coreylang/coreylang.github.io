@@ -34,8 +34,8 @@
     <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) {}</script>
     <!-- Carlito stands in for Calibri in the print resume on machines without Office fonts -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Archivo:wght@400..700&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" />
-    <link rel="stylesheet" href="assets/site.css?v=2.3.4" />
-    <link rel="stylesheet" href="assets/print.css?v=2.3.4" />
+    <link rel="stylesheet" href="assets/site.css?v=2.3.5" />
+    <link rel="stylesheet" href="assets/print.css?v=2.3.5" />
     <style>
       :root { --deep: #162c4b; --wall: #244a7c; --leaf: #b9dcab; --pale: #dbe6f4; }
       body { margin: 0; font: 1.0625rem/1.6 Archivo, "Segoe UI", sans-serif;  }
@@ -44,12 +44,11 @@
       .hero .views { padding-top: 22px; color: #fff; }
       .hero .views a[aria-current] { background: #fff; border-color: #fff; color: var(--deep); }
       .hero .pause { color: var(--pale); justify-self: start; }
-      .earlier { margin: 22px 0 0; max-width: 48em; }
       .edu { list-style: none; margin: 0; padding: 0; } .edu li { display: grid; grid-template-columns: 205px 1fr; gap: 16px; padding: 12px 8px; border-top: 1px solid var(--line); } .edu time { color: var(--soft); }
       details .lams { margin: 0 0 22px 229px; max-width: 46em; } details .lams ul { margin-left: 0; }
       .top { display: flex; justify-content: space-between; align-items: end; gap: 32px; padding-top: 36px; }
       h1 { font-weight: 800; font-size: clamp(2.4rem, 5vw, 3.7rem); line-height: 1; letter-spacing: -.02em; margin: 0; }
-      .top p { margin: 12px 0 0; font-size: 1.2rem; line-height: 1.45; color: var(--pale); max-width: 34em; }
+      .top p { margin: 12px 0 0; color: var(--pale); } .top .role { margin-top: 8px; font-size: 1.35rem; line-height: 1.3; color: var(--leaf); } .top .sum { max-width: 40em; }
       .btn { flex: none; background: var(--leaf); color: #17321a; font-weight: 700; padding: 12px 20px; border-radius: 5px; text-decoration: none; }
       .btn:hover { background: #d0eac5; text-decoration: none; }
       .actions { flex: none; display: flex; flex-wrap: wrap; gap: 10px; } .btn.alt { background: none; color: #fff; box-shadow: inset 0 0 0 2px var(--leaf); } .btn.alt:hover { text-decoration: underline; }
@@ -72,6 +71,7 @@
       .now { position: relative; z-index: 4; background: var(--deep); padding: 18px 0 22px; }
       .now .wrap { display: grid; grid-template-columns: 1fr auto; gap: 4px 30px; align-items: center; }
       .now p { margin: 0; color: var(--pale); } .now p strong { color: #fff; font-size: 1.15rem; } .now a { color: #fff; } .now p a { color: var(--leaf); font-weight: 650; }
+      #cap { display: grid; } #cap > span { grid-area: 1 / 1; visibility: hidden; } #cap > span.on { visibility: visible; } #cap a { white-space: nowrap; }
       .tabs { grid-column: 1/-1; display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
       .tabs a { font-size: .95rem; color: #fff; border: 1px solid #56749f; border-radius: 4px; padding: 5px 11px; text-decoration: none; }
       .tabs a:hover { text-decoration: underline; }
@@ -90,15 +90,15 @@
         .top { flex-direction: column; align-items: start; } .m1, .m3 { display: none; } .skills { grid-template-columns: 1fr 1fr; }
         summary { grid-template-columns: 1fr 24px; gap: 0 16px; } summary > * { grid-column: 1; } summary::after { grid-column: 2; grid-row: 1; } details ul, details .lams { margin-left: 8px; }
       }
-      @media (max-width: 640px) { .actions { width: 100%; flex-direction: column; } .btn { text-align: center; } }
-      @media (max-width: 520px) { .m2 { width: 100%; left: 0; height: 236px; } .rig { height: 370px; } .me { width: 330px; } .skills, .now .wrap { grid-template-columns: 1fr; } }
+      @media (max-width: 640px) { .now .wrap { grid-template-columns: 1fr; text-align: center; } .tabs { justify-content: center; } .hero .pause { justify-self: center; } .top > div { width: 100%; } h1, .role { text-align: center; } .edu li { grid-template-columns: 1fr; gap: 0; } .actions { width: 100%; flex-direction: column; } .btn { text-align: center; } }
+      @media (max-width: 520px) { .m2 { width: 100%; left: 0; height: 236px; } .rig { height: 370px; } .me { width: 330px; } .skills { grid-template-columns: 1fr; } }
     </style>
   </head>
 <body>
 <header class="hero">
   <div class="wrap">
     <nav class="views" aria-label="Page view"><a href="index.html">The Desk</a><a href="side-panel.html">Side Panel</a><a href="concept.html" aria-current="page">Concept</a></nav>
-    <div class="top"><div><h1>Corey Lang</h1><p>Full-stack software engineer with 16+ years in PHP, Python, React, TypeScript and Node.js.</p>
+    <div class="top"><div><h1>Corey Lang</h1><p class="role">Full-stack software engineer</p><p class="sum">I am a full-stack software engineer with 16+ years of professional experience building software that businesses run on, from real estate platforms and law firm case management to AI voice calls. I work with PHP, Python and Node.js on the back end and React, Vue, JavaScript and TypeScript on the front end.</p>
       <ul class="contact"><li class="place">Shawnee, KS</li><li><a href="tel:+19132265292">(913) 226-5292</a></li><li><a href="mailto:coreylang.dev@gmail.com">coreylang.dev@gmail.com</a></li><li><a href="https://www.linkedin.com/in/corey-lang-2b3b28185/">LinkedIn</a></li><li><a href="https://github.com/coreylang">GitHub</a></li></ul></div>
       <div class="actions"><a class="btn" href="Christopher_Corey_Lang_Resume.pdf">Download resume (PDF)</a><a class="btn alt" href="print.html">Print friendly version</a></div></div>
     <div class="rig" id="scene">
@@ -121,19 +121,21 @@
   <noscript><p>This page needs JavaScript. You can still <a href="Christopher_Corey_Lang_Resume.pdf">read my resume as a PDF</a>.</p></noscript>
   <h2>Experience</h2><div id="jobs"></div>
   <h2>Skills</h2><div class="skills"></div>
-  <h2>More projects</h2><p style="margin:0"><a href="projects.html">See project details</a></p><p class="earlier"></p>
+  <h2>Projects</h2><p style="margin:0"><a href="projects.html">See project details</a></p>
   <h2>Education</h2><ul class="edu"></ul>
   <h2>References</h2><ul class="refs"></ul>
   <footer class="site-footer"></footer>
 </main>
-<script src="assets/version.js?v=2.3.4"></script>
-<script src="assets/content.js?v=2.3.4"></script>
-<script src="assets/site.js?v=2.3.4"></script>
+<script src="assets/version.js?v=2.3.5"></script>
+<script src="assets/content.js?v=2.3.5"></script>
+<script src="assets/site.js?v=2.3.5"></script>
 <script>
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], R = RESUME;
   const live = R.projects.filter(p => p.url), off = R.projects.filter(p => !p.url), n = live.length;
   // Every monitor and every name is a link to that project. Hovering or tabbing to a name previews it.
   $$('.mon a').forEach(a => { a.innerHTML = live.map(p => `<img src="screenshots/${p.img}.png" alt="">`).join(''); });
+  // All captions share one grid cell, so the tallest sets the height and nothing below moves as they change.
+  $('#cap').innerHTML = live.map(p => `<span><strong>${p.name}</strong><br>${p.desc} <a href="${p.url}">Open project</a></span>`).join('');
   $('.tabs').innerHTML = live.map(p => `<a href="${p.url}">${p.name}</a>`).join('') + off.map(p => `<span>${p.name} (no longer online)</span>`).join('');
   $('#jobs').innerHTML = R.jobs.map((j, i) => `<details id="${j.id}"${i ? '' : ' open'}><summary>${Site.dates(j)}<strong>${j.title}</strong><span>${j.company}</span></summary><ul>${j.items.map(x => `<li>${x.text}${x.tech ? `<small>${x.tech}</small>` : ''}</li>`).join('')}</ul>${Site.extra(j)}</details>`).join('');
   $('.skills').innerHTML = R.skills.map(g => `<div><h3>${g.group}</h3><p>${g.list.join(', ')}</p></div>`).join('');
@@ -146,7 +148,7 @@
       a.querySelectorAll('img').forEach((im, x) => im.classList.toggle('on', x === k));
     });
     $$('.tabs a').forEach((t, k) => t.classList.toggle('on', k === cur));
-    const p = live[cur]; $('#cap').innerHTML = `<strong>${p.name}</strong><br>${p.desc} <a href="${p.url}">Open project</a>`;
+    $$('#cap > span').forEach((c, k) => c.classList.toggle('on', k === cur));
   }
   // The screens change every 5 seconds, but never while someone is pointing at or tabbing through them.
   const tick = () => { clearInterval(timer); if (playing && !held && !Scene.still) timer = setInterval(() => show(cur + 1), 5000); };
@@ -157,7 +159,6 @@
   });
   $$('.tabs a').forEach((t, k) => { t.onpointerenter = t.onfocus = () => show(k); });
   show(0); tick();
-  $('.earlier').innerHTML = Site.earlier();
   $('.edu').innerHTML = Site.education().map(e => `<li><time>${e.dates}</time><span><strong>${e.school}</strong>${e.detail ? `, ${e.detail}` : ''}</span></li>`).join('');
   $('.refs').innerHTML = Site.references();
   Site.deepLink();

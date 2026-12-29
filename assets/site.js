@@ -13,7 +13,6 @@
       return `<div class="lams"><p>${x.intro}</p><ul class="features">${x.features.map(f => `<li>${f}</li>`).join('')}</ul>
         <h4>${x.appsTitle}</h4><ul>${x.apps.map(a => `<li><strong>${a.url ? `<a href="${a.url}">${a.name}</a>` : a.name}</strong>: ${a.desc}</li>`).join('')}</ul></div>`;
     },
-    earlier: () => { const p = R.personal[0]; return `<strong>${p.name}, 1998</strong>: ${p.desc}`; },
     education: () => R.education.concat({ school: 'PayPal Certified Developer', dates: '2010' }),
     // Dates for a job, with an optional note such as "6 month contract" underneath.
     dates: j => `<time>${j.dates}${j.note ? `<em>${j.note}</em>` : ''}</time>`,

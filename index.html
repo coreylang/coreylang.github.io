@@ -55,8 +55,8 @@
     <script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch (_) {}</script>
     <!-- Carlito stands in for Calibri in the print resume on machines without Office fonts -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&family=Carlito:ital,wght@0,400;0,700;1,400&display=swap" />
-    <link rel="stylesheet" href="assets/site.css?v=2.3.4" />
-    <link rel="stylesheet" href="assets/print.css?v=2.3.4" />
+    <link rel="stylesheet" href="assets/site.css?v=2.3.5" />
+    <link rel="stylesheet" href="assets/print.css?v=2.3.5" />
     <style>
       body { margin: 0; font: 1.1875rem/1.55 "Alegreya Sans", Calibri, sans-serif; }
       .wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
@@ -106,7 +106,6 @@
 
       .scene .pause { position: absolute; right: 0; top: 0; }
       .h2row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 24px; }
-      .earlier { margin: 34px 0 0; max-width: 48em; }
       .edu { list-style: none; margin: 0; padding: 0; }
       .edu li { display: grid; grid-template-columns: 215px 1fr; padding: 11px 0; border-top: 1px solid var(--line); }
       .edu time { color: var(--soft); font-weight: 500; }
@@ -116,7 +115,7 @@
         .projects { grid-template-columns: 1fr 1fr; }
         .job, .skills, .edu li { grid-template-columns: 1fr; } .skills dd { border: 0; padding-top: 0; } .skills dt { padding-bottom: 0; }
       }
-      @media (max-width: 640px) { .actions { width: 100%; flex-direction: column; } .btn { text-align: center; } }
+      @media (max-width: 640px) { h1, .role { text-align: center; } .bar { flex-direction: column; } .actions { width: 100%; flex-direction: column; } .btn { text-align: center; } }
       @media (max-width: 520px) { .projects { grid-template-columns: 1fr; } }
     </style>
   </head>
@@ -128,8 +127,8 @@
     <div class="hero-grid">
       <div class="intro">
         <h1>Corey Lang</h1>
-        <p class="role">Full-stack software engineer, 16+ years</p>
-        <p class="sum">I build web applications, REST APIs and payment integrations with PHP, Python, React, TypeScript and Node.js.</p>
+        <p class="role">Full-stack software engineer</p>
+        <p class="sum">I am a full-stack software engineer with 16+ years of professional experience building software that businesses run on, from real estate platforms and law firm case management to AI voice calls. I work with PHP, Python and Node.js on the back end and React, Vue, JavaScript and TypeScript on the front end.</p>
         <div class="actions"><a class="btn" href="Christopher_Corey_Lang_Resume.pdf">Download resume (PDF)</a><a class="btn alt" href="print.html">Print friendly version</a></div>
         <ul class="contact"><li class="place">Shawnee, KS</li><li><a href="tel:+19132265292">(913) 226-5292</a></li><li><a href="mailto:coreylang.dev@gmail.com">coreylang.dev@gmail.com</a></li><li><a href="https://www.linkedin.com/in/corey-lang-2b3b28185/">LinkedIn</a></li><li><a href="https://github.com/coreylang">GitHub</a></li></ul>
       </div>
@@ -188,20 +187,19 @@
   <noscript><p>This page needs JavaScript. You can still <a href="Christopher_Corey_Lang_Resume.pdf">read my resume as a PDF</a>.</p></noscript>
   <section id="skills"><h2>Skills</h2><dl class="skills"></dl></section>
   <section id="experience"><h2>Experience</h2><div id="jobs"></div></section>
-  <section id="projects"><div class="h2row"><h2>Projects</h2><a href="projects.html">See project details</a></div><div class="projects"></div><p class="earlier"></p></section>
+  <section id="projects"><div class="h2row"><h2>Projects</h2><a href="projects.html">See project details</a></div><div class="projects"></div></section>
   <section id="education"><h2>Education</h2><ul class="edu"></ul></section>
   <section id="references"><h2>References</h2><ul class="refs"></ul></section>
   <footer class="site-footer"></footer>
 </main>
-<script src="assets/version.js?v=2.3.4"></script>
-<script src="assets/content.js?v=2.3.4"></script>
-<script src="assets/site.js?v=2.3.4"></script>
+<script src="assets/version.js?v=2.3.5"></script>
+<script src="assets/content.js?v=2.3.5"></script>
+<script src="assets/site.js?v=2.3.5"></script>
 <script>
   const $ = s => document.querySelector(s), R = RESUME;
   $('.skills').innerHTML = R.skills.map(s => `<dt>${s.group}</dt><dd>${s.list.join(', ')}</dd>`).join('');
   $('#jobs').innerHTML = R.jobs.map(j => `<article class="job" id="${j.id}">${Site.dates(j)}<div><h3>${j.title}</h3><p class="co">${j.company}</p><ul>${j.items.map(i => `<li>${i.text}${i.tech ? `<em>${i.tech}</em>` : ''}</li>`).join('')}</ul>${Site.extra(j)}</div></article>`).join('');
   $('.projects').innerHTML = R.projects.map(p => { const b = `<img src="screenshots/${p.img}.png" alt="" loading="lazy"><strong>${p.name}</strong><span>${p.desc}</span><em>${p.url ? p.tech : 'No longer online'}</em>`; return p.url ? `<a class="proj" href="${p.url}">${b}</a>` : `<div class="proj off">${b}</div>`; }).join('');
-  $('.earlier').innerHTML = Site.earlier();
   $('.edu').innerHTML = Site.education().map(e => `<li><time>${e.dates}</time><span><strong>${e.school}</strong>${e.detail ? `, ${e.detail}` : ''}</span></li>`).join('');
   $('.refs').innerHTML = Site.references();
   Site.deepLink();
