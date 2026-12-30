@@ -6,6 +6,10 @@ This site uses [semantic versioning](https://semver.org). The current version li
 - **Minor** (2.x.0): new projects, content or features
 - **Major** (x.0.0): a redesign
 
+## 2.5.1 (2026-12-30)
+
+- The True Hero job entry now covers all four products: The Status, Apply Status, Award Status and HOA Status.
+
 ## 2.5.0 (2026-12-30)
 
 - True Hero, my software company, replaces The Status in the projects on every view and the projects page.

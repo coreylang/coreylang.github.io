@@ -101,20 +101,24 @@ window.RESUME = {
       "dates": "01/02/2026 – Present",
       "items": [
         {
-          "text": "Built The Status, a real-time order tracking system for service businesses, displaying order status progression on customer-facing TV monitors.",
-          "tech": "TypeScript, Express.js, Prisma, MySQL"
+          "text": "Design and build four products that show people where they stand, from the database to the screen.",
+          "tech": ""
         },
         {
-          "text": "Developed cross-platform mobile app (The Status Lite) with real-time polling and professional customer-facing UI.",
-          "tech": "Flutter, Dart, Android, iOS"
+          "text": "Built The Status, a real-time order tracking system with customer-facing TV screens, a React dashboard, a REST API secured by JWT and API keys, and an Android app, The Status Lite.",
+          "tech": "TypeScript, React, Vite, Tailwind CSS, Node.js, Express.js, Prisma ORM, MySQL, JWT, Flutter, Dart"
         },
         {
-          "text": "Built React web dashboard with JWT authentication for order management, custom status labels, analytics, and notifications.",
-          "tech": "React, Vite, Tailwind CSS, JWT"
+          "text": "Built Apply Status, a hiring platform where employers post jobs with custom questions and review applicants as a team, while job seekers follow each application from submission to decision.",
+          "tech": "PHP, Laravel 13, VueJS, TypeScript, Inertia.js, Tailwind CSS, PostgreSQL"
         },
         {
-          "text": "Designed RESTful API with dual authentication system — JWT for dashboard users and API keys for external POS integrations via webhooks.",
-          "tech": "Node.js, Express.js, TypeScript, Prisma ORM"
+          "text": "Built Award Status, a grant and scholarship platform with eligibility checks, recommendation letters, anonymous reviewer scoring, budgets and award tracking.",
+          "tech": "PHP, Laravel 13, VueJS, TypeScript, Inertia.js, Tailwind CSS, PostgreSQL"
+        },
+        {
+          "text": "Built HOA Status, a homeowners association platform with dues billing, online payments, expense reports, homeowner requests, meetings, voting and phone alerts.",
+          "tech": "PHP, Laravel 13, VueJS, TypeScript, Inertia.js, Tailwind CSS, PostgreSQL, Stripe API"
         }
       ]
     },
