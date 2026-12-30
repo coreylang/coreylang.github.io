@@ -37,6 +37,7 @@
         <li><button type="button" data-do="json" aria-expanded="false">View resume as JSON</button></li>
         <li><a href="https://github.com/coreylang">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/corey-lang-2b3b28185/">LinkedIn</a></li>
+        <li><a href="https://truehero.live">Ventures: True Hero</a></li>
         <li><button type="button" data-do="theme"></button></li>
       </ul><pre hidden tabindex="0"></pre>
       <p>© ${new Date().getFullYear()} Christopher "Corey" Lang. Licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <span data-version></span></p>

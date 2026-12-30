@@ -97,11 +97,11 @@ window.RESUME = {
     {
       "id": "thestatus",
       "title": "Full-Stack Developer",
-      "company": "The Status",
+      "company": "True Hero",
       "dates": "01/02/2026 – Present",
       "items": [
         {
-          "text": "Built a real-time order tracking system for service businesses, displaying order status progression on customer-facing TV monitors.",
+          "text": "Built The Status, a real-time order tracking system for service businesses, displaying order status progression on customer-facing TV monitors.",
           "tech": "TypeScript, Express.js, Prisma, MySQL"
         },
         {
@@ -301,6 +301,13 @@ window.RESUME = {
       "url": "https://txlrs.org"
     },
     {
+      "name": "True Hero",
+      "desc": "My software company. Its four products keep people informed about orders, job applications, awards and HOAs.",
+      "tech": "Laravel, Vue, React, TypeScript",
+      "img": "truehero",
+      "url": "https://truehero.live"
+    },
+    {
       "name": "AJ Lang Property Management",
       "desc": "Company website with rental listings and contact.",
       "tech": "Laravel, React, Inertia",
@@ -348,13 +355,6 @@ window.RESUME = {
       "tech": "PHP",
       "img": "php-elevenlabs-ai",
       "url": "https://coreylang.github.io/php-elevenlabs-ai/"
-    },
-    {
-      "name": "The Status",
-      "desc": "Real-time order tracking for service businesses.",
-      "tech": "TypeScript, React, Prisma",
-      "img": "thestatus",
-      "url": null
     }
   ],
   "personal": [

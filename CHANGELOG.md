@@ -6,6 +6,12 @@ This site uses [semantic versioning](https://semver.org). The current version li
 - **Minor** (2.x.0): new projects, content or features
 - **Major** (x.0.0): a redesign
 
+## 2.5.0 (2026-12-30)
+
+- True Hero, my software company, replaces The Status in the projects on every view and the projects page.
+- All three views link to True Hero in the footer.
+- True Hero replaces The Status in my work experience on every view, the print friendly version and the PDF.
+
 ## 2.4.0 (2026-12-29)
 
 - All three views now say, under my title, that I am looking for full-time, part-time, or contract work.
