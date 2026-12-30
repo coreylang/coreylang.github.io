@@ -6,6 +6,10 @@ This site uses [semantic versioning](https://semver.org). The current version li
 - **Minor** (2.x.0): new projects, content or features
 - **Major** (x.0.0): a redesign
 
+## 2.5.5 (2026-12-30)
+
+- Added Apache and Nginx to my DevOps skills.
+
 ## 2.5.4 (2026-12-30)
 
 - Added MySQL, SQLite and Redis to my skills.

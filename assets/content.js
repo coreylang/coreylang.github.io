@@ -52,6 +52,8 @@ window.RESUME = {
       "list": [
         "Linux",
         "Windows",
+        "Apache",
+        "Nginx",
         "Git",
         "Docker",
         "CI/CD",
