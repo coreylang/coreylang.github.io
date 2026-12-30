@@ -107,7 +107,7 @@ window.RESUME = {
       "dates": "01/02/2026 – Present",
       "items": [
         {
-          "text": "Design and build four products that show people where they stand, from the database to the screen.",
+          "text": "Design and build five products that show people where they stand, from the database to the screen.",
           "tech": ""
         },
         {
@@ -124,6 +124,10 @@ window.RESUME = {
         },
         {
           "text": "Built HOA Status, a homeowners association platform with dues billing, online payments, expense reports, homeowner requests, meetings, voting and phone alerts.",
+          "tech": "PHP, Laravel 13, VueJS, TypeScript, Inertia.js, Tailwind CSS, PostgreSQL, Stripe API"
+        },
+        {
+          "text": "Building Line Status, a waiting line platform that will let visitors take a number and follow their place from their phone. Finished so far: setup of locations, services, counters and hours, public pages, QR code posters and team roles.",
           "tech": "PHP, Laravel 13, VueJS, TypeScript, Inertia.js, Tailwind CSS, PostgreSQL, Stripe API"
         }
       ]
@@ -316,7 +320,7 @@ window.RESUME = {
     },
     {
       "name": "True Hero",
-      "desc": "My software company. Its four products keep people informed about orders, job applications, awards and HOAs.",
+      "desc": "My software company. Its five products keep people informed about orders, job applications, awards, HOAs and waiting lines.",
       "tech": "Laravel, Vue, React, TypeScript",
       "img": "truehero",
       "url": "https://truehero.live"
