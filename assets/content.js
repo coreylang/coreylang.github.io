@@ -138,7 +138,7 @@ window.RESUME = {
           "tech": "Linux, Apache, MySQL, PHP"
         },
         {
-          "text": "Enhanced and maintained the Legal Aid Management System (LAMS) for a consortium of legal firms, improving functionality and operational efficiency. The MySQL database is hosted with AWS RDS, and AWS Aurora. The front-end is React Remix hosted on Google Cloud Run.",
+          "text": "Enhanced and maintained the Legal Aid Management System (LAMS), which I built in my earlier role at AFCA, for a consortium of legal firms, improving functionality and operational efficiency. The MySQL database is hosted with AWS RDS, and AWS Aurora. The front-end is React Remix hosted on Google Cloud Run.",
           "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML, CSS, jQuery, React Remix, AWS RDS, AWS Aurora, GCP Run"
         },
         {
@@ -203,6 +203,10 @@ window.RESUME = {
       "dates": "01/01/2011 – 04/10/2020",
       "items": [
         {
+          "text": "Designed and built the Legal Aid Management System (LAMS) from scratch. America Family Law Center, Children First and Fathers for Equal Rights used it to run their daily operations.",
+          "tech": "PHP, CodeIgniter, MySQL, Redis, JavaScript, C#, Python, Google Apps Script"
+        },
+        {
           "text": "Developed and maintained web applications for both for-profit and non-profit law firms, supporting their operational and client service needs.",
           "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML, CSS, jQuery"
         },
@@ -224,7 +228,7 @@ window.RESUME = {
         }
       ],
       "extra": {
-        "intro": "The Legal Aid Management System (LAMS) is a PHP application built on the CodeIgniter framework to streamline daily operations for law firms. Hosted on Google Cloud Platform, it leverages MySQL and Redis for data storage and incorporates components developed in PHP, C#, JavaScript, Python, and Google Apps Script. Some of the application features include:",
+        "intro": "LAMS is a PHP application built on the CodeIgniter framework to streamline daily operations for law firms. It is hosted on Google Cloud Platform and stores its data in MySQL and Redis. Some of its features include:",
         "features": [
           "Contact and client data",
           "Client case data",
