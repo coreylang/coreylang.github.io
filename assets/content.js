@@ -40,7 +40,8 @@ window.RESUME = {
         "Node.js",
         "Express",
         "Fastify",
-        ".NET C#"
+        ".NET C#",
+        "PostgreSQL"
       ]
     },
     {

@@ -6,6 +6,11 @@ This site uses [semantic versioning](https://semver.org). The current version li
 - **Minor** (2.x.0): new projects, content or features
 - **Major** (x.0.0): a redesign
 
+## 2.5.2 (2026-12-30)
+
+- Added PostgreSQL to my skills.
+- Slightly tighter spacing in the print friendly version and the PDF, so jobs break between pages more cleanly.
+
 ## 2.5.1 (2026-12-30)
 
 - The True Hero job entry now covers all four products: The Status, Apply Status, Award Status and HOA Status.

@@ -35,7 +35,7 @@
   padding: 0.69in 0.625in;
   -webkit-box-decoration-break: clone;
           box-decoration-break: clone;
-  font: 11pt/1.28 Calibri, Carlito, "Segoe UI", sans-serif;
+  font: 11pt/1.26 Calibri, Carlito, "Segoe UI", sans-serif;
   color: #222b36;
   -webkit-print-color-adjust: exact;
           print-color-adjust: exact;
@@ -58,7 +58,7 @@
 .print-resume h2 {
   font-size: 13pt; font-weight: 700; color: #1f3a5f;
   text-transform: uppercase; letter-spacing: 1pt;
-  margin: 13pt 0 5pt; padding-bottom: 2pt;
+  margin: 11pt 0 4pt; padding-bottom: 2pt;
   border-bottom: 1pt solid #1f3a5f;
   break-after: avoid;
 }
@@ -69,7 +69,7 @@
 .print-resume .pr-job {
   display: flex; justify-content: space-between; align-items: baseline;
   font-size: 11.5pt; font-weight: 400; color: #222b36;
-  margin: 8pt 0 2.5pt; break-after: avoid;
+  margin: 7pt 0 2.5pt; break-after: avoid;
 }
 .print-resume .pr-job b, .print-resume .pr-job i { font-weight: 400; color: #1f3a5f; }
 .print-resume .pr-job time { font-size: 10.5pt; color: #55606e; white-space: nowrap; text-align: right; }
@@ -77,7 +77,7 @@
 .print-resume h4 { font-size: 11pt; font-weight: 700; color: #1f3a5f; margin: 7pt 0 3pt; break-after: avoid; }
 
 .print-resume ul { list-style: none; margin: 0; padding: 0; }
-.print-resume li { position: relative; padding-left: 15pt; margin-bottom: 3.5pt; break-inside: avoid; }
+.print-resume li { position: relative; padding-left: 15pt; margin-bottom: 3pt; break-inside: avoid; }
 .print-resume li::before { content: "•"; position: absolute; left: 4pt; color: #1f3a5f; }
 .print-resume li em { font-size: 10pt; color: #55606e; }
 .print-resume .pr-dim { color: #55606e; }
