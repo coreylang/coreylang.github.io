@@ -6,6 +6,10 @@ This site uses [semantic versioning](https://semver.org). The current version li
 - **Minor** (2.x.0): new projects, content or features
 - **Major** (x.0.0): a redesign
 
+## 2.5.4 (2026-12-30)
+
+- Added MySQL, SQLite and Redis to my skills.
+
 ## 2.5.3 (2026-12-30)
 
 - AFCA: my work experience now says that I built the Legal Aid Management System (LAMS) from scratch, and who used it.

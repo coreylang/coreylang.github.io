@@ -41,7 +41,10 @@ window.RESUME = {
         "Express",
         "Fastify",
         ".NET C#",
-        "PostgreSQL"
+        "MySQL",
+        "PostgreSQL",
+        "SQLite",
+        "Redis"
       ]
     },
     {
