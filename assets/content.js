@@ -130,8 +130,8 @@ window.RESUME = {
           "tech": "PHP, Laravel 13, VueJS, TypeScript, Inertia.js, Tailwind CSS, PostgreSQL, Stripe API"
         },
         {
-          "text": "Building Line Status, a waiting line platform that will let visitors take a number and follow their place from their phone. Finished so far: setup of locations, services, counters and hours, public pages, QR code posters and team roles.",
-          "tech": "PHP, Laravel 13, VueJS, TypeScript, Inertia.js, Tailwind CSS, PostgreSQL, Stripe API"
+          "text": "Built Line Status, a waiting line platform where visitors take a number on their phone, at a kiosk or on an office’s website, then follow their turn in English or Spanish. It includes a staff screen, a live waiting room display, printed tickets and wait time reports.",
+          "tech": "PHP, Laravel 13, Laravel Reverb, VueJS, TypeScript, Inertia.js, Tailwind CSS, PostgreSQL, Stripe API"
         },
         {
           "text": "Set up CI/CD for truehero.live. GitHub Actions builds and tests the site on every pull request, then deploys each update on the main branch to Cloudflare Pages.",
@@ -341,7 +341,7 @@ window.RESUME = {
       "name": "True Hero",
       "desc": "My software company. Its five products keep people informed about orders, job applications, awards, HOAs and waiting lines.",
       "tech": "Laravel, Vue, React, TypeScript",
-      "img": "truehero",
+      "img": "true-hero",
       "url": "https://truehero.live"
     },
     {

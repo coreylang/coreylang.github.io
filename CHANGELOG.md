@@ -6,6 +6,11 @@ This site uses [semantic versioning](https://semver.org). The current version li
 - **Minor** (2.x.0): new projects, content or features
 - **Major** (x.0.0): a redesign
 
+## 2.5.9 (2027-01-01)
+
+- Line Status: my work experience and the projects page now describe what is built as of its version 0.12.0.
+- True Hero: new screenshot of the redesigned truehero.live.
+
 ## 2.5.8 (2027-01-01)
 
 - Added GitLab, Jenkins and Cloudflare to my DevOps skills.
