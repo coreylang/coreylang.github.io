@@ -129,6 +129,10 @@ window.RESUME = {
         {
           "text": "Building Line Status, a waiting line platform that will let visitors take a number and follow their place from their phone. Finished so far: setup of locations, services, counters and hours, public pages, QR code posters and team roles.",
           "tech": "PHP, Laravel 13, VueJS, TypeScript, Inertia.js, Tailwind CSS, PostgreSQL, Stripe API"
+        },
+        {
+          "text": "Set up CI/CD for truehero.live. GitHub Actions builds and tests the site on every pull request, then deploys each update on the main branch to Cloudflare Pages.",
+          "tech": "GitHub Actions, CI/CD, Cloudflare Pages, Cloudflare Workers, Node.js, Nuxt"
         }
       ]
     },
@@ -167,6 +171,10 @@ window.RESUME = {
       "dates": "11/16/2020 – 01/17/2025",
       "items": [
         {
+          "text": "Worked in the Research & Development department, where we used GitLab CI/CD to build and release our software.",
+          "tech": "GitLab, CI/CD"
+        },
+        {
           "text": "Designed, developed, and maintained the Orion web application—built with Python, CherryPy, and PostgreSQL to configure and manage Orion product hardware servers.",
           "tech": "Linux, Apache, Python, PostgreSQL, CherryPy, HTML, CSS, Bootstrap, jQuery"
         },
@@ -202,6 +210,10 @@ window.RESUME = {
         {
           "text": "Developed and maintained multiple front-end lead-generation websites to enhance user engagement and conversion rates.",
           "tech": "React, JavaScript, TypeScript, HTML, CSS"
+        },
+        {
+          "text": "Used Jenkins CI/CD to build and deploy applications and websites.",
+          "tech": "Jenkins, CI/CD"
         }
       ]
     },
@@ -218,6 +230,10 @@ window.RESUME = {
         {
           "text": "Developed and maintained web applications for both for-profit and non-profit law firms, supporting their operational and client service needs.",
           "tech": "Linux, Apache, MySQL, PHP, JavaScript, HTML, CSS, jQuery"
+        },
+        {
+          "text": "Used Jenkins CI/CD to automate builds and deployments of our web applications.",
+          "tech": "Jenkins, CI/CD"
         },
         {
           "text": "Provided daily technical support for all applications. Monday thru Sunday.",

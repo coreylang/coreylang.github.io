@@ -6,6 +6,12 @@ This site uses [semantic versioning](https://semver.org). The current version li
 - **Minor** (2.x.0): new projects, content or features
 - **Major** (x.0.0): a redesign
 
+## 2.5.7 (2027-01-01)
+
+- True Hero: added the GitHub Actions and Cloudflare Pages deployment I set up for truehero.live.
+- Novatech Automation: added the Research & Development department and GitLab CI/CD.
+- The Lead Group and AFCA (2011–2020): added Jenkins CI/CD.
+
 ## 2.5.6 (2026-12-30)
 
 - Added Line Status, which I am building now, as the fifth True Hero product in my work experience and on the projects page.
