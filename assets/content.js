@@ -58,6 +58,9 @@ window.RESUME = {
         "Docker",
         "CI/CD",
         "GitHub Actions",
+        "GitLab",
+        "Jenkins",
+        "Cloudflare",
         "AWS",
         "AWS RDS",
         "AWS Aurora",
@@ -132,7 +135,7 @@ window.RESUME = {
         },
         {
           "text": "Set up CI/CD for truehero.live. GitHub Actions builds and tests the site on every pull request, then deploys each update on the main branch to Cloudflare Pages.",
-          "tech": "GitHub Actions, CI/CD, Cloudflare Pages, Cloudflare Workers, Node.js, Nuxt"
+          "tech": "GitHub Actions, CI/CD, Cloudflare, Cloudflare Workers, Node.js, Nuxt"
         }
       ]
     },
